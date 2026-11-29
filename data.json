@@ -1,5 +1,5 @@
 {
- "updated": "Saturday, Nov 28, 2026 · 7:30 AM ET",
+ "updated": "Sunday, Nov 29, 2026 · 7:30 AM ET",
  "week": 12,
  "ticker": [
   [
@@ -41,6 +41,16 @@
  ],
  "wire": [
   {
+   "t": "Nov 28: The Raiders signed tight end Carter Runyon to the active roster Saturday with Brock Bowers (ankle) questionable for Sunday night in Cleveland. Bowers is in the Llamageddon lineup; Bowers missed Friday practice, Las Vegas is on bye in Week 13, and Michael Mayer (on the MY DAD IS DEAD bench) would see more targets if Bowers sits.",
+   "src": "ClutchPoints",
+   "url": "https://clutchpoints.com/nfl/las-vegas-raiders/raiders-news-tight-end-move-brock-bowers-injury"
+  },
+  {
+   "t": "Nov 28: Tee Higgins (hamstring) and Mike Evans (Achilles) are questionable but expected to play, per SI's final Week 12 injury report. Higgins starts for Lead Nagger against New Orleans and Evans for Breece'sBurdenDeflowered; Bhayshul Tuten (Ivefallenandicantgetup bench) and Parker Washington (Stroud of Turin bench) are out for Jacksonville.",
+   "src": "Sports Illustrated",
+   "url": "https://www.si.com/onsi/fantasy/injuries/week-12-fantasy-football-final-injury-report-updates-on-brock-bowers-tee-higgins-parker-washington-and-more"
+  },
+  {
    "t": "Nov 27: The Pittsburgh defense scored 29.0 points for Nothing to see here in the Steelers' 27-5 win over Denver, the best score by any defense in the league this season. T.J. Watt recovered a Bo Nix fumble in the end zone for a touchdown and Jalen Ramsey returned an interception for another.",
    "src": "ESPN (AP)",
    "url": "http://www.espn.com/nfl/recap?gameId=401873083"
@@ -61,11 +71,6 @@
    "url": "https://www.espn.com/nfl/story/_/id/50615653/49ers-rule-qb-purdy-ankle-start-jones-vs-seahawks"
   },
   {
-   "t": "Nov 27: Brock Bowers (ankle) missed Friday practice and is questionable for Sunday night against Cleveland. dcrabb has him in the Llamageddon lineup, and the Raiders-Browns game is the last one Sunday, so a late scratch leaves no Sunday replacement.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50615482/raiders-brock-bowers-questionable-snf-vs-browns-ankle-injury"
-  },
-  {
    "t": "Nov 27: Tee Higgins is questionable with a sore hamstring after sitting out Friday practice, but Zac Taylor said yes when asked if he'll play Sunday. Higgins is in the Lead Nagger lineup against the Saints.",
    "src": "ESPN",
    "url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor"
@@ -74,14 +79,21 @@
    "t": "Nov 27: Colston Loveland (knee) is week-to-week and getting a second opinion; the Bears are holding off on IR for now. He scored -0.5 for Breece'sBurdenDeflowered on Thanksgiving.",
    "src": "ESPN",
    "url": "https://www.espn.com/nfl/story/_/id/50612564/sources-bears-expected-place-te-colston-loveland-knee-ir"
-  },
-  {
-   "t": "Nov 28: Sam Darnold will start for Seattle at San Francisco after missing two games with a quad injury. RedDevil904 picked him up for Aaron Rodgers on Wednesday and has him on the Stroud of Turin bench behind C.J. Stroud.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50616624/seahawks-sam-darnold-return-vs-49ers-2-game-absence"
   }
  ],
  "stories": [
+  {
+   "id": "sun12",
+   "kicker": "Sunday Watch",
+   "title": "Brock Bowers is a Sunday-night coin flip, the Raiders add a tight end, and Jaguars-Titans decides my bye",
+   "dek": "Saturday brought no new Sleeper moves and one Raiders signing. Here's every league game going into the 1 PM kickoffs, and the one Jacksonville game that matters to two first-round byes.",
+   "body": [
+    "Nobody in this league touched the waiver wire on Saturday, which is the most disciplined this group has been all year. The Raiders weren't as calm: they signed tight end Carter Runyon to the active roster Saturday with Brock Bowers questionable for Sunday night in Cleveland. Bowers (ankle) missed Friday practice after two limited days, and the Raiders have their bye in Week 13. dcrabb has Bowers in the Llamageddon lineup, Juwan Johnson (Out, hamstring) is the only other tight end on the roster, and Raiders-Browns is the last Sunday game. Inactives come about 90 minutes before the 8:20 PM kickoff, which leaves dcrabb one shot: Monday night's Carolina-Tampa Bay game is the only thing left to stream from.",
+    "Now the games. Lawrence of a Labia leads Lead Nagger 62.50 to 46.50 with six starters a side, and the Jaguars-Titans game is the whole ballgame: I start Trevor Lawrence, Tony Pollard and Chimere Dike in it, and Pudge247 starts Josh Cameron and the Jacksonville defense against my three guys. Bhayshul Tuten (ankle) and Parker Washington (shoulder) are both out for Jacksonville, so Cameron gets more work. Lead Nagger also has Joe Burrow and Tee Higgins (questionable, hamstring; the SI final report expects him to play) against New Orleans and Omarion Hampton catching handoffs from DJ Uiagalelei, while I've got Christian McCaffrey, George Kittle and the 49ers defense with Mac Jones at quarterback. Lead Nagger averages 133.59 to my 119.35. A 16.00-point lead is nothing against that.",
+    "First place: Ivefallenandicantgetup leads NjigbaR Please! 59.64 to 27.60, five starters to seven, with Derrick Henry still to go. Comebacks that need a miracle: Stroud of Turin trails Achane in the Membrane 102.40 to 23.50 and Bijan is your daddy trails Nothing to see here 71.40 to 14.40, with FatMikeR needing 57.00 from eight starters. Llamageddon leads Breece'sBurdenDeflowered 35.42 to 10.60 with six a side; Mike Evans (Achilles) is questionable and expected to play for rtmcruise. Wild Goose Chase leads MY DAD IS DEAD 78.12 to 56.68, four starters to five.",
+    "One more Raiders note for next week. With Las Vegas on bye in Week 13, Llamageddon loses Bowers and Tre Tucker for its game against Stroud of Turin, NjigbaR Please! loses Ashton Jeanty (and Mike Washington Jr. off the bench) against Achane in the Membrane, and Lawrence of a Labia loses backup quarterback Fernando Mendoza, who wasn't playing anyway. Plan your Tuesday bids accordingly."
+   ]
+  },
   {
    "id": "fri12",
    "kicker": "Week 12 Live",
@@ -116,18 +128,6 @@
     "First three out: Breece'sBurdenDeflowered (6.9, 20%), Llamageddon (6.8, 16%) and Achane in the Membrane (6.1, 15%). Bijan is your daddy is counted as a loss while it trails Nothing to see here 71.40 to 14.40, which puts it at 0%; it's 5-6 with eight starters left, so a Sunday comeback puts it right back in the 6-6 pile. Nothing to see here and MY DAD IS DEAD are out.",
     "The games that matter Sunday: Lawrence of a Labia vs. Lead Nagger is a 16.00-point game with six starters a side, and it decides whether I get a bye or Pudge247 does. Ivefallenandicantgetup leads NjigbaR Please! by 32.04 for the 1 seed with five starters to seven. Stroud of Turin trails by 78.90, and a loss leaves it 6-6 with Breece'sBurdenDeflowered or Llamageddon (whichever wins) and maybe Bijan is your daddy; Stroud of Turin has the most points of that group, which is the tiebreaker.",
     "The bracket from those seeds: Lead Nagger over Wild Goose Chase (59%) and Stroud of Turin over NjigbaR Please! (55%) in the wild-card round, then Lead Nagger over Ivefallenandicantgetup (66%) and Stroud of Turin over Lawrence of a Labia (60%), and Lead Nagger over Stroud of Turin (57%) in the final. Title odds from the simulated brackets: Lead Nagger 26%, Ivefallenandicantgetup 16%, NjigbaR Please! 16%, Lawrence of a Labia 14%, Wild Goose Chase 12%, Stroud of Turin 11%. Higher scoring average wins every game in the projection, which is why Stroud of Turin keeps winning road games it hasn't earned yet."
-   ]
-  },
-  {
-   "id": "sun12",
-   "kicker": "Sunday Watch",
-   "title": "Sunday injury watch: Mac Jones, DJ Uiagalelei and a Sunday-night Brock Bowers decision",
-   "dek": "Who's out, who's questionable, and which league lineups they're in before Week 12's 1 PM kickoffs.",
-   "body": [
-    "Quarterbacks first. Brock Purdy (ankle) is out and Mac Jones starts for San Francisco against Seattle, which matters to Lawrence of a Labia (Christian McCaffrey, George Kittle, the 49ers defense), Llamageddon (Keenan Allen, with Purdy on the bench) and Breece'sBurdenDeflowered (Mike Evans, questionable with Achilles tendinitis). Justin Herbert (concussion) is out and DJ Uiagalelei makes his first NFL start for the Chargers against the Patriots, with Ladd McConkey starting for MY DAD IS DEAD and Omarion Hampton for Lead Nagger. Sam Darnold is back for Seattle, on the Stroud of Turin bench.",
-    "Questionable and starting: Tee Higgins (hamstring, Lead Nagger), whose coach said he'll play; Brock Bowers (ankle, Llamageddon), who missed Friday practice and plays Sunday night; Mike Evans (Achilles, Breece'sBurdenDeflowered); Darren Waller (knee, Nothing to see here); Tetairoa McMillan (foot, NjigbaR Please!); and Saquon Barkley (neck, MY DAD IS DEAD), who already played Thursday and left with a stinger after 0.7. Stefon Diggs (Bijan is your daddy) didn't practice all week but has no game designation.",
-    "Out and on benches, where they belong: Drake Maye (Wild Goose Chase), A.J. Brown and Josh Jacobs (Breece'sBurdenDeflowered), Kenneth Walker III and Jordan Addison (Lead Nagger), Juwan Johnson and Purdy (Llamageddon), Omar Cooper Jr. and Parker Washington (Stroud of Turin), Bhayshul Tuten (Ivefallenandicantgetup), and Seth McGowan (MY DAD IS DEAD). Christian Watson (concussion) is Out in Sleeper after scoring 16.5 for Wild Goose Chase on Wednesday.",
-    "The Monday night game, Carolina at Tampa Bay, has nobody on the injury report and four league starters (Chuba Hubbard and Jalen Coker for Stroud of Turin, Tetairoa McMillan for NjigbaR Please!, Bucky Irving for Nothing to see here) plus Emeka Egbuka on the Lead Nagger bench. If the first-place game is close Sunday night, McMillan is the last word."
    ]
   }
  ],
@@ -546,7 +546,7 @@
    ],
    "w7": "vs. Breece'sBurdenDeflowered · underdog by 2.5",
    "inj": [
-    "Brock Bowers (ankle): Questionable; missed Friday practice (ESPN); starting Sunday night",
+    "Brock Bowers (ankle): Questionable; missed Friday practice, Raiders signed TE Carter Runyon Saturday (ClutchPoints); starting Sunday night; Raiders on bye Week 13",
     "Brock Purdy (ankle): Out; Mac Jones starts (ESPN); on the bench",
     "Juwan Johnson (hamstring, wrist): Out (ESPN); on the bench",
     "Tyreek Hill (knee): Questionable per Sleeper; on the bench",
@@ -935,7 +935,7 @@
    "dog": "Llamageddon",
    "spread": "-2.5",
    "total": "235.3",
-   "note": "Live: Llamageddon leads Breece'sBurdenDeflowered 35.42 to 10.60 after DK Metcalf's touchdown (12.6) and the Denver defense's 7.0 on Black Friday. Both teams have six starters left; Rico Dowdle scored 6.4 on the Breece'sBurdenDeflowered bench Friday. Season PPG: Breece'sBurdenDeflowered 118.70, Llamageddon 116.60 (gap 2.10). No nudge: both sides are hurting. Loveland (knee) is now Out per Sleeper; Brock Bowers (ankle, limited in practice) is questionable and starting for Llamageddon. The loser is probably done; the winner is in the 6-6 pile with Stroud of Turin.",
+   "note": "Live: Llamageddon leads Breece'sBurdenDeflowered 35.42 to 10.60 after DK Metcalf's touchdown (12.6) and the Denver defense's 7.0 on Black Friday. Both teams have six starters left; Rico Dowdle scored 6.4 on the Breece'sBurdenDeflowered bench Friday. Season PPG: Breece'sBurdenDeflowered 118.70, Llamageddon 116.60 (gap 2.10). No nudge: both sides are hurting. Loveland (knee) is now Out per Sleeper; Brock Bowers (ankle) missed Friday practice, is questionable for Sunday night and is starting for Llamageddon; the Raiders signed tight end Carter Runyon Saturday. Mike Evans (Achilles) is questionable and expected to play for Breece'sBurdenDeflowered. The loser is probably done; the winner is in the 6-6 pile with Stroud of Turin.",
    "prob": 53
   },
   {
@@ -956,6 +956,14 @@
   }
  ],
  "sources": [
+  [
+   "Raiders make tight end roster move amid Brock Bowers' injury uncertainty (ClutchPoints)",
+   "https://clutchpoints.com/nfl/las-vegas-raiders/raiders-news-tight-end-move-brock-bowers-injury"
+  ],
+  [
+   "Week 12 Fantasy Football Final Injury Report: Bowers, Higgins, Parker Washington (Sports Illustrated)",
+   "https://www.si.com/onsi/fantasy/injuries/week-12-fantasy-football-final-injury-report-updates-on-brock-bowers-tee-higgins-parker-washington-and-more"
+  ],
   [
    "Inspired Steelers move on from Rodgers' exit with cathartic 27-5 win over sloppy Broncos (ESPN/AP)",
    "http://www.espn.com/nfl/recap?gameId=401873083"
@@ -1029,35 +1037,34 @@
  ],
  "columns": [
   {
-   "id": "mouth-stroud",
+   "id": "mouth-bye",
    "by": "mouth",
    "kicker": "The Mouth",
    "rumor": true,
-   "title": "Barry \"The Mouth\" McCockiner: STROUD OF TURIN IS DOWN SEVENTY-EIGHT POINT NINE and RedDevil904 is going to tell you about the Aaron Rodgers drop",
-   "dek": "Yes, the Rodgers call was right. No, it does not cover a 78.90-point hole. I will be yelling about this until Monday night.",
+   "title": "Barry \"The Mouth\" McCockiner: LAWRENCE OF A LABIA IS UP SIXTEEN ON THE BEST TEAM IN THE LEAGUE AND BILL_BUTTLICKER THINKS THAT'S A LEAD",
+   "dek": "Sixteen points. Six starters a side. Against a team that averages 133.59. I need everybody to calm down, starting with the commissioner.",
    "body": [
-    "I ate Thanksgiving dinner in the press box. Paper plate. Turkey from the vending machine, and I don't want to talk about how a vending machine has turkey. And while I'm eating it, I watch Jahmyr Gibbs run for TWO HUNDRED AND FIVE YARDS and three touchdowns, and I look up at the board, and Achane in the Membrane is up 86.50 to 23.50 on Stroud of Turin. SIXTY-THREE POINTS. On a Thursday.",
-    "Now, RedDevil904 is going to come at me with the Rodgers thing, and FINE, I'll give it to him. Wednesday morning at 8:18 he dropped Aaron Rodgers for Sam Darnold. That same week the Steelers benched Rodgers and moved on, and Mason Rudolph beat Denver 27-5 on Friday without him. That's a good call! That's a GREAT call! You know what it's worth this week? ZERO POINTS, because neither quarterback was ever starting over C.J. Stroud.",
-    "Here is what IS worth points. Stroud of Turin scores 127.68 a week, second-best in the league, 72-49 in all-play, and it was a 1.5-point FAVORITE in this game. Amon-Ra St. Brown went for 146 yards and 21.6. Great. Dallas Goedert caught ONE PASS for 1.9 and now he's listed Out with a shoulder. Then Black Friday comes and Jaylen Waddle and Jaylen Warren add 15.9 MORE, and it's 102.40 to 23.50. You've got seven starters left, C.J. Stroud, Ja'Marr Chase, Chuba Hubbard, all of them, and they need to outscore Achane in the Membrane's last THREE guys by 78.90 POINTS. That's not a comeback. That's a MIRACLE with a waiver bid.",
-    "I'm HEARING things, and they are not good. Word in the press box is RedDevil904 is trying to get the league to count Wednesday's Rodgers drop as \"points saved\" and add them to his Week 12 total. I'm told he's got a spreadsheet. I'm told the spreadsheet has a tab called \"MORAL VICTORIES.\" None of this is confirmed, and the guy who told me also said the vending machine turkey was fresh, which it WAS NOT.",
-    "Here's where I land. If this holds, Stroud of Turin is 6-6, the simulator drops it to the 6 seed at 66%, and it's in a three-way pile at 6-6 with Breece'sBurdenDeflowered and Llamageddon. It has the most points of the three, so it's still the favorite for that spot. But the line was 1.5 and the deficit is 78.90, and I need EVERYBODY to understand that the smartest move of the week happened on the team that is getting its DOORS BLOWN OFF. That's fantasy football. THAT'S THE WHOLE SPORT."
+    "I have been in this press box since Wednesday. The cleaning crew has stopped asking. And all weekend I keep hearing the same thing from the commissioner's corner: Lawrence of a Labia leads Lead Nagger 62.50 to 46.50. Sixteen points. Bill_Buttlicker is walking around like he already has the bye. SIXTEEN POINTS IS NOT A LEAD. Sixteen points is ONE Jonah Coleman game, and Coleman just put up 15.2 on Friday!",
+    "Look at the numbers, because I did. Lead Nagger averages 133.59 a week, the best in the league. Its all-play record is 80-41, the BEST in the league. Lawrence of a Labia averages 119.35 and is 63-58 in all-play, which means if you played everybody every week, Bill_Buttlicker's team is barely over .500! The 8-3 record is a SCHEDULE, not a TEAM! The whole lead is DeVonta Smith's 45.0 and Jameson Williams' 14.0, and those guys are DONE. Done! They're showering!",
+    "And here's what's left. Bill_Buttlicker has Trevor Lawrence, Tony Pollard and Chimere Dike in Jaguars-Titans, plus Christian McCaffrey, George Kittle and the 49ers defense with MAC JONES at quarterback. Pudge247 has Joe Burrow, Tee Higgins, Josh Cameron, Isaiah Likely, Omarion Hampton and the JACKSONVILLE DEFENSE, which gets to line up against THREE of the commissioner's starters. You understand what that is? That's the other guy's defense getting paid for your team's mistakes! And on the Lawrence of a Labia bench: Kyle Monangai 15.9 and Konata Mumpfield 10.9. TWENTY-SIX POINT EIGHT on the bench in a sixteen-point game!",
+    "I'm HEARING things. Sources say Bill_Buttlicker has already written the Tuesday recap headline, in pen, in a frame, and hung it over the commissioner's desk. Word around the league is Pudge247 has a second lineup saved \"just in case the first one gets bored.\" None of this is confirmed, and my source also told me Mac Jones is an upgrade, so consider the source.",
+    "Here's where I land, and I'll say it LOUD. The simulator has Lawrence of a Labia as the 2 seed with a bye IF this lead holds, and the line was Lead Nagger by 14.5. Lead Nagger is down 16.00 with the better six starters. This game is a COIN FLIP with a mustache, and if it flips the wrong way, the commissioner gets to write his own recap about it. I will be reading it. OUT LOUD."
    ]
   },
   {
-   "id": "tre-pitt",
+   "id": "tre-bowers",
    "by": "tre",
    "kicker": "Film Room",
-   "title": "Dick Fitzwell: The Steelers hit people on Friday. Bijan is your daddy watched. Soft.",
-   "dek": "Two defensive touchdowns, 29.0 points for Nothing to see here, and a 14.40 on the other side that I can't stop thinking about.",
+   "rumor": true,
+   "title": "Dick Fitzwell: One healthy tight end, and he's questionable. That's soft roster building, dcrabb.",
+   "dek": "Llamageddon leads by 24.82 and could still get beat by a Sunday-night inactive list. Build a depth chart.",
    "body": [
-    "I put on the Black Friday tape twice. Pittsburgh 27, Denver 5, in the rain. T.J. Watt falls on a Bo Nix fumble in the end zone. Jalen Ramsey jumps a route and takes it back for six. Nix goes 22 of 40 for 169 yards with two picks and gets sacked three times. That's not a defense getting lucky. That's a defense deciding the other guy's quarterback is going to have a bad afternoon and then making it happen.",
-    "That defense belongs to ChuckJ10, and it scored 29.0 for Nothing to see here, the best score by any defense in this league all season. A 2-9 team on a seven-game losing streak now leads Bijan is your daddy 71.40 to 14.40. That's what happens when you show up. You don't need a good record to hit somebody.",
-    "Now the soft part. Bijan is your daddy has scored 14.40 through Friday, all of it Sam LaPorta. The Pittsburgh defense outscored that whole roster by 14.60. FatMikeR has eight starters left, including Bijan Robinson, Jayden Daniels and Trey McBride, and he needs 57.00 more than the other side from here. A team that averages 112.18 can do that. A team that hasn't spent a single FAAB dollar all year has to prove it wants to.",
-    "Same tape, other side of the field: Jaylen Warren ran 20 times for 46 yards for Achane in the Membrane. 2.3 a carry. Jonah Coleman ran 15 times for 26 for Lead Nagger and only got to 15.2 because he caught 8 balls. Running backs who can't find a crease against a defense that's busy scoring touchdowns. Soft. Pudge247 will take the catches. I'd take the catches too. I'd also want my running back to run.",
-    "I'm told FatMikeR watched the Steelers game and spent the fourth quarter trying to place a waiver claim on T.J. Watt, as an individual defensive player, in a league that doesn't have individual defensive players, with a $200 bid. Word is the app kept saying no and he kept hitting submit. None of this is confirmed, and the guy who told me also told me Bo Nix was going to have a big day.",
-    "Sunday's the test. Nothing to see here has six guys left and a 57-point cushion. Bijan is your daddy has eight and a season on the line. One side hit somebody on Friday. The other side has to go hit somebody on Sunday, or this is the week FatMikeR loses to a 2-9 team's defense."
-   ],
-   "rumor": true
+    "In a film room you look at the depth chart before you look at anything else. So here's Llamageddon's at tight end: Brock Bowers, questionable with an ankle, missed Friday practice, plays the last game Sunday. Behind him, Juwan Johnson, ruled out with a hamstring. Behind him, nothing. The Raiders signed Carter Runyon on Saturday to cover their own depth chart. dcrabb didn't cover his.",
+    "That's soft. Not the player, the planning. Llamageddon leads Breece'sBurdenDeflowered 35.42 to 10.60 with six starters left on each side, so dcrabb has a 24.82-point head start on a team that's been hit worse: Colston Loveland and Tyler Higbee are both Out for rtmcruise, and Matthew Stafford scored 3.6. You don't give a lead like that back because you didn't keep a second tight end on a bench that already has Tyreek Hill, Puka Nacua (IR) and Tyrone Tracy Jr. (IR) taking up space.",
+    "Last week this exact thing happened. Bowers was inactive and sat in the Llamageddon lineup for 0.0 in a 137.80 to 58.52 loss to Lead Nagger. That's on film. You watch it once and you fix it. If Bowers is ruled out at 6:50 Sunday night, dcrabb's only out is a tight end from Monday night's Carolina-Tampa Bay game, and he'd better already have a name picked.",
+    "Word around the facility is dcrabb has been running tight-end routes in his own yard so he can start himself at TE. I'm told he dropped two passes and blamed the wind. None of this is confirmed, and I've seen the guy try to catch a set of keys.",
+    "Bottom line: Llamageddon is 5-6 with 16% playoff odds and gets Stroud of Turin next week without Bowers or Tre Tucker, because the Raiders are on bye. Win this one, and win it with eleven guys who show up. Then go find a second tight end. Don't be soft."
+   ]
   },
   {
    "id": "dale-sunday",
