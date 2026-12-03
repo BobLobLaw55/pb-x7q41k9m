@@ -1,5 +1,5 @@
 {
- "updated": "Wednesday, Dec 2, 2026 · 7:30 AM ET",
+ "updated": "Thursday, Dec 3, 2026 · 7:30 AM ET",
  "week": 13,
  "ticker": [
   [
@@ -41,34 +41,29 @@
  ],
  "wire": [
   {
-   "t": "Dec 1: Saints quarterback Tyler Shough is out indefinitely with a significant AC joint injury in his throwing shoulder, and Spencer Rattler is slated to start, per CBS Sports citing The Ringer. Shough is the only quarterback on the NjigbaR Please! roster.",
-   "src": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/"
-  },
-  {
-   "t": "Dec 2: Wednesday's waiver run went to dcrabb (Sam Roush, $18, over rtmcruise's $0 bid), krunkdd (Cooper Kupp, $16), Br0phy (Buffalo defense, $3) and Pudge247 (Malachi Fields, $0). dstafford4254 didn't put in a claim for a quarterback.",
+   "t": "Dec 2: dstafford4254 found a quarterback, adding Michael Penix Jr. (9.7 points in Week 12) for Tyler Shough, then Anthony Richardson Sr. for Michael Pittman Jr., Will Shipley for Alvin Kamara and the Rams defense for the Browns defense. Penix is in the NjigbaR Please! lineup for Week 13.",
    "src": "Sleeper transactions",
    "url": "https://sleeper.com/leagues/1339786949044473856"
   },
   {
-   "t": "Dec 2: OneSillyBannana added Eagles quarterback Joe Milton (31.74 in Week 12) for Deshaun Watson, then dropped Brian Thomas Jr. for the Philadelphia defense and swapped the Giants defense for Treylon Burks. Milton has started for Philadelphia since Week 9 with Jalen Hurts sidelined.",
-   "src": "Philadelphia Inquirer",
-   "url": "https://www.inquirer.com/eagles/eagles-quarterback-joe-milton-what-to-know-starter-20261104.html"
+   "t": "Nov 21: The Colts waived Daniel Jones and named Anthony Richardson Sr. their starting quarterback; Richardson scored 18.42 in his Week 12 start. The Colts are on bye in Week 13, so he's a NjigbaR Please! stash for the stretch run.",
+   "src": "NFL.com",
+   "url": "https://www.nfl.com/news/colts-waive-daniel-jones-name-anthony-richardson-new-starting-quarterback"
   },
   {
-   "t": "Nov 30: The Browns said Deshaun Watson fractured his left tibial plateau and damaged knee ligaments Sunday night and will miss the rest of the season; Shedeur Sanders is Cleveland's starting quarterback. Watson was on the MY DAD IS DEAD bench.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage"
+   "t": "Dec 2: The rest of Wednesday's free-agent run: Bill_Buttlicker added Shedeur Sanders, Pudge247 the Kansas City defense, RedDevil904 Austin Ekeler and Dalton Schultz (cutting Xavier Hutchinson and Kenny Gainwell, who is on IR), ChuckJ10 AJ Barner and the Saints defense (for Darren Waller and Antonio Williams), FatMikeR the Detroit defense and rtmcruise Colby Parkinson for Tyler Higbee.",
+   "src": "Sleeper transactions",
+   "url": "https://sleeper.com/leagues/1339786949044473856"
   },
   {
-   "t": "Nov 30: Dolphins wide receiver Malik Washington tore an ACL in Sunday's loss to the Jets, coach Jeff Hafley said. Washington started for Ivefallenandicantgetup in Week 12 (3.3).",
-   "src": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50645695/dolphins-third-year-wr-malik-washington-suffered-torn-acl"
+   "t": "Dec 3 lineup check: Llamageddon has an empty WR slot and Jonathan Taylor, Brock Bowers and Tre Tucker (all on bye) in its starting lineup, and Wild Goose Chase has no defense in its DEF slot.",
+   "src": "Sleeper matchups",
+   "url": "https://sleeper.com/leagues/1339786949044473856"
   },
   {
-   "t": "Nov 30: Joe Burrow (ankle) is in line to face the Browns on Sunday, Bengals coach Zac Taylor said, and Tee Higgins (hamstring) has \"an opportunity to play\" though he isn't expected to practice early in the week. Both are on the Lead Nagger roster.",
-   "src": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns"
+   "t": "Dec 1: Saints quarterback Tyler Shough is out indefinitely with a significant AC joint injury in his throwing shoulder, and Spencer Rattler is slated to start, per CBS Sports citing The Ringer. dstafford4254 dropped him Wednesday for Michael Penix Jr.",
+   "src": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/"
   },
   {
    "t": "Week 13: the Ravens, Colts, Raiders and Jets are on bye. That takes out Jonathan Taylor, Brock Bowers and Tre Tucker (Llamageddon), Garrett Wilson, Breece Hall and Zay Flowers (Breece'sBurdenDeflowered), Ashton Jeanty (NjigbaR Please!), Derrick Henry (Ivefallenandicantgetup) and the Jets defense (Wild Goose Chase).",
@@ -76,34 +71,39 @@
    "url": "https://www.espn.com/nfl/scoreboard/_/week/13/year/2026/seasontype/2"
   },
   {
-   "t": "Nov 30: The 49ers are optimistic Brock Purdy (ankle) returns to practice Wednesday, Kyle Shanahan said, after Mac Jones started Sunday's win over Seattle. Purdy is on the Llamageddon bench.",
+   "t": "Nov 30: Joe Burrow (ankle) is in line to face the Browns on Sunday, Bengals coach Zac Taylor said, and Tee Higgins (hamstring) has \"an opportunity to play\" though he isn't expected to practice early in the week. Both are on the Lead Nagger roster.",
    "src": "ESPN",
-   "url": "https://www.espn.com/nfl/story/_/id/50647675/49ers-optimistic-qb-purdy-return-practice-week"
+   "url": "https://www.espn.com/nfl/story/_/id/50647418/bengals-joe-burrow-ankle-line-face-browns"
+  },
+  {
+   "t": "Nov 30: The Browns said Deshaun Watson fractured his left tibial plateau and damaged knee ligaments Sunday night and will miss the rest of the season; Shedeur Sanders is Cleveland's starting quarterback. Watson was on the MY DAD IS DEAD bench.",
+   "src": "ESPN",
+   "url": "https://www.espn.com/nfl/story/_/id/50646751/browns-qb-deshaun-watson-tibial-fracture-ligament-damage"
   }
  ],
  "stories": [
   {
    "id": "qb13",
-   "kicker": "Quarterback Crisis",
-   "title": "NjigbaR Please! has one quarterback, he's out indefinitely, and dstafford4254 slept through the waiver run",
-   "dek": "Tyler Shough has a busted throwing shoulder. The projected 3 seed has no backup, no FAAB and a 5.5-point line against a team that's already eliminated.",
+   "kicker": "Quarterback Crisis, Solved",
+   "title": "dstafford4254 wakes up: NjigbaR Please! grabs Michael Penix Jr., stashes Anthony Richardson Sr. and cuts Alvin Kamara",
+   "dek": "Yesterday the projected 3 seed had one quarterback and he was hurt. Now it has two, one of them on bye. The line moved a point.",
    "body": [
-    "Tyler Shough is out indefinitely with a significant AC joint injury in his throwing shoulder, CBS Sports reported Tuesday afternoon citing The Ringer, and Spencer Rattler is slated to start for New Orleans. Shough played all of the Saints' 19-9 loss to Cincinnati and scored 13.22 for NjigbaR Please! in Week 12. He's started nine games for dstafford4254 and averaged 15.28 in them. He is also, as of this morning, the only quarterback on the roster.",
-    "Waivers ran at 3:05 AM ET. dcrabb paid $18 for a tight end, krunkdd paid $16 for Cooper Kupp, Br0phy paid $3 for a bye-week defense, and dstafford4254 put in nothing. To be fair, there's not much to put in with: NjigbaR Please! has spent all $200 of its FAAB, so any claim was a $0 claim. But free agency is open right now and it costs nothing. J.J. McCarthy was dropped by Pudge247 at 6:01 AM ET. Baker Mayfield, who started Weeks 1 and 2 for this exact team, is sitting there. So is Michael Penix Jr. Geno Smith, who started Week 8 for dstafford4254, and Jacoby Brissett are out there too, but the Jets and Ravens are on bye.",
-    "The stakes: NjigbaR Please! is 8-4, a game behind Lawrence of a Labia and Ivefallenandicantgetup for the two byes, and the simulator still has it as the 3 seed in virtually every run. The simulator works off scoring averages; it doesn't know the quarterback is hurt. Ashton Jeanty is on the Raiders bye, Kyren Williams (toe) and Denzel Boston (quadriceps) are Questionable per Sleeper, and the line against Achane in the Membrane moved from 4.5 to 5.5 overnight because of Shough.",
-    "So here's the deal, dstafford4254. Achane in the Membrane is 4-8 and out of it, which means MakeItRains has nothing to play for except ruining your week, and that's the most dangerous kind of manager there is. Go get a quarterback before Thursday. The commish will be watching the transaction log like it's the last two minutes of a playoff game, which, for you, it kind of is."
+    "Yesterday's edition went to press with NjigbaR Please! holding exactly one quarterback, Tyler Shough, who is out indefinitely with an AC joint injury in his throwing shoulder (CBS Sports). By Wednesday afternoon dstafford4254 had fixed it the only way someone with $0 of FAAB can: free agency. Michael Penix Jr. came in for Shough, and he's already in the Week 13 lineup. Penix threw 21 passes and scored 9.7 points in Week 12. Shough scored 14.22 that week and 15.28 the week before, so this is a downgrade on paper, but a quarterback who can play beats one who can't, and I'll say that slowly for anyone who started Brock Bowers twice.",
+    "Then dstafford4254 kept going. Anthony Richardson Sr. replaced Michael Pittman Jr. The Colts waived Daniel Jones and named Richardson the starter (NFL.com), and he scored 18.42 in his Week 12 start, better than either Penix or Shough. The catch: the Colts are on bye in Week 13, so Richardson is a playoff stash, not a Thursday answer. Will Shipley (Questionable, foot, per Sleeper) replaced Alvin Kamara, who scored 2.3 in Week 12 and 7.2 in Week 11, and the Rams defense, which plays the Chiefs tonight, replaced Cleveland's.",
+    "The line moved a point. Achane in the Membrane opened as a 5.5-point favorite with three points of nudge for Shough and Ashton Jeanty (Raiders bye). With a real quarterback in the lineup, the nudge is down to two for the Jeanty bye, so it's Achane in the Membrane by 4.5, a 56% favorite. Season PPG: Achane in the Membrane 126.05, NjigbaR Please! 123.47. Kyren Williams no longer carries an injury designation on Sleeper.",
+    "Why it matters: NjigbaR Please! is 8-4 and the simulator's projected 3 seed, a game behind Lawrence of a Labia and Ivefallenandicantgetup for a bye. A loss to a 4-8 team that's already eliminated would make Week 14 against Nothing to see here a must-win. dstafford4254 slept through the waiver run and still ended Wednesday with two starting quarterbacks. Annoying. Effective. Mostly annoying."
    ]
   },
   {
    "id": "wire13",
    "kicker": "Waiver Wire",
-   "title": "Waiver Wire: dcrabb pays $18 for a backup tight end, krunkdd buys Cooper Kupp, and OneSillyBannana goes to Philadelphia",
-   "dek": "The full Wednesday run, the free-agent adds since, the Week 12 log, and FAAB by team.",
+   "title": "Waiver Wire: Wednesday was a free-for-all. dstafford4254 finds a QB, RedDevil904 grabs Austin Ekeler, and Bill_Buttlicker adds a third quarterback",
+   "dek": "Wednesday's claims, the 15 free-agent moves after them, the Week 12 log, and FAAB by team.",
    "body": [
-    "WAIVER CLAIMS, WEDNESDAY DEC 2 (3:05 AM ET). dcrabb claimed Sam Roush for $18 (dropped Tai Felton); rtmcruise bid $0 on Roush and lost. krunkdd claimed Cooper Kupp for $16 (no drop). Br0phy claimed the Buffalo defense for $3 (dropped the Jets defense, which is on bye). Pudge247 claimed Malachi Fields for $0 (dropped Dohnte Meyers). That's it: four claims, $37 spent. The run before that (Wednesday, Nov 25): OneSillyBannana claimed the Giants defense and Deshaun Watson for $0, dstafford4254 the Cleveland defense for $0, MakeItRains the Cincinnati defense for $2, rtmcruise Tyler Higbee for $0 and Pudge247 Jack Bech for $0.",
-    "FREE-AGENT ADDS SINCE THE RUN. OneSillyBannana added Joe Milton (dropped Deshaun Watson), the Philadelphia defense (dropped Brian Thomas Jr.) and Treylon Burks (dropped the Giants defense). Pudge247 dropped Corey Kiner and J.J. McCarthy outright. Week 12 free-agent adds, for the record: RedDevil904 Sam Darnold (for Aaron Rodgers); krunkdd the Washington defense and Hunter Henry; FatMikeR Mack Hollins and the New England defense; Pudge247 Ted Hurst III, Josh Cameron, J.J. McCarthy and Dohnte Meyers; dcrabb Zonovan Knight and Tai Felton; OneSillyBannana Brian Thomas Jr. and the Tampa Bay defense; rtmcruise Tank Dell.",
-    "FAAB SPENT (of $200): rtmcruise $200, dstafford4254 $200, RedDevil904 $200, OneSillyBannana $200, ChuckJ10 $151, Pudge247 $150, MakeItRains $119, krunkdd $100, Br0phy $53, dcrabb $36, Bill_Buttlicker $9, FatMikeR $0. No trades since Nov 19.",
-    "THE TAKES. Roush makes sense for dcrabb: Brock Bowers is Out (ankle) and on the Raiders bye, Juwan Johnson is Questionable (hamstring), and Bowers scored 0.0 in the Llamageddon lineup last week. Roush caught 5 of 5 targets for 31 yards Sunday with Colston Loveland out. Kupp replaces Malik Washington (torn ACL) for krunkdd. Milton for OneSillyBannana is fine, since Watson is done for the year. Dropping Brian Thomas Jr. (1.7 points in Week 12, 50.1 all season on Sleeper's stat page) for a defense is defensible. Not claiming a quarterback when your only one is out indefinitely is not, dstafford4254. FatMikeR still hasn't spent a dollar and is 5-7."
+    "WAIVER CLAIMS, WEDNESDAY DEC 2 (3:05 AM ET). dcrabb claimed Sam Roush for $18 (dropped Tai Felton); rtmcruise bid $0 on Roush and lost. krunkdd claimed Cooper Kupp for $16 (no drop). Br0phy claimed the Buffalo defense for $3 (dropped the Jets defense, which is on bye). Pudge247 claimed Malachi Fields for $0 (dropped Dohnte Meyers). Four claims, $37 spent. The run before that (Wednesday, Nov 25): OneSillyBannana claimed the Giants defense and Deshaun Watson for $0, dstafford4254 the Cleveland defense for $0, MakeItRains the Cincinnati defense for $2, rtmcruise Tyler Higbee for $0 and Pudge247 Jack Bech for $0.",
+    "FREE-AGENT ADDS SINCE THE RUN (all $0). dstafford4254: Michael Penix Jr. (dropped Tyler Shough), Anthony Richardson Sr. (dropped Michael Pittman Jr.), Will Shipley (dropped Alvin Kamara), the Rams defense (dropped the Browns defense). RedDevil904: Austin Ekeler (dropped Xavier Hutchinson), Dalton Schultz (after dropping Kenny Gainwell, on IR). ChuckJ10: AJ Barner (dropped Darren Waller), the Saints defense (dropped Antonio Williams, who is Out ahead of meniscus surgery). OneSillyBannana: Joe Milton (dropped Deshaun Watson), the Philadelphia defense (dropped Brian Thomas Jr.), Treylon Burks (dropped the Giants defense). Pudge247: the Kansas City defense (dropped Germie Bernard), after cutting Corey Kiner and J.J. McCarthy. Bill_Buttlicker: Shedeur Sanders (no drop). FatMikeR: the Detroit defense (dropped New England's). rtmcruise: Colby Parkinson (dropped Tyler Higbee).",
+    "WEEK 12 FREE-AGENT LOG, for the record: RedDevil904 Sam Darnold (for Aaron Rodgers); krunkdd the Washington defense and Hunter Henry; FatMikeR Mack Hollins and the New England defense; Pudge247 Ted Hurst III, Josh Cameron, J.J. McCarthy and Dohnte Meyers; dcrabb Zonovan Knight and Tai Felton; OneSillyBannana Brian Thomas Jr. and the Tampa Bay defense; rtmcruise Tank Dell. FAAB SPENT (of $200): rtmcruise $200, dstafford4254 $200, RedDevil904 $200, OneSillyBannana $200, ChuckJ10 $151, Pudge247 $150, MakeItRains $119, krunkdd $100, Br0phy $53, dcrabb $36, Bill_Buttlicker $9, FatMikeR $0. No trades since Nov 19.",
+    "THE TAKES. Penix for Shough is the move dstafford4254 had to make, and Richardson for Pittman is a smart playoff stash with the Colts on bye. Ekeler (Questionable, knee, per Sleeper) is a fine dart for RedDevil904, and Schultz is already in the Stroud of Turin lineup at tight end. ChuckJ10 dumping Darren Waller after a one-catch Monday night is fair. Bill_Buttlicker now rosters Trevor Lawrence, Fernando Mendoza and Shedeur Sanders, which is two more quarterbacks than a one-QB league needs and one more than yesterday. FatMikeR still hasn't spent a dollar."
    ]
   },
   {
@@ -113,7 +113,8 @@
    "dek": "Ravens, Colts, Raiders and Jets are off. Shough, Malik Washington and Deshaun Watson are out. Here's every league designation.",
    "body": [
     "BYES. The Ravens, Colts, Raiders and Jets are off in Week 13. Llamageddon loses Jonathan Taylor, Brock Bowers and Tre Tucker. Breece'sBurdenDeflowered loses Garrett Wilson, Breece Hall, Zay Flowers and Braelon Allen. NjigbaR Please! loses Ashton Jeanty, Ivefallenandicantgetup loses Derrick Henry, and Achane in the Membrane loses Adonai Mitchell. Br0phy already replaced the Jets defense with Buffalo's.",
-    "OUT. Tyler Shough is out indefinitely with an AC joint injury in his throwing shoulder (CBS Sports); he's the only quarterback NjigbaR Please! has. Malik Washington tore an ACL, per Dolphins coach Jeff Hafley (Ivefallenandicantgetup). The Browns said Deshaun Watson will miss the rest of the season, and OneSillyBannana dropped him Wednesday. Antonio Williams (Nothing to see here) is Doubtful per Sleeper ahead of meniscus surgery. Also Out per Sleeper: Brock Bowers (Llamageddon), Colston Loveland (Breece'sBurdenDeflowered), Drake Maye (Wild Goose Chase bench) and Omar Cooper Jr. (Stroud of Turin bench).",
+    "OUT. Tyler Shough is out indefinitely with an AC joint injury in his throwing shoulder (CBS Sports); dstafford4254 cut him Wednesday for Michael Penix Jr. Malik Washington tore an ACL, per Dolphins coach Jeff Hafley (Ivefallenandicantgetup). The Browns said Deshaun Watson will miss the rest of the season. Antonio Williams is Out per Sleeper ahead of meniscus surgery, and ChuckJ10 dropped him for the Saints defense. Also Out per Sleeper: Brock Bowers (Llamageddon), Colston Loveland (Breece'sBurdenDeflowered), Drake Maye (Wild Goose Chase bench) and Omar Cooper Jr. (Stroud of Turin bench).",
+    "LINEUP HOLES as of Thursday morning: Llamageddon has an empty WR slot plus Jonathan Taylor, Brock Bowers and Tre Tucker, all on bye, in its starting lineup. Wild Goose Chase has nothing in its DEF slot; the Buffalo defense Br0phy paid $3 for is on the bench. Both have until their players' kickoffs to fix it.",
     "PROBABLY PLAYING. Joe Burrow (ankle) is in line to face the Browns per Zac Taylor, and Tee Higgins (hamstring) has \"an opportunity to play\" (both Lead Nagger, both Questionable per Sleeper). The 49ers are optimistic Brock Purdy returns to practice Wednesday (Llamageddon bench).",
     "QUESTIONABLE PER SLEEPER. DeVonta Smith (back) and Brenton Strange (concussion), Lawrence of a Labia. Kyren Williams (toe) and Denzel Boston (quadriceps), NjigbaR Please!. Christian Watson (concussion), Wild Goose Chase. Saquon Barkley (neck) and Treylon Burks (hip), MY DAD IS DEAD. Cam Skattebo (calf), Deebo Samuel Sr. (shoulder) and Mack Hollins (ankle), Bijan is your daddy. Caleb Williams (undisclosed), Nothing to see here. Jordan Addison (thumb), Lead Nagger. Juwan Johnson (hamstring), Llamageddon. Josh Jacobs (finger) and Tyler Higbee (chest), Breece'sBurdenDeflowered. Dallas Goedert, Parker Washington and Kenny Gainwell (all shoulder), Stroud of Turin. Bhayshul Tuten (ankle), Ivefallenandicantgetup. Check Friday's reports before you set anything."
    ]
@@ -124,7 +125,7 @@
    "title": "Playoff Race: Lead Nagger is still the title pick at 23%, and Bijan is your daddy made it in once in 20,000 tries",
    "dek": "Six teams are at 90% or better. Two 6-6 teams are fighting for the scraps.",
    "body": [
-    "The simulator ran the last two weeks 20,000 times with the real schedule. Ivefallenandicantgetup (9-3, 10.3 projected wins) and Lawrence of a Labia (9-3, 10.0) made the playoffs every time, NjigbaR Please! (8-4) in virtually every run, Lead Nagger 98%, Stroud of Turin 95% and Wild Goose Chase 90%. Breece'sBurdenDeflowered is at 10%, Llamageddon at 7%, and Bijan is your daddy is down to zero. The simulator runs on scoring averages, so it doesn't know NjigbaR Please! currently has no healthy quarterback.",
+    "The simulator ran the last two weeks 20,000 times with the real schedule. Ivefallenandicantgetup (9-3, 10.3 projected wins) and Lawrence of a Labia (9-3, 10.0) made the playoffs every time, NjigbaR Please! (8-4) in virtually every run, Lead Nagger 98%, Stroud of Turin 95% and Wild Goose Chase 90%. Breece'sBurdenDeflowered is at 10%, Llamageddon at 7%, and Bijan is your daddy is down to zero. The simulator runs on scoring averages, so it doesn't care that NjigbaR Please! swapped Tyler Shough for Michael Penix Jr. on Wednesday.",
     "Projected bracket: Lead Nagger over Stroud of Turin (54%) and Wild Goose Chase over NjigbaR Please! (53%) in the wild card round, Lead Nagger over Ivefallenandicantgetup (65%) and Wild Goose Chase over Lawrence of a Labia (54%) in the semis, and Lead Nagger over Wild Goose Chase (58%) for the Aniston. Every playoff game goes to the higher-scoring team, which is why the two byes lose: Ivefallenandicantgetup scores 119.98 a week and Lawrence of a Labia 122.26, seventh and sixth in the league.",
     "Title odds from the full simulation: Lead Nagger 23%, Stroud of Turin 18%, Lawrence of a Labia 17%, Ivefallenandicantgetup 15%, NjigbaR Please! 14%, Wild Goose Chase 12%, Breece'sBurdenDeflowered 1%.",
     "The games that matter: Lead Nagger vs. Wild Goose Chase this week (Lead Nagger by 6.5), Achane in the Membrane vs. NjigbaR Please! (Achane in the Membrane by 5.5, with Tyler Shough out), then Lawrence of a Labia vs. Stroud of Turin and Breece'sBurdenDeflowered vs. Wild Goose Chase in Week 14. Breece'sBurdenDeflowered and Llamageddon both need to win out and get help."
@@ -343,7 +344,7 @@
    "own": "RedDevil904",
    "rec": "7-5",
    "ap": "81-51",
-   "take": "Trailed Achane in the Membrane by 44.30 after Sunday and won by 27.90 behind Chuba Hubbard (44.0) and Jalen Coker (28.2). Second in scoring at 129.74, 81-51 in all-play, 18% to win it all. Next: Llamageddon, favored by 19.5."
+   "take": "Trailed Achane in the Membrane by 44.30 after Sunday and won by 27.90 behind Chuba Hubbard (44.0) and Jalen Coker (28.2). Second in scoring at 129.74, 81-51 in all-play, 18% to win it all. Next: Llamageddon, favored by 19.5. Added Austin Ekeler and Dalton Schultz Wednesday."
   },
   {
    "rk": 3,
@@ -370,7 +371,7 @@
    "own": "dstafford4254",
    "rec": "8-4",
    "ap": "78-54",
-   "take": "Lost by 1.04 when Tetairoa McMillan came up 1.05 short on Monday night. Now Tyler Shough, the only quarterback on the roster, is out indefinitely (CBS Sports), and dstafford4254 made no waiver claim. Next: Achane in the Membrane as a 5.5-point underdog with Ashton Jeanty on bye."
+   "take": "Lost by 1.04 when Tetairoa McMillan came up 1.05 short on Monday night. Lost Tyler Shough (shoulder) indefinitely, then dstafford4254 added Michael Penix Jr. and Anthony Richardson Sr. as free agents Wednesday. Next: Achane in the Membrane as a 4.5-point underdog with Ashton Jeanty on bye."
   },
   {
    "rk": 6,
@@ -388,7 +389,7 @@
    "own": "MakeItRains",
    "rec": "4-8",
    "ap": "71-61",
-   "take": "Led by 44.30 after Sunday and lost to a Monday night. 126.05 a week, third in the league, and 4-8 with zero playoff odds. Next: NjigbaR Please!, favored by 5.5 now that Tyler Shough is out."
+   "take": "Led by 44.30 after Sunday and lost to a Monday night. 126.05 a week, third in the league, and 4-8 with zero playoff odds. Next: NjigbaR Please!, favored by 4.5."
   },
   {
    "rk": 8,
@@ -459,7 +460,7 @@
    ],
    "body": [
     "Wild Goose Chase beat MY DAD IS DEAD 127.42 to 119.58 and didn't cover 23.5. D'Andre Swift scored 29.2 and CeeDee Lamb 20.4, and Br0phy had Bryce Young's 20.16 and Tyler Warren's 12.3 on the bench while Jordan Love (8.62) and Tucker Kraft (3.4) started.",
-    "7-5, the projected 6 seed at 90%, and the simulator's pick to reach the final. Week 13 is Lead Nagger as a 6.5-point underdog, then Breece'sBurdenDeflowered. Br0phy claimed the Buffalo defense for $3 to cover the Jets bye."
+    "7-5, the projected 6 seed at 90%, and the simulator's pick to reach the final. Week 13 is Lead Nagger as a 6.5-point underdog, then Breece'sBurdenDeflowered. Br0phy claimed the Buffalo defense for $3 to cover the Jets bye. As of Thursday morning, the DEF slot is empty and Buffalo is on the bench."
    ]
   },
   {
@@ -499,17 +500,17 @@
     "Big Nick Energy (2023 champ)",
     "The Glass Menagerie (2025)"
    ],
-   "w7": "vs. Achane in the Membrane · underdog by 5.5",
+   "w7": "vs. Achane in the Membrane · underdog by 4.5",
    "inj": [
     "Ashton Jeanty: Raiders on bye Week 13",
-    "Tyler Shough (shoulder - ac joint): Out per Sleeper; out indefinitely with an AC joint injury in his throwing shoulder, per CBS Sports; the only QB on the roster",
     "Mike Washington Jr.: Raiders on bye Week 13",
-    "Denzel Boston (quadriceps): Questionable per Sleeper",
-    "Kyren Williams (toe): Questionable per Sleeper"
+    "Anthony Richardson Sr.: Colts on bye Week 13; named the Colts' starter after they waived Daniel Jones (NFL.com)",
+    "Will Shipley (foot): Questionable per Sleeper",
+    "Denzel Boston (quadriceps): Questionable per Sleeper"
    ],
    "body": [
     "NjigbaR Please! lost to Ivefallenandicantgetup 126.64 to 125.60. Going into Monday night, Tetairoa McMillan needed 14.75 and caught 6 for 77 (13.7). Jaxon Smith-Njigba scored 27.8, and the bench had 13.30 on it, so there was no lineup that saved it.",
-    "8-4, fifth in points, 78-54 in all-play and the projected 3 seed. Then Tyler Shough went out indefinitely with a shoulder injury, and he's the only quarterback on the roster. dstafford4254 has $0 of FAAB left and made no claim Wednesday, so it's a free-agent pickup or nothing before Thursday. Week 13 is Achane in the Membrane as a 5.5-point underdog with Ashton Jeanty on bye, then Nothing to see here."
+    "8-4, fifth in points, 78-54 in all-play and the projected 3 seed. Tyler Shough went out indefinitely with a shoulder injury, and dstafford4254 answered Wednesday with $0 free-agent adds: Michael Penix Jr. (for Shough), Anthony Richardson Sr. (for Michael Pittman Jr.), Will Shipley (for Alvin Kamara) and the Rams defense. Week 13 is Achane in the Membrane as a 4.5-point underdog with Ashton Jeanty on bye, then Nothing to see here."
    ]
   },
   {
@@ -535,7 +536,7 @@
    ],
    "body": [
     "Lead Nagger lost 154.26 to 124.74 to Lawrence of a Labia, and it was the best possible Lead Nagger lineup: Emeka Egbuka 20.4 on Monday night, Omarion Hampton 19.9, Emmett Johnson 19.6, Joe Burrow 19.14. Nobody on the bench would have helped. Sometimes the other guy just has DeVonta Smith.",
-    "Now 7-5, still first in points (1,594.28) and all-play (84-48), and the title favorite at 23%. Week 13 is Wild Goose Chase in the game of the week, then Bijan is your daddy. Win both and Pudge247 is in. Pudge247 claimed Malachi Fields for $0 and cut Corey Kiner and J.J. McCarthy."
+    "Now 7-5, still first in points (1,594.28) and all-play (84-48), and the title favorite at 23%. Week 13 is Wild Goose Chase in the game of the week, then Bijan is your daddy. Win both and Pudge247 is in. Pudge247 claimed Malachi Fields for $0 and cut Corey Kiner and J.J. McCarthy. Added the Kansas City defense (for Germie Bernard) Wednesday."
    ]
   },
   {
@@ -565,7 +566,7 @@
    ],
    "body": [
     "Llamageddon beat Breece'sBurdenDeflowered 95.02 to 60.20 with an inactive Brock Bowers in the lineup again. Jonathan Taylor scored 32.9 and Drake London 16.8, and that was plenty.",
-    "6-6 with 7% playoff odds. dcrabb paid $18 on waivers for Bears tight end Sam Roush (dropped Tai Felton) to cover Brock Bowers, who's Out and on bye anyway. Week 13 is Stroud of Turin as a 19.5-point underdog with Taylor, Bowers and Tre Tucker on bye, then Achane in the Membrane. dcrabb needs two wins and help."
+    "6-6 with 7% playoff odds. dcrabb paid $18 on waivers for Bears tight end Sam Roush (dropped Tai Felton) to cover Brock Bowers, who's Out and on bye anyway. Week 13 is Stroud of Turin as a 19.5-point underdog with Taylor, Bowers and Tre Tucker on bye, then Achane in the Membrane. dcrabb needs two wins and help. As of Thursday morning, the Llamageddon lineup has an empty WR slot and Taylor, Bowers and Tucker still in it."
    ]
   },
   {
@@ -586,13 +587,13 @@
    "inj": [
     "Omar Cooper Jr. (ankle): Out per Sleeper",
     "Dallas Goedert (shoulder): Questionable per Sleeper",
-    "Kenny Gainwell (shoulder): Questionable per Sleeper",
     "Romeo Doubs (shoulder): IR per Sleeper",
-    "Parker Washington (shoulder): Questionable per Sleeper"
+    "Parker Washington (shoulder): Questionable per Sleeper",
+    "Austin Ekeler (knee): Questionable per Sleeper"
    ],
    "body": [
     "Stroud of Turin trailed Achane in the Membrane 124.54 to 80.24 after Sunday and won 152.44 to 124.54. Chuba Hubbard ran for 198 yards and three touchdowns (44.0) and Jalen Coker caught 6 for 162 and a score (28.2). Ja'Marr Chase scored 2.5 and Dallas Goedert 1.9, and it didn't matter.",
-    "7-5, second in points, 81-51 in all-play, 95% playoff odds and 18% to win it all. Next is Llamageddon as a 19.5-point favorite, then Lawrence of a Labia in Week 14."
+    "7-5, second in points, 81-51 in all-play, 95% playoff odds and 18% to win it all. Next is Llamageddon as a 19.5-point favorite, then Lawrence of a Labia in Week 14. RedDevil904 added Austin Ekeler (for Xavier Hutchinson) and Dalton Schultz (after cutting Kenny Gainwell, on IR) Wednesday."
    ]
   },
   {
@@ -607,7 +608,7 @@
    "past": [
     "Gibbs Your Balls A Tug (2025 runner-up)"
    ],
-   "w7": "vs. NjigbaR Please! · favored by 5.5 (57%)",
+   "w7": "vs. NjigbaR Please! · favored by 4.5 (56%)",
    "inj": [
     "Adonai Mitchell: Jets on bye Week 13",
     "De'Zhaun Stribling (ankle): IR per Sleeper",
@@ -615,7 +616,7 @@
    ],
    "body": [
     "Achane in the Membrane led Stroud of Turin by 44.30 after Sunday and lost 152.44 to 124.54. Jahmyr Gibbs scored 49.2 and Blake Corum 28.5, and MakeItRains benched Adonai Mitchell (16.5) and Marvin Harrison Jr. (16.3) for Matthew Golden (4.9) and Rashee Rice (3.9). The best possible lineup was 154.64. That would have won.",
-    "4-8, eliminated, third in scoring and the most points against in the league. Week 13: NjigbaR Please! as a 5.5-point favorite, now that Tyler Shough is out,, with a chance to wreck somebody's bye."
+    "4-8, eliminated, third in scoring and the most points against in the league. Week 13: NjigbaR Please! as a 4.5-point favorite, with a chance to wreck somebody's bye."
    ]
   },
   {
@@ -641,7 +642,7 @@
    ],
    "body": [
     "Lawrence of a Labia beat Lead Nagger 154.26 to 124.74 as a 14.5-point underdog. DeVonta Smith caught 11 for 200 and two scores (45.0), Christian McCaffrey scored 19.1 and Trevor Lawrence 16.42. Bill_Buttlicker also left 66.16 on the bench, including Tyler Allgeier (16.6) and Kyle Monangai (15.9) while DJ Moore scored 3.5. The commish would like it noted that he's still the commish.",
-    "9-3, three straight wins and 100% in the simulator, but only the projected 2 seed behind Ivefallenandicantgetup on projected wins. Next: Breece'sBurdenDeflowered, which has three starters on bye, then Stroud of Turin."
+    "9-3, three straight wins and 100% in the simulator, but only the projected 2 seed behind Ivefallenandicantgetup on projected wins. Next: Breece'sBurdenDeflowered, which has three starters on bye, then Stroud of Turin. Bill_Buttlicker added Shedeur Sanders Wednesday, giving Lawrence of a Labia three quarterbacks: Trevor Lawrence, Fernando Mendoza and Sanders."
    ]
   },
   {
@@ -663,7 +664,6 @@
     "Braelon Allen: Jets on bye Week 13",
     "Jonathon Brooks (abdomen): IR per Sleeper",
     "Colston Loveland (knee): Out per Sleeper; sprained MCL, week-to-week (ESPN)",
-    "Tyler Higbee (chest): Questionable per Sleeper",
     "Josh Jacobs (finger): Questionable per Sleeper",
     "A.J. Brown (hamstring): IR per Sleeper",
     "Garrett Wilson: Jets on bye Week 13",
@@ -672,7 +672,7 @@
    ],
    "body": [
     "Breece'sBurdenDeflowered scored 60.20, the low of the week, and lost to Llamageddon by 34.82. Matthew Stafford scored 3.6 while Cam Ward's 24.42 sat on the bench, and the best possible lineup was 96.92, which would have won. Zay Flowers (23.0) was the only starter above 11.4.",
-    "6-6 with 10% playoff odds, and Week 13 brings Lawrence of a Labia with Garrett Wilson, Breece Hall and Zay Flowers on bye. Then Wild Goose Chase. rtmcruise has spent all 200 FAAB dollars."
+    "6-6 with 10% playoff odds, and Week 13 brings Lawrence of a Labia with Garrett Wilson, Breece Hall and Zay Flowers on bye. Then Wild Goose Chase. rtmcruise has spent all 200 FAAB dollars. rtmcruise swapped Tyler Higbee for Colby Parkinson Wednesday."
    ]
   },
   {
@@ -693,7 +693,7 @@
    ],
    "body": [
     "Bijan is your daddy led Nothing to see here 130.50 to 127.86 going into Monday night and lost by 30.46 when Bucky Irving scored 30.7. Bijan Robinson scored 26.3 and Trey McBride 18.7, but Jayden Daniels scored 7.1 while Jacory Croskey-Merritt's 15.7 sat on the bench.",
-    "5-7 and made the playoffs in 1 of 20,000 simulations. Trey McBride is half of the Week 12 payout tie, pending a commish ruling. Next: MY DAD IS DEAD as a 9.5-point favorite."
+    "5-7 and made the playoffs in 1 of 20,000 simulations. Trey McBride is half of the Week 12 payout tie, pending a commish ruling. Next: MY DAD IS DEAD as a 9.5-point favorite. FatMikeR swapped the New England defense for Detroit's Wednesday."
    ]
   },
   {
@@ -714,12 +714,11 @@
    "w7": "vs. Ivefallenandicantgetup · underdog by 9.5",
    "inj": [
     "Michael Wilson (neck): IR per Sleeper",
-    "Caleb Williams (undisclosed): Questionable per Sleeper",
-    "Antonio Williams (knee - meniscus): Doubtful per Sleeper; meniscus surgery coming, timetable unclear (ESPN)"
+    "Caleb Williams (undisclosed): Questionable per Sleeper"
    ],
    "body": [
     "Nothing to see here beat Bijan is your daddy 160.96 to 130.50, the high score of Week 12, and snapped a seven-game losing streak. Bucky Irving scored 30.7 on Monday night, the Steelers defense 29.0 and Caleb Williams 26.3, and Rhamondre Stevenson scored 42.0 on the bench. The best possible lineup was 195.40.",
-    "3-9 and eliminated. Week 13: Ivefallenandicantgetup as a 9.5-point underdog, then NjigbaR Please!. ChuckJ10 gets to pick who doesn't get a bye."
+    "3-9 and eliminated. Week 13: Ivefallenandicantgetup as a 9.5-point underdog, then NjigbaR Please!. ChuckJ10 gets to pick who doesn't get a bye. ChuckJ10 added AJ Barner (for Darren Waller) and the Saints defense (for Antonio Williams, Out ahead of meniscus surgery) Wednesday."
    ]
   },
   {
@@ -903,8 +902,8 @@
     "60.20 last week with Cam Ward's 24.42 on the bench, and now Garrett Wilson, Breece Hall and Zay Flowers are all on bye against a 9-3 team. 13.5-point underdog with 10% playoff odds. Start trying."
    ],
    [
-    "NjigbaR Please!",
-    "One quarterback on the roster, Tyler Shough, and he's out indefinitely with a busted throwing shoulder (CBS Sports). The waiver run came and went at 3:05 AM ET without a dstafford4254 claim, Ashton Jeanty is on bye, and the projected 3 seed is a 5.5-point underdog to a 4-8 team. Free agents cost $0. Start trying."
+    "Llamageddon",
+    "Thursday morning lineup: an empty WR slot, plus Jonathan Taylor, Brock Bowers and Tre Tucker, all on bye. That's four zeroes against a team that scored 72.20 on one Monday night. 6-6, 7% playoff odds, 19.5-point underdog. dcrabb paid $18 for a tight end and hasn't set the lineup he bought him for. Start trying."
    ]
   ],
   "gfy": [
@@ -928,7 +927,7 @@
    "dog": "Wild Goose Chase",
    "spread": "-6.5",
    "total": "258.8",
-   "note": "The projected 4 and 6 seeds, both 7-5, and the biggest total on the board. Lead Nagger has the league's best scoring average and all-play record (84-48) and played a perfect lineup in Week 12 and still lost by 29.52. Season PPG: Lead Nagger 132.86, Wild Goose Chase 125.93 (gap 6.93). No nudge anymore: Br0phy claimed the Buffalo defense for $3 to cover the Jets bye, and Christian Watson (concussion) is now Questionable instead of Out per Sleeper. Joe Burrow is in line to play, per Zac Taylor.",
+   "note": "The projected 4 and 6 seeds, both 7-5, and the biggest total on the board. Lead Nagger has the league's best scoring average and all-play record (84-48) and played a perfect lineup in Week 12 and still lost by 29.52. Season PPG: Lead Nagger 132.86, Wild Goose Chase 125.93 (gap 6.93). No nudge anymore: Br0phy claimed the Buffalo defense for $3 to cover the Jets bye, and Christian Watson (concussion) is now Questionable instead of Out per Sleeper. Joe Burrow is in line to play, per Zac Taylor. As of Thursday morning, Wild Goose Chase has no defense in its DEF slot.",
    "prob": 58
   },
   {
@@ -936,7 +935,7 @@
    "dog": "Llamageddon",
    "spread": "-19.5",
    "total": "244.5",
-   "note": "Stroud of Turin scored 72.20 on Monday night alone; Llamageddon loses Jonathan Taylor (32.9 last week), Brock Bowers and Tre Tucker to the Colts and Raiders byes. Season PPG: Stroud of Turin 129.74, Llamageddon 114.81 (gap 14.94). Nudged five points toward Stroud of Turin for the three byes. Llamageddon is 6-6 with 7% playoff odds and needs this one badly.",
+   "note": "Stroud of Turin scored 72.20 on Monday night alone; Llamageddon loses Jonathan Taylor (32.9 last week), Brock Bowers and Tre Tucker to the Colts and Raiders byes. Season PPG: Stroud of Turin 129.74, Llamageddon 114.81 (gap 14.94). Nudged five points toward Stroud of Turin for the three byes. Llamageddon is 6-6 with 7% playoff odds and needs this one badly. As of Thursday morning, Llamageddon also has an empty WR slot and all three bye players still in its lineup.",
    "prob": 74
   },
   {
@@ -958,10 +957,10 @@
   {
    "fav": "Achane in the Membrane",
    "dog": "NjigbaR Please!",
-   "spread": "-5.5",
+   "spread": "-4.5",
    "total": "249.5",
-   "note": "Achane in the Membrane is 4-8 and out of it but scores 126.05 a week; NjigbaR Please! is 8-4 and needs a win to keep pace for a bye. Season PPG: Achane in the Membrane 126.05, NjigbaR Please! 123.47 (gap 2.58). Nudged three points toward Achane in the Membrane: Ashton Jeanty is on the Raiders bye, and Tyler Shough, the only quarterback on the NjigbaR Please! roster, is out indefinitely with a shoulder injury (CBS Sports). Kyren Williams (toe) is Questionable per Sleeper.",
-   "prob": 57
+   "note": "Achane in the Membrane is 4-8 and out of it but scores 126.05 a week; NjigbaR Please! is 8-4 and needs a win to keep pace for a bye. Season PPG: Achane in the Membrane 126.05, NjigbaR Please! 123.47 (gap 2.58). Nudged two points toward Achane in the Membrane for Ashton Jeanty's Raiders bye; the quarterback nudge is gone now that dstafford4254 added Michael Penix Jr. for the injured Tyler Shough. Will Shipley (foot) is Questionable per Sleeper.",
+   "prob": 56
   },
   {
    "fav": "Bijan is your daddy",
@@ -973,6 +972,10 @@
   }
  ],
  "sources": [
+  [
+   "Colts waive Daniel Jones, name Anthony Richardson new starting quarterback (NFL.com)",
+   "https://www.nfl.com/news/colts-waive-daniel-jones-name-anthony-richardson-new-starting-quarterback"
+  ],
   [
    "Tyler Shough injury update: Saints QB reportedly out indefinitely, Spencer Rattler to start (CBS Sports)",
    "https://www.cbssports.com/nfl/news/tyler-shough-injury-update-saints-qb-spencer-rattler/"
@@ -1082,32 +1085,34 @@
    ]
   },
   {
-   "id": "dale-w13",
+   "id": "dale-qb3",
    "by": "dale",
    "kicker": "Lawn Chair Strategy",
-   "title": "Oliver Klozoff's five bye-week moves that are definitely going to work",
-   "dek": "Four teams are on bye and five contenders are short-handed. I have a lawn chair and a plan.",
+   "title": "Oliver Klozoff: Wednesday's free-agent frenzy, graded by a man who has never once checked an injury report",
+   "dek": "Fifteen moves in one day. I watched them all from the lawn chair and I have five numbered opinions, all correct.",
    "body": [
-    "The Ravens, Colts, Raiders and Jets are all off this week, which means Jonathan Taylor, Derrick Henry, Ashton Jeanty, Breece Hall, Garrett Wilson, Zay Flowers and Brock Bowers are all going to score zero. Here is what to do about it, from my lawn chair, which has never steered me wrong except the one time it folded.",
-    "1. rtmcruise: Start all of them anyway. Breece'sBurdenDeflowered scored 60.20 last week WITH those guys playing. With nobody playing, you can't go lower than zero, and zero is only 60.20 worse than last week. That's basically the same. 2. dcrabb: You've started an inactive Brock Bowers two weeks in a row and won once. That's 50%. Start him a third time. The math is the math.",
-    "3. krunkdd: Josh Allen scored 3.54 and you won by 1.04. Therefore if Josh Allen scores zero, you win by 4.58. Start him on the bench and see what happens. 4. Bill_Buttlicker: You left 66.16 points on the bench and won by 29.52. Your best possible lineup was 169.06, which wins by 44.32, which is greedy. Keep benching your best guys. It's humble.",
-    "Sources say FatMikeR has been saving his entire $200 of FAAB since August to bid it all, in one lump, on a single kicker in the championship round, even though this league doesn't use kickers, and that he's been practicing the bid every night by typing \"200\" into a calculator and nodding. None of this is confirmed. I respect it. I'd bid $201.",
-    "5. Everybody: Pick up Joe Milton. He scored 31.74 on Thanksgiving and nobody owns him. I don't know if he's starting this week. I don't check that. Checking is for people without lawn chairs."
+    "Wednesday was the busiest free-agent day of the season: 15 adds after the morning waiver run, every one of them for $0. I don't spend FAAB either. I spend vibes. Here are my grades, in order of how much I agree with myself.",
+    "1. dstafford4254 picked up Anthony Richardson Sr., whose Colts are on bye this week. A+. A quarterback on bye can't throw an interception. Daniel Jones threw 13 of them this year and the Colts waived him. Richardson has thrown zero interceptions in Week 13 so far. Undefeated. Start him over Michael Penix Jr. on Thursday, because zero is a nice round number and 9.7 (Penix's Week 12) isn't.",
+    "2. Bill_Buttlicker now has three quarterbacks: Trevor Lawrence, Fernando Mendoza and Shedeur Sanders. Lawrence of a Labia is 9-3. Three quarterbacks, nine wins. That's three wins per quarterback. Add a fourth and you go 12-3, which is mathematically impossible in a 14-week season, which means it's a lock.",
+    "3. ChuckJ10 dropped Darren Waller after he caught one pass on Monday night, and added AJ Barner. Bad move. One catch is one more catch than I had last season. Loyalty is a stat. They don't track it on Sleeper because it would break the website.",
+    "Word around the lawn is that dcrabb hasn't touched the Llamageddon lineup because he's waiting to see if Jonathan Taylor, Brock Bowers and Tre Tucker show up to their bye weeks anyway \"out of respect,\" and that he left the WR slot empty on purpose so Sam Roush, his $18 tight end, can \"grow into it.\" None of this is confirmed. I think it's the boldest strategy in the league. I'm copying it.",
+    "4. Pudge247 added the Kansas City defense, which plays the Rams tonight, and then started Jacksonville's. Perfect. Never start the defense you just picked up. It hasn't learned your system. 5. FatMikeR swapped the New England defense for Detroit's and still hasn't spent a single FAAB dollar. $200 left with two regular-season weeks to go. That's not hoarding. That's an estate."
    ],
    "rumor": true
   },
   {
-   "id": "gary-flip",
+   "id": "gary-faab",
    "by": "gary",
    "kicker": "By the Numbers",
-   "title": "Connie Lingus: The data proves Lead Nagger is the best team in the league and also the unluckiest, which means it's guaranteed to win",
-   "dek": "A perfect lineup, a 29.52-point loss and 84 all-play wins. I ran the numbers until they agreed with me.",
+   "title": "Connie Lingus: I studied FAAB spending, and the data says the teams that spent the most should have spent negative money",
+   "dek": "The four teams that blew $200 are 22-26. The four that spent $53 or less are 27-21. Correlation is causation if you believe hard enough.",
    "body": [
-    "Let's start with the most important number of Week 12: 124.74. That's what Lead Nagger scored, and it was the best possible Lead Nagger lineup. Every starter was the right call. Pudge247 managed a perfect week and lost by 29.52 because DeVonta Smith scored 45.0. In analytics, we call this a \"negative perfect,\" and it's the strongest predictor of success I've invented this morning.",
-    "Lead Nagger has the most points in the league (1,594.28) and the best all-play record (84-48), which means if it had played everybody every week it would have won 64% of its games. It's actually won 58% (7-5). The gap between those is 6 percentage points, and 6 is the number of teams that make the playoffs. That's not a coincidence. Well, it is. But it's a meaningful one.",
-    "Meanwhile Ivefallenandicantgetup is 9-3 with a 70-62 all-play record, which is 53%. Its real win rate is 75%. That 22-point overperformance is the largest in the league, and in my model overperformance is a renewable resource, like sunlight, or krunkdd getting 3.54 from Josh Allen and winning anyway.",
-    "I'm told that Pudge247 has asked Sleeper to replace the all-play column with a \"vibes-play\" column that he scores himself, and that in the vibes standings Lead Nagger is 132-0, undefeated across every universe including ones where football is played with a frisbee. None of this is confirmed. I would like to see the data.",
-    "Conclusion: the simulator gives Lead Nagger a 23% title chance, the highest in the league, and the projected bracket has it beating Wild Goose Chase in the final 58% of the time. If you add 23 and 58 you get 81, which is very close to 84, its all-play win total. The numbers are converging. I've never been more confident in anything that doesn't mean anything."
+    "Let's go to the spreadsheet. Four teams have spent their entire $200 FAAB budget: rtmcruise (6-6), dstafford4254 (8-4), RedDevil904 (7-5) and OneSillyBannana (1-11). Combined, they're 22-26, a .458 winning percentage. Four teams have spent $53 or less: Br0phy ($53, 7-5), dcrabb ($36, 6-6), Bill_Buttlicker ($9, 9-3) and FatMikeR ($0, 5-7). Combined, 27-21, or .563.",
+    "The conclusion is obvious. Every dollar spent costs you wins. If $200 gets you .458 and an average of $24.50 gets you .563, then by my regression, which is a ruler I laid on the screen, spending negative $300 gets you to 1.000. The league doesn't allow negative bids, which is the single biggest flaw in fantasy football and I've emailed Sleeper about it four times.",
+    "Some will point out that FatMikeR spent $0 and is 5-7, which breaks my model. It doesn't. FatMikeR is the control group. Every great study needs a control group, and every control group needs to miss the playoffs in 19,999 of 20,000 simulations, which Bijan is your daddy did as of yesterday.",
+    "Further proof: dstafford4254 spent $200 and then had to fix his quarterback problem on Wednesday for $0, adding Michael Penix Jr. and Anthony Richardson Sr. for free. The most valuable moves of his season cost nothing. The $200 moves got him a team that's 8-4. If he'd spent nothing all year he'd be, by my math, 12-0. There have only been 12 games. Checks out.",
+    "Sources say Bill_Buttlicker has been running the same study in secret and that his $9 of total FAAB spending is part of a long-term plan to spend exactly $0.01 per point scored, a figure he calls \"the Commissioner's Constant.\" Lawrence of a Labia has scored 1,467.12 points, so he's $5.67 under budget and furious about it. None of this is confirmed. I'd like to peer-review it.",
+    "Bottom line: the most-spending teams are 22-26 and the least-spending teams are 27-21. That's a five-win gap. Five is also the number of days left in Week 13 if you round, which I did. Bid nothing. Win everything."
    ],
    "rumor": true
   }
@@ -1907,7 +1912,7 @@
     "body": [
      "This is the game of the week on stakes and on scoring. Lead Nagger is 7-5 and scores 132.86 a week with an 84-48 all-play record, both the best in the league. Wild Goose Chase is 7-5, scores 125.93 and is 74-58 in all-play. The simulator has Lead Nagger as the 4 seed at 98% and Wild Goose Chase as the 6 seed at 90%, and the winner moves to 8-5 with a week left. The 258.8 total is the highest of Week 13.",
      "The scoring gap is 6.93, and that's the line now: Lead Nagger by 6.5, a 58% favorite. Yesterday it was 7.5 with a point of nudge for the Jets defense bye and Christian Watson's concussion, but Br0phy claimed the Buffalo defense for $3 in this morning's waiver run and Watson has been upgraded to Questionable per Sleeper. Joe Burrow (ankle) is in line to play against Cleveland per Zac Taylor, and Tee Higgins (hamstring) has \"an opportunity to play.\" Pudge247 also added Malachi Fields ($0) and cut J.J. McCarthy.",
-     "Nothing has kicked off yet; the week starts Thursday with Chiefs at Rams. Lead Nagger played its best possible lineup in Week 12 and still lost 154.26 to 124.74, while Wild Goose Chase won by 7.84 with Bryce Young's 20.16 on its bench behind Jordan Love's 8.62. Sunday decides who gets to relax in Week 14."
+     "Nothing has kicked off yet; the week starts Thursday with Chiefs at Rams. Lead Nagger played its best possible lineup in Week 12 and still lost 154.26 to 124.74, while Wild Goose Chase won by 7.84 with Bryce Young's 20.16 on its bench behind Jordan Love's 8.62. Sunday decides who gets to relax in Week 14. One housekeeping note for Br0phy: as of Thursday morning the Wild Goose Chase DEF slot is empty, with the Buffalo defense on the bench."
     ]
    },
    {
@@ -1943,7 +1948,7 @@
     "body": [
      "On paper this one is over. Stroud of Turin is 7-5, scores 129.74 a week (second in the league) and is 81-51 in all-play. Llamageddon is 6-6, scores 114.81 and is 62-70 in all-play, and it won Week 12 with 95.02 because Breece'sBurdenDeflowered scored 60.20.",
      "The scoring gap is 14.94, nudged five points toward Stroud of Turin because Jonathan Taylor (32.9 last week), Brock Bowers and Tre Tucker are all on the Colts and Raiders byes. That's Stroud of Turin by 19.5, a 74% favorite, with a 244.5 total. dcrabb spent $18 on Bears tight end Sam Roush this morning to plug the Bowers hole. Llamageddon is 6-6 with 7% playoff odds, so dcrabb needs the upset.",
-     "Nothing has been played yet. Stroud of Turin trailed Achane in the Membrane 124.54 to 80.24 after Sunday and won 152.44 to 124.54 when Chuba Hubbard (44.0) and Jalen Coker (28.2) went off against Tampa Bay. Ja'Marr Chase has 10.6 points in his last two weeks, and it hasn't mattered."
+     "Nothing has been played yet. Stroud of Turin trailed Achane in the Membrane 124.54 to 80.24 after Sunday and won 152.44 to 124.54 when Chuba Hubbard (44.0) and Jalen Coker (28.2) went off against Tampa Bay. Ja'Marr Chase has 10.6 points in his last two weeks, and it hasn't mattered. As of Thursday morning, dcrabb has an empty WR slot and Jonathan Taylor, Brock Bowers and Tre Tucker, all on bye, still in the Llamageddon lineup."
     ]
    }
   ]
