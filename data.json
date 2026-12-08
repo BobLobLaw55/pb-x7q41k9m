@@ -1,5 +1,5 @@
 {
- "updated": "Tuesday, Dec 8, 2026 · 7:30 AM ET",
+ "updated": "Tuesday, Dec 8, 2026 · 9:30 AM ET",
  "week": 14,
  "ticker": [
   [
@@ -41,6 +41,11 @@
  ],
  "wire": [
   {
+   "t": "Clinching scenarios are set for Week 14: Lawrence of a Labia and Ivefallenandicantgetup are in, Wild Goose Chase, NjigbaR Please!, Lead Nagger and Stroud of Turin clinch with wins, and Llamageddon needs a win plus a Lead Nagger or Stroud of Turin loss. Every scenario is in today's Clinching Scenarios story.",
+   "src": "Sleeper",
+   "url": "https://sleeper.com/leagues/1339786949044473856"
+  },
+  {
    "t": "Dec 7: Jayden Daniels has a sprained left ankle, his MRI came back clean, and Dan Quinn said the plan is for him to practice this week ahead of Houston, per Pro Football Rumors. Daniels starts for Bijan is your daddy, with Bo Nix on the bench.",
    "src": "Pro Football Rumors",
    "url": "https://www.profootballrumors.com/2026/12/jayden-daniels-avoids-major-injury-on-track-for-week-14"
@@ -74,11 +79,6 @@
    "t": "Dec 7: Rico Dowdle is in the concussion protocol and Tank Dell left Sunday's game early with a shoulder injury, per Fantasy Alarm. Both started for Breece'sBurdenDeflowered, which plays Wild Goose Chase for its season.",
    "src": "Fantasy Alarm",
    "url": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-fantasy-football-week-14-jahmyr-gibbs-michael-penix/199734"
-  },
-  {
-   "t": "Dec 7: Tee Higgins (hamstring) has been inactive the last two games and is a risky start, per Fantasy Alarm. Higgins sits on Lead Nagger's injured list.",
-   "src": "Fantasy Alarm",
-   "url": "https://www.fantasyalarm.com/articles/nfl/injury-report/nfl-injury-report-2026-fantasy-football-week-14-jahmyr-gibbs-michael-penix/199734"
   }
  ],
  "stories": [
@@ -92,6 +92,19 @@
     "The rest of Monday went to form. Nothing to see here took a 121.46-106.48 lead over Ivefallenandicantgetup into the night and won 138.06 to 116.28, the high score of the week, behind Justin Jefferson's 41.9 and AJ Barner's 16.6; Cooper Kupp scored 2.2 for krunkdd. Achane in the Membrane beat NjigbaR Please! 127.68 to 101.56 behind Matthew Golden (25.6) and Jahmyr Gibbs (23.5 before leaving with an ankle sprain), and Jaxon Smith-Njigba scored 5.2 on Monday. NjigbaR Please! has lost two straight.",
     "Sunday had the upsets. Llamageddon beat Stroud of Turin 116.66 to 96.82 as a 17.5-point underdog: Brock Purdy 29.32, Keenan Allen 22.9, Drake London 22.8. MY DAD IS DEAD beat Bijan is your daddy 129.02 to 92.40, the biggest margin of the week, behind Rome Odunze's 31.9, after Jayden Daniels sprained his ankle on Washington's second play and scored 0.4. Lawrence of a Labia beat Breece'sBurdenDeflowered 115.56 to 85.70 and clinched a first-round bye, with Christian McCaffrey scoring 24.8 and Bill_Buttlicker starting Trevor Lawrence (10.56) with Shedeur Sanders's 22.86 on the bench. Breece'sBurdenDeflowered's 85.70 was the low score of the week.",
     "Week 14 is the last week of the regular season. Lawrence of a Labia (10-3) plays Stroud of Turin for the 1 seed. Ivefallenandicantgetup (9-4) clinches the 2 seed with a win over MY DAD IS DEAD. Wild Goose Chase and NjigbaR Please! (8-5) clinch with wins. Lead Nagger, Stroud of Turin and Llamageddon are 7-6 for the last two spots, and the simulator has them at 93%, 85% and 22%. Arizona and Dallas are on bye, which takes out Lamb, Pickens, Javonte Williams, Tyler Allgeier and Trey McBride."
+   ]
+  },
+  {
+   "id": "clinch14",
+   "kicker": "Clinching Scenarios",
+   "title": "Clinching scenarios, Week 14: who's in, who's out, and exactly what every bubble team needs",
+   "dek": "Six playoff spots, two byes, one week. Lawrence of a Labia and Ivefallenandicantgetup are in, Lead Nagger and Stroud of Turin control their own fate, and Llamageddon needs a win and a favor. Ties go to points for.",
+   "body": [
+    "HOW IT WORKS. Six teams make it and the top two get byes. Ties in the standings are broken by season points for, so every scenario below that comes down to points lists the exact gap a team has to make up in Week 14. The desk ran all 64 win-loss combinations of the six Week 14 games in code.",
+    "CLINCHED. Lawrence of a Labia (10-3) has clinched a playoff spot and a first-round bye. It clinches the 1 seed with a win over Stroud of Turin, or with an Ivefallenandicantgetup loss. If Lawrence of a Labia loses and Ivefallenandicantgetup wins, both finish 10-4 and Lawrence of a Labia keeps the 1 seed unless Ivefallenandicantgetup outscores it by 26.61 or more in Week 14. Ivefallenandicantgetup (9-4) has clinched a playoff spot. It clinches the 2 seed and a bye with a win over MY DAD IS DEAD. With a loss, it keeps the bye only if Wild Goose Chase and NjigbaR Please! both lose; if either wins, that team passes it on points (Wild Goose Chase leads by 68.82, NjigbaR Please! by 27.16) unless Ivefallenandicantgetup makes up the gap that week. Worst case for Ivefallenandicantgetup is the 4 seed.",
+    "IN WITH A WIN. Wild Goose Chase (8-5) clinches with a win over Breece'sBurdenDeflowered, and a win plus an Ivefallenandicantgetup loss gets it the 2 seed and the bye. With a loss it's still in unless NjigbaR Please!, Lead Nagger, Stroud of Turin and Llamageddon all win and Llamageddon outscores it by 130.59 or more. NjigbaR Please! (8-5) clinches with a win over Nothing to see here, and gets the 2 seed with a win, an Ivefallenandicantgetup loss and a Wild Goose Chase loss. With a loss it's still in unless Lead Nagger, Stroud of Turin and Llamageddon all win and Llamageddon outscores it by 88.93 or more. Lead Nagger (7-6) clinches with a win over Bijan is your daddy, or with a loss by Stroud of Turin or Llamageddon. It's eliminated only if it loses and Stroud of Turin and Llamageddon both win.",
+    "THE BUBBLE. Stroud of Turin (7-6) clinches with a win over Lawrence of a Labia. With a loss, it's in if Llamageddon loses. If Stroud of Turin loses and Llamageddon wins, it's out if Lead Nagger wins, and if Lead Nagger also loses, Stroud of Turin needs to finish ahead of Lead Nagger on points, where it trails by 32.08. Llamageddon (7-6) has to beat Achane in the Membrane. A win gets it in if Lead Nagger or Stroud of Turin loses. If both of them win, Llamageddon needs NjigbaR Please! to lose and to outscore NjigbaR Please! by 88.93 or more, or Wild Goose Chase to lose and to outscore Wild Goose Chase by 130.59 or more. A loss ends its season, barring a 159-point swing on Stroud of Turin.",
+    "ELIMINATED (FOR ALL PRACTICAL PURPOSES). Breece'sBurdenDeflowered (6-7) would need to beat Wild Goose Chase, have Lead Nagger, Stroud of Turin and Llamageddon all lose, and outscore Stroud of Turin by 202.19 points in one week. Achane in the Membrane, Bijan is your daddy, Nothing to see here and MY DAD IS DEAD are eliminated. THE MOST LIKELY BRACKET, per the simulator: Lawrence of a Labia, Ivefallenandicantgetup, Wild Goose Chase, NjigbaR Please!, Lead Nagger, Stroud of Turin, with Lead Nagger over Stroud of Turin in the Aniston (53%). Simulated title odds: Lawrence of a Labia 22%, Lead Nagger 19%, Wild Goose Chase and Ivefallenandicantgetup 16%, Stroud of Turin 14%, NjigbaR Please! 12%."
    ]
   },
   {
@@ -116,18 +129,6 @@
     "THE QUARTERBACKS. Jayden Daniels (Bijan is your daddy) sprained his left ankle on Sunday, but the Monday MRI came back clean and Dan Quinn said the plan is for him to practice this week, per Pro Football Rumors. Drake Maye (Wild Goose Chase bench) has a fractured right fibula and is out, with a possible return for the last regular-season week or the first playoff game, per Fantasy Alarm. Caleb Williams (Nothing to see here) has a splint on his throwing-hand middle finger and is expected to play at Miami. Matthew Stafford (Breece'sBurdenDeflowered bench) looks on track to play against San Francisco.",
     "THE BACKS. Jahmyr Gibbs (Achane in the Membrane) is day-to-day with a low ankle sprain and some swelling, and Dan Campbell said Week 14 depends on how he responds, per ClickOnDetroit. Rico Dowdle (Breece'sBurdenDeflowered) is in the concussion protocol. Bhayshul Tuten (Ivefallenandicantgetup) has missed two straight with ankle and foot injuries, and Ollie Gordon II (Nothing to see here) is a risky play until he practices fully, per Fantasy Alarm. Cam Skattebo (Bijan is your daddy bench) is doubtful until he practices fully. Kyren Williams (NjigbaR Please!) is Questionable (toe) per Sleeper.",
     "THE RECEIVERS AND TIGHT ENDS. Tank Dell (Breece'sBurdenDeflowered) left Sunday's game early with a shoulder injury. Tee Higgins (Lead Nagger) has been inactive two straight with a hamstring. Parker Washington (Stroud of Turin) has an AC joint sprain and is week-to-week, and Davante Adams (MY DAD IS DEAD, IR) can't return before Week 15. A.J. Brown (Breece'sBurdenDeflowered, IR) is eligible in Week 16. Brenton Strange (Lawrence of a Labia) missed Week 13 with a head injury, per Fantasy Alarm. Per Sleeper: Brock Bowers (Llamageddon) and Dallas Goedert (Stroud of Turin) are Out, and Drake London (Llamageddon), Matthew Golden (Achane in the Membrane), DeMario Douglas and Quinshon Judkins (Stroud of Turin), Chris Godwin Jr. (Ivefallenandicantgetup) and Jameson Williams (Lawrence of a Labia) are Questionable."
-   ]
-  },
-  {
-   "id": "race14",
-   "kicker": "Playoff Race",
-   "title": "Playoff Race, final week: Lawrence of a Labia plays for the 1 seed, three 7-6 teams for two spots",
-   "dek": "Every scenario for Week 14, with points as the tiebreaker.",
-   "body": [
-    "CLINCHED. Lawrence of a Labia (10-3) has a first-round bye and gets the 1 seed with a win over Stroud of Turin. If it loses and Ivefallenandicantgetup wins, both are 10-4 and it goes to points, where Lawrence of a Labia leads 1582.68 to 1556.08. Ivefallenandicantgetup (9-4) is in; a win over MY DAD IS DEAD clinches the 2 seed and a bye, and a loss can drop it to 4th if Wild Goose Chase and NjigbaR Please! both win, since both have more points.",
-    "ONE WIN AWAY. Wild Goose Chase (8-5, 1624.90 points) clinches with a win over Breece'sBurdenDeflowered, which is down to a 0.5-point favorite with CeeDee Lamb on bye. NjigbaR Please! (8-5, 1583.24) clinches with a win over Nothing to see here. Losses would leave either at 8-6 against the 8-6 winners of the 7-6 group, on points. The simulator has both at 100%, because both have far more points than Llamageddon.",
-    "THE BUBBLE. Lead Nagger (7-6, 1685.82, the most points in the league) is in with a win over Bijan is your daddy and 93% overall. Stroud of Turin (7-6, 1653.74) is in with a win over Lawrence of a Labia and 85% overall. Llamageddon (7-6, 1494.32) needs a win over Achane in the Membrane and a loss by Lead Nagger or Stroud of Turin, and is at 22%. Breece'sBurdenDeflowered (6-7) is alive only on paper: it needs a win, losses by all three 7-6 teams and 202.18 more points than Stroud of Turin.",
-    "THE PROJECTED BRACKET. Seeds by projected wins: Lawrence of a Labia, Ivefallenandicantgetup, Wild Goose Chase, NjigbaR Please!, Lead Nagger, Stroud of Turin. Wild Card: Lead Nagger over NjigbaR Please! (59%) and Stroud of Turin over Wild Goose Chase (53%). Semifinals: Lead Nagger over Lawrence of a Labia (59%) and Stroud of Turin over Ivefallenandicantgetup (59%). The Aniston: Lead Nagger over Stroud of Turin, 53%. Simulated title odds: Lawrence of a Labia 22%, Lead Nagger 19%, Wild Goose Chase and Ivefallenandicantgetup 16%, Stroud of Turin 14%, NjigbaR Please! 12%."
    ]
   }
  ],
@@ -463,7 +464,7 @@
    ],
    "body": [
     "Beat Lead Nagger 113.76 to 91.54 behind Jordan Love (24.76), CeeDee Lamb (21.9, including a 67-yard touchdown on Monday night) and Christian Watson (21.3). Br0phy started D'Andre Swift (3.5) with RJ Harvey's 17.6 and Bryce Young's 20.2 on the bench.",
-    "8-5, three straight wins, and in with a win over Breece'sBurdenDeflowered. Lamb is on bye and Drake Maye has a fractured fibula, so the line is down to 0.5."
+    "8-5, three straight wins, and in with a win over Breece'sBurdenDeflowered. Lamb is on bye and Drake Maye has a fractured fibula, so the line is down to 0.5. Scenario: clinches with a win, and gets the bye with a win plus an Ivefallenandicantgetup loss. With a loss it's still in unless NjigbaR Please!, Lead Nagger, Stroud of Turin and Llamageddon all win and Llamageddon outscores it by 130.59+."
    ]
   },
   {
@@ -484,7 +485,7 @@
    ],
    "body": [
     "Lost to Nothing to see here 138.06 to 116.28, the most points by any loser this week. Carnell Tate scored 31.7 at FLEX to win the Week 13 payout and Josh Allen 22.68, but Cooper Kupp scored 2.2 on Monday night.",
-    "9-4 and in. Beat MY DAD IS DEAD (6.5-point favorite, without Javonte Williams) and the 2 seed and bye are locked."
+    "9-4 and in. Beat MY DAD IS DEAD (6.5-point favorite, without Javonte Williams) and the 2 seed and bye are locked. Scenario: clinched a playoff spot. Clinches the 2 seed and a bye with a win. With a loss it keeps the bye only if Wild Goose Chase and NjigbaR Please! both lose; worst case is the 4 seed."
    ]
   },
   {
@@ -507,7 +508,7 @@
    ],
    "body": [
     "Lost to Achane in the Membrane 127.68 to 101.56. Tetairoa McMillan scored 22.4 and KC Concepcion Jr. 18.4, but Jaxon Smith-Njigba scored 5.2 on Monday night and Kyren Williams 2.5.",
-    "8-5 with two straight losses. Clinches with a win over Nothing to see here as a 10.5-point favorite, and the simulator has it at 100% either way."
+    "8-5 with two straight losses. Clinches with a win over Nothing to see here as a 10.5-point favorite, and the simulator has it at 100% either way. Scenario: clinches with a win. With a loss it's still in unless Lead Nagger, Stroud of Turin and Llamageddon all win and Llamageddon outscores it by 88.93+."
    ]
   },
   {
@@ -533,7 +534,7 @@
    ],
    "body": [
     "Lost to Wild Goose Chase 113.76 to 91.54 when CeeDee Lamb outscored George Pickens 21.9 to 5.3 on Monday night. Pat Bryant scored 31.5 on the bench while Malachi Fields started and scored 4.4; the best possible lineup was 129.70.",
-    "7-6, two straight losses, and still the league's best scoring team at 129.68. In with a win over Bijan is your daddy, an 18.5-point spread even without Pickens. 93% to make it and the simulator's Aniston pick."
+    "7-6, two straight losses, and still the league's best scoring team at 129.68. In with a win over Bijan is your daddy, an 18.5-point spread even without Pickens. 93% to make it and the simulator's Aniston pick. Scenario: clinches with a win, or with a loss by Stroud of Turin or Llamageddon. Eliminated only if it loses and Stroud of Turin and Llamageddon both win."
    ]
   },
   {
@@ -560,7 +561,7 @@
    ],
    "body": [
     "Beat Stroud of Turin 116.66 to 96.82 as a 17.5-point underdog. Brock Purdy scored 29.32, Keenan Allen 22.9 and Drake London 22.8, and dcrabb's 1:41 AM pickups, Ameer Abdullah (9.82) and Sean Tucker (3.52), held the backfield together. Left only 1.30 on the bench.",
-    "7-6 and 22% to make it. Needs a win over Achane in the Membrane (11.5-point underdog) and a loss by Lead Nagger or Stroud of Turin."
+    "7-6 and 22% to make it. Needs a win over Achane in the Membrane (11.5-point underdog) and a loss by Lead Nagger or Stroud of Turin. Scenario: must win. A win gets it in if Lead Nagger or Stroud of Turin loses; if both win, it needs a NjigbaR Please! loss and to outscore NjigbaR Please! by 88.93+ (or a Wild Goose Chase loss and 130.59+). A loss ends it."
    ]
   },
   {
@@ -588,7 +589,7 @@
    ],
    "body": [
     "Lost to Llamageddon 116.66 to 96.82 as a 17.5-point favorite. Ja'Marr Chase scored 29.2, C.J. Stroud 11.82, and Dalton Schultz started at tight end and scored 1.5 with Pat Freiermuth's 12.8 on the bench.",
-    "7-6, second in the league in points, 85% to make it. In with a win over Lawrence of a Labia, where it's a 5.5-point favorite."
+    "7-6, second in the league in points, 85% to make it. In with a win over Lawrence of a Labia, where it's a 5.5-point favorite. Scenario: clinches with a win. With a loss it's in if Llamageddon loses; if Llamageddon wins, it's out unless Lead Nagger also loses and it finishes ahead of Lead Nagger on points (trails by 32.08)."
    ]
   },
   {
@@ -612,7 +613,7 @@
    ],
    "body": [
     "Beat NjigbaR Please! 127.68 to 101.56. Matthew Golden scored 25.6 and Jahmyr Gibbs 23.5 before leaving with a low ankle sprain. Kirk Cousins (22.68) started over Patrick Mahomes (13.2) and it was the right call.",
-    "5-8 and eliminated, fourth in the league at 126.18 a game. Week 14 is Llamageddon, which needs the win; Achane in the Membrane is an 11.5-point favorite if Gibbs plays."
+    "5-8 and eliminated, fourth in the league at 126.18 a game. Week 14 is Llamageddon, which needs the win; Achane in the Membrane is an 11.5-point favorite if Gibbs plays. Scenario: eliminated."
    ]
   },
   {
@@ -640,7 +641,7 @@
    ],
    "body": [
     "Beat Breece'sBurdenDeflowered 115.56 to 85.70 for a fourth straight win and clinched a first-round bye. Christian McCaffrey scored 24.8 and Tyler Allgeier 21.8 at FLEX, and Bill_Buttlicker started Trevor Lawrence (10.56) over Shedeur Sanders (22.86) and picked up Keon Coleman on Sunday morning, who was inactive. Left 15.20 on the bench.",
-    "10-3. Plays Stroud of Turin for the 1 seed as a 5.5-point underdog without Allgeier (Arizona bye). The simulator gives it 22% to win the Aniston, the best in the league, though the higher-scoring-team bracket has it losing to Lead Nagger in the semis."
+    "10-3. Plays Stroud of Turin for the 1 seed as a 5.5-point underdog without Allgeier (Arizona bye). The simulator gives it 22% to win the Aniston, the best in the league, though the higher-scoring-team bracket has it losing to Lead Nagger in the semis. Scenario: clinched a playoff spot and a bye. Clinches the 1 seed with a win or an Ivefallenandicantgetup loss; if it loses and Ivefallenandicantgetup wins, it keeps the 1 seed unless Ivefallenandicantgetup outscores it by 26.61+."
    ]
   },
   {
@@ -667,7 +668,7 @@
    ],
    "body": [
     "Lost to Lawrence of a Labia 115.56 to 85.70, the low score of the week. Cam Ward scored 27.1; the other eight starters scored 58.6, with Rico Dowdle leaving early with a concussion.",
-    "6-7 and alive only on paper. Week 14 is Wild Goose Chase, a 0.5-point favorite with CeeDee Lamb on bye."
+    "6-7 and alive only on paper. Week 14 is Wild Goose Chase, a 0.5-point favorite with CeeDee Lamb on bye. Scenario: eliminated for all practical purposes. Needs a win, losses by Lead Nagger, Stroud of Turin and Llamageddon, and to outscore Stroud of Turin by 202.19."
    ]
   },
   {
@@ -690,7 +691,7 @@
    ],
    "body": [
     "Lost to MY DAD IS DEAD 129.02 to 92.40. Jayden Daniels sprained his ankle on Washington's second play and scored 0.4, Bo Nix scored 22.42 on the bench, and FatMikeR started Jacory Croskey-Merritt (11.9) and Mack Hollins (9.2) with Zach Charbonnet's 26.5 on the bench.",
-    "5-8 and eliminated, with all $200 of FAAB unspent. Week 14 is Lead Nagger without Trey McBride, who is on bye and in the concussion protocol; 18.5-point underdog."
+    "5-8 and eliminated, with all $200 of FAAB unspent. Week 14 is Lead Nagger without Trey McBride, who is on bye and in the concussion protocol; 18.5-point underdog. Scenario: eliminated."
    ]
   },
   {
@@ -716,7 +717,7 @@
    ],
    "body": [
     "Beat Ivefallenandicantgetup 138.06 to 116.28, the high score of the week. Justin Jefferson scored 41.9, Caleb Williams 23.16 and Bucky Irving 20.8, and AJ Barner, a free Wednesday pickup, added 16.6 on Monday night.",
-    "4-9 and eliminated, with two straight wins. Week 14 is NjigbaR Please!, and a win would push NjigbaR Please! into the 8-6 pile."
+    "4-9 and eliminated, with two straight wins. Week 14 is NjigbaR Please!, and a win would push NjigbaR Please! into the 8-6 pile. Scenario: eliminated."
    ]
   },
   {
@@ -742,7 +743,7 @@
    ],
    "body": [
     "Beat Bijan is your daddy 129.02 to 92.40, the biggest margin of the week. Rome Odunze scored 31.9, Josh Downs 17.52, Ladd McConkey 17.2 and the free Philadelphia defense 15.0, and OneSillyBannana left 67.62 on the bench, including Saquon Barkley's 24.8.",
-    "2-11 and eliminated. Week 14 is Ivefallenandicantgetup, which is a 6.5-point favorite without Javonte Williams."
+    "2-11 and eliminated. Week 14 is Ivefallenandicantgetup, which is a 6.5-point favorite without Javonte Williams. Scenario: eliminated."
    ]
   }
  ],
@@ -1922,7 +1923,7 @@
   ]
  },
  "climax": {
-  "note": "Projected through Week 14 from 20,000 simulated finishes using the real Week 14 schedule and each team's 2026 scoring average (sd 24), with points as the tiebreaker; each playoff game goes to the higher-scoring team, and title odds come from simulating the bracket too.",
+  "note": "Projected through Week 14 from 20,000 simulated finishes using the real Week 14 schedule and each team's 2026 scoring average (sd 24), with points as the tiebreaker; each playoff game goes to the higher-scoring team, and title odds come from simulating the bracket too; the full clinching scenarios are in today's Clinching Scenarios story.",
   "seeds": [
    {
     "seed": 1,
