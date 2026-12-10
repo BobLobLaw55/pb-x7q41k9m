@@ -9,9 +9,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="A.N.A.L.">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>A.N.A.L. Fantasy Addicks</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="img/icon-180.png">
-<title>A.N.A.L. Fantasy Addicks</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23ff2d6f'/%3E%3Cpath d='M50 18 C72 30 72 70 50 82 C28 70 28 30 50 18 Z' fill='%23000'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
@@ -780,6 +780,103 @@ tr.outrow{opacity:.6}
 .line .match p span{display:inline!important;font-size:inherit!important;color:inherit}
 .line .match p .tmn{color:#ff7aa5!important}.line .match p .mgr{color:#ff9000!important}
 </style>
+<style id="app-shell">
+/* App shell: sticky app bar + bottom tab bar over the base layout
+   IDEA a sports-network app: slim sticky app bar, content in the middle, thumb-reach tab bar
+   PICTURE the existing front page (picks, bracket box, lines) stays the picture; the shell frames it
+   COLOUR existing black ground, hot pink #ff2d6f active, orange #ff9000 for managers and labels
+   TYPE existing Barlow Condensed + Inter
+   LAYOUT phone: sticky bar, ticker, page, fixed 5-tab bar; wide screens: same bar as a floating dock */
+:root{--tabh:64px}
+body{padding-bottom:calc(var(--tabh) + 24px + env(safe-area-inset-bottom,0px))}
+/* compact sticky app bar */
+.mast{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;border-bottom:1px solid #2c2c33!important;box-shadow:0 8px 24px -14px #ff2d6f88}
+.mast .wrap{padding-block:10px!important}
+.abrand{flex-direction:row!important;flex-wrap:nowrap!important;gap:10px!important;padding-bottom:0!important}
+.alogo{width:48px!important;filter:drop-shadow(0 0 12px rgba(255,144,0,.55))!important}
+.alogo circle{fill:#ff9000}
+.alogo>path{fill:#000}
+.alogo g[stroke="#ff2d6f"]{stroke:#ff9000}
+.alogo g[stroke="#ff9000"]{stroke:#ff2d6f}
+.abox{font-size:36px!important;padding:3px 14px 5px!important;border-radius:10px!important;background:linear-gradient(100deg,#ff9000,#ff2d6f)!important;color:#000!important;box-shadow:0 0 26px -6px #ff9000!important}
+.atag{font-size:12px!important;color:#ff9000!important;letter-spacing:.16em!important;text-align:left!important;max-width:9em;line-height:1.3!important}
+#nav{display:none!important}
+.buttrow{padding-top:12px}
+/* bottom tab bar */
+.tabbar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:rgba(11,11,13,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #2c2c33;padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;padding:4px 2px;border:0;background:none;color:#8b8b96;font:500 11px/1.1 var(--body);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tab .ic{display:grid;place-items:center;width:52px;height:30px;border-radius:99px;transition:background .15s,color .15s}
+.tab svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tab span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.tab:hover,.tab:focus-visible{color:#f4f4f6;outline:none}
+.tab:focus-visible .ic{box-shadow:0 0 0 2px #ff2d6f}
+.tab[aria-current="page"]{color:#ff2d6f}
+.tab[aria-current="page"] .ic{background:#3a0a1e;color:#ff2d6f}
+.tab[aria-current="page"] span:last-child{color:#f4f4f6;font-weight:600}
+.tab:active .ic{transform:scale(.94)}
+@media(min-width:760px){.tabbar{left:50%;right:auto;bottom:calc(14px + env(safe-area-inset-bottom,0px));width:min(560px,calc(100% - 32px));transform:translateX(-50%);border:1px solid #2c2c33;border-radius:20px;padding:6px;box-shadow:0 18px 40px -16px #000,0 0 0 1px #ff2d6f22}}
+/* more sheet */
+.scrim{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.6)}
+.sheet{position:fixed;z-index:61;left:0;right:0;bottom:0;max-height:80svh;overflow-y:auto;background:#141417;border-top:3px solid #ff2d6f;border-radius:18px 18px 0 0;padding:10px max(16px,env(safe-area-inset-left,0px)) calc(18px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-right,0px));animation:up .2s ease-out}
+@keyframes up{from{transform:translateY(100%)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){.sheet{animation:none}}
+@media(min-width:760px){.sheet{left:50%;right:auto;width:min(560px,calc(100% - 32px));transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom,0px));border-radius:18px;border:1px solid #2c2c33;border-top:3px solid #ff2d6f;animation:none}}
+.grab{width:40px;height:4px;border-radius:2px;background:#3a3a44;margin:0 auto 10px}
+.sheet h2{margin:0 0 8px;font:600 20px var(--display);color:#f4f4f6}
+.sheet ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sheet a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:10px 14px;border-radius:10px;background:#1c1c21;border:1px solid #2c2c33;color:#f4f4f6;text-decoration:none;font:600 15px var(--body)}
+.sheet a::after{content:"\203A";color:#ff2d6f;font-size:20px}
+.sheet a:hover,.sheet a:focus-visible{border-color:#ff2d6f;outline:none}
+.sheet a[aria-current="page"]{border-color:#ff2d6f;background:#2a0f1b}
+.sheet li:last-child:nth-child(odd){grid-column:1/-1}
+.sheet a.butt{background:#ff2d6f;color:#000;border-color:#ff2d6f}.sheet a.butt::after{color:#000}
+.draftnote{margin:12px 0 0;font-size:13px;color:#8b8b96}
+footer{margin-bottom:8px}
+/* tables become stacked cards on phones */
+@media(max-width:640px){
+.page .scroll{overflow:visible}
+.page table.t,.page table.t tbody{display:block}
+.page table.t thead{display:none}
+.page table.t tr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px 8px;padding:12px 10px;border-bottom:1px solid #2c2c33;border-radius:8px}
+.page table.t td{display:block;padding:0!important;border:0!important;white-space:normal!important;min-width:0!important}
+.page table.t td::before{content:attr(data-l);display:block;font:500 10px var(--mono);text-transform:uppercase;letter-spacing:.04em;color:#8b8b96;margin-bottom:2px}
+.page table.t td.rk::before,.page table.t td.tm::before{display:none}
+.page table.t td.rk{font-size:26px!important;width:auto!important;line-height:1;background:none!important;border:0!important;border-radius:0}
+.page table.t td:is(.rk,.num):first-child+td{grid-column:2/-1}
+.page table.t td.tm:first-child{grid-column:1/-1}
+.page table.t td.tm{font-size:16px}
+.page table.t td.num{font-size:13px;white-space:nowrap!important}
+}
+.srclist{margin:0;padding-left:22px;display:grid;gap:10px;font-size:16px;line-height:1.45}
+.srclist a{color:#f4f4f6;text-decoration-color:#ff2d6f;text-underline-offset:3px}
+.srclist a:hover{color:#ff7aa5}
+.sources{text-align:center}
+.sources a{color:#ff2d6f!important;font-weight:600}
+.ftinfo{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 16px;padding-block:14px 0}
+.ftinfo .stamp{padding:0;text-align:left;margin:0}
+.ftinfo .legend{padding:0}
+main{padding-top:14px!important}
+/* pick review: cards, not pills */
+.pk-rev{display:grid!important;gap:10px!important;align-items:stretch!important}
+.pk-r{display:block;border-radius:10px!important;padding:12px 14px!important;background:#141417;line-height:1.5}
+.pk-r b{display:inline-block;font:700 11px var(--body)!important;letter-spacing:.1em;text-transform:uppercase;padding:2px 8px;border-radius:99px;margin-right:8px!important;vertical-align:1px}
+.pk-r.hit b{background:#3ddc97;color:#0b0b0d!important}.pk-r.miss b{background:#ff2d6f;color:#0b0b0d!important}
+.pk-r.none{background:none;padding:0!important}
+/* bracket: rounds stack top to bottom, no sideways scroll */
+@media(max-width:1060px){
+.brk{flex-direction:column!important;overflow:visible!important;gap:16px!important}
+.brk .rd{flex:none!important;width:100%}
+.rd-h{text-align:left!important;padding-bottom:6px!important}
+.rd-b{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px!important;padding:8px 0 0!important}
+.rd-b>.mu:only-child{grid-column:1/-1}
+.brk .rd:not(:last-child) .mu::after{display:none}
+.brk .rd:not(:last-child)::after{content:"";display:block;width:2px;height:14px;margin:12px auto 0;background:#ff2d6f}
+.bt2{font-size:13.5px!important;padding:8px!important}
+.bt2 a{min-width:0}
+}
+@media(max-width:560px){.rd-b{grid-template-columns:1fr}.brk .rd:not(:last-child)::after{margin-top:10px}}
+</style>
+
 </head>
 <body>
 <header class="mast">
@@ -826,6 +923,7 @@ tr.outrow{opacity:.6}
   <section class="page" id="p-story" hidden></section>
   <section class="page" id="p-col" hidden></section>
   <section class="page" id="p-butt" hidden></section>
+  <section class="page" id="p-sources" hidden></section>
 </main>
 <footer><div class="wrap"><span>A.N.A.L. · Aniston News Always Live · Fantasy Addicks on Sleeper</span><span>Rumors are made up. Stats are real. Lines are for entertainment.</span></div></footer>
 <script>
@@ -1017,6 +1115,10 @@ tr.outrow{opacity:.6}
     return '<div class="sec"><div class="kicker">League Office</div><h1>'+esc(C.title)+'</h1><p class="dek">'+esc(C.dek)+'</p><div class="cm">'+C.people.map(function(p){return '<div class="cmcard">'+(p.img?'<img src="'+esc(p.img)+'" alt="'+esc(p.u)+'" width="560" height="560">':'')+'<div class="in"><div class="role">'+esc(p.role)+'</div><h2>'+esc(p.u)+'</h2><div class="tm">'+tlink(p.team)+'</div><div class="cmstats">'+p.stats.map(function(x){return '<div><b>'+esc(x[1])+'</b><span>'+esc(x[0])+'</span></div>';}).join("")+'</div>'+paras(p.body)+'</div></div>';}).join("")+'</div></div>'+
       ((C.rulings&&C.rulings.length)?'<div class="sec">'+head("Official Rulings")+'<div class="rulings">'+C.rulings.map(function(r){return '<div><b>'+esc(r[0])+'</b><span>'+esc(r[1])+'</span></div>';}).join("")+'</div></div>':'');
   }
+  function srcPage(){
+    var S=D.sources||[];
+    return '<div class="sec"><a class="back" href="#home">← Front page</a>'+head("Trust Me Bro","Every article the desk actually opened for this edition.")+'<ol class="srclist">'+S.map(function(s){return '<li><a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+'</a></li>';}).join("")+'</ol></div>';
+  }
   function butt(){
     var b=D.butt||[]; if(!b.length) return home();
     return '<div class="sec"><a class="back" href="#home">← Front page</a>'+head("Let's talk Butt Stuff","Stories and research you asked for in the league chat.")+b.map(function(x){return '<div class="sec"><div class="kicker">'+esc(x.kicker)+'</div><h1>'+esc(x.title)+'</h1><p class="dek">'+esc(x.dek)+'</p><div class="prose">'+paras(x.body)+'</div></div>';}).join("")+'</div>';
@@ -1101,7 +1203,7 @@ tr.outrow{opacity:.6}
   }
 
   /* ---------- router ---------- */
-  var pages=["home","recap","bottoms","milf","fupa","bracket","trades","hour","payouts","hof","rip","commish","story","col","butt"];
+  var pages=["home","recap","bottoms","milf","fupa","bracket","trades","hour","payouts","hof","rip","commish","story","col","butt","sources"];
   var alias={rankings:"bottoms",teams:"bottoms",lines:"milf",history:"hof",opinion:"fupa",rumors:"fupa"};
   function route(){
     if(!D) return;
@@ -1112,7 +1214,7 @@ tr.outrow{opacity:.6}
     else if(/^milf-\d+$/.test(h)){view="milf";arg=h.slice(5);}
     if(alias[view]) view=alias[view];
     if(pages.indexOf(view)<0) view="home";
-    var html={home:home,recap:recap,bottoms:function(){return bottoms(openKey);},milf:milf,fupa:fupa,bracket:bracket,trades:trades,hour:hour,payouts:payouts,hof:hof,rip:ring,commish:commish,story:function(){return story(arg);},col:function(){return column(arg);},butt:butt}[view]();
+    var html={home:home,recap:recap,bottoms:function(){return bottoms(openKey);},milf:milf,fupa:fupa,bracket:bracket,trades:trades,hour:hour,payouts:payouts,hof:hof,rip:ring,commish:commish,story:function(){return story(arg);},col:function(){return column(arg);},butt:butt,sources:srcPage}[view]();
     pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){el.innerHTML=html;try{mark(el);}catch(e){} if(view==="story"||view==="col") addShare(el);}});
     var navKey=view==="story"&&arg&&/^pick-/.test(arg)?"milf":view==="story"||view==="col"?"home":view;
     document.querySelectorAll("#nav a").forEach(function(a){if(a.getAttribute("href")==="#"+navKey) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");});
@@ -1136,7 +1238,7 @@ tr.outrow{opacity:.6}
     var br=document.getElementById("buttrow");if(br&&D.butt&&D.butt.length)br.hidden=false;
     document.getElementById("run").innerHTML=items+items;
     (function(){var tr=document.querySelector(".ticker .track"),rn=document.getElementById("run"),x=0,t0=null;if(!tr||!rn||!window.requestAnimationFrame)return;function tick(t){if(t0!==null){x+=Math.min(t-t0,100)*0.045;var half=rn.scrollWidth/2;if(half>0&&x>=half)x-=half;tr.scrollLeft=Math.round(x);}t0=t;requestAnimationFrame(tick);}requestAnimationFrame(tick);})();
-    var src='<div class="sources">Sources: '+D.sources.map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener">'+esc(s[0])+'</a>';}).join(" · ")+'</div>';
+    var src='<div class="sources">Sources: <a href="#sources">trust me bro</a></div>';
     document.querySelector("footer").insertAdjacentHTML("beforebegin",'<div class="wrap">'+src+'</div>');
     route();
   }
@@ -1146,6 +1248,58 @@ tr.outrow{opacity:.6}
     document.getElementById("stamp").textContent="Couldn't load today's edition. Refresh the page to try again.";
   });
 })();
+</script>
+<div class="tabbar" id="tabbar" role="navigation" aria-label="App tabs">
+  <a class="tab" data-tab="home" href="#home"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></span><span>Home</span></a>
+  <a class="tab" data-tab="milf" href="#milf"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span>M.I.L.F.</span></a>
+  <a class="tab" data-tab="bottoms" href="#bottoms"><span class="ic"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span>Bottoms</span></a>
+  <a class="tab" data-tab="bracket" href="#bracket"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 5h5v5H3M3 14h5v5H3"/><path d="M8 7.5h3v9H8M11 12h4"/><path d="M15 9h6v6h-6z"/></svg></span><span>Climax</span></a>
+  <button class="tab" type="button" data-tab="more" id="moreBtn" aria-haspopup="true" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg></span><span>More</span></button>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="More pages" hidden>
+  <div class="grab" aria-hidden="true"></div>
+  <h2>More from A.N.A.L.</h2>
+  <ul id="sheetList"></ul>
+</div>
+<script>
+{
+const TABS=["home","milf","bottoms","bracket"];
+const tabs=[...document.querySelectorAll("#tabbar .tab")];
+const sheet=document.getElementById("sheet"),scrim=document.getElementById("scrim"),moreBtn=document.getElementById("moreBtn"),list=document.getElementById("sheetList");
+const order=["recap","fupa","payouts","hour","hof","rip","commish"];
+const names={recap:"Recap",fupa:"F.U.P.A.",payouts:"Payouts",hour:"Aniston Hour",hof:"Hall of Fame",rip:"R.I.P.",commish:"Contacts for Your Mom"};
+const view=()=>{const h=(location.hash||"#home").slice(1);
+  if(h===""||h==="home"||/^col-/.test(h))return "home";
+  if(/^story-pick-/.test(h)||/^milf/.test(h)||h==="lines")return "milf";
+  if(/^story-/.test(h))return "home";
+  if(/^team-/.test(h)||h==="bottoms"||h==="rankings"||h==="teams")return "bottoms";
+  if(h==="bracket")return "bracket";
+  return h;};
+const sync=()=>{const v=view(),tab=TABS.includes(v)?v:"more";
+  tabs.forEach(t=>{if(t.dataset.tab===tab)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current");});};
+const build=()=>{const v=view();
+  const live=order.filter(k=>document.querySelector('#nav a[href="#'+k+'"]'));
+  let h=live.map(k=>'<li><a href="#'+k+'"'+(v===k?' aria-current="page"':'')+'>'+names[k]+'</a></li>').join("");
+  const br=document.getElementById("buttrow");
+  if(br&&!br.hidden)h='<li><a class="butt" href="#butt">Let\'s talk Butt Stuff</a></li>'+h;
+  list.innerHTML=h;};
+const open=()=>{build();sheet.hidden=false;scrim.hidden=false;moreBtn.setAttribute("aria-expanded","true");const a=list.querySelector("a");if(a)a.focus();};
+const close=()=>{sheet.hidden=true;scrim.hidden=true;moreBtn.setAttribute("aria-expanded","false");};
+moreBtn.addEventListener("click",()=>sheet.hidden?open():close());
+scrim.addEventListener("click",close);
+list.addEventListener("click",e=>{if(e.target.closest("a"))close();});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!sheet.hidden){close();moreBtn.focus();}});
+tabs.forEach(t=>{if(t.tagName==="A")t.addEventListener("click",()=>{close();if(t.getAttribute("href")===location.hash||(!location.hash&&t.dataset.tab==="home"))window.scrollTo(0,0);});});
+window.addEventListener("hashchange",()=>{close();sync();});
+sync();
+const ft=document.querySelector("footer"),info=document.createElement("div");
+info.className="wrap ftinfo";
+["stamp"].map(id=>document.getElementById(id)).concat([document.querySelector("#app > .legend")]).forEach(el=>{if(el)info.appendChild(el);});
+if(ft)ft.insertBefore(info,ft.firstChild);
+const label=()=>document.querySelectorAll(".page table.t").forEach(t=>{if(t.dataset.l)return;t.dataset.l="1";const hs=[...t.querySelectorAll("thead th")].map(th=>th.textContent.trim());t.querySelectorAll("tbody tr").forEach(tr=>[...tr.children].forEach((td,i)=>{if(hs[i])td.setAttribute("data-l",hs[i]);}));});
+const mo=new MutationObserver(label);mo.observe(document.getElementById("app"),{childList:true,subtree:true});label();
+}
 </script>
 </body>
 </html>
