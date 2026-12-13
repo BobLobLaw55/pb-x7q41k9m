@@ -1,5 +1,5 @@
 {
- "updated": "Saturday, Dec 12, 2026 · 7:15 AM ET",
+ "updated": "Sunday, Dec 13, 2026 · 7:45 AM ET",
  "week": 14,
  "ticker": [
   [
@@ -41,14 +41,24 @@
  ],
  "wire": [
   {
-   "t": "Dec 11: Quinshon Judkins (concussion) was ruled out for Sunday against Atlanta, per NFL.com, and he is still in the Stroud of Turin lineup at RB2 as of Saturday morning. RedDevil904 re-added Austin Ekeler on Friday, and Ekeler and J.K. Dobbins are both on the bench.",
-   "src": "NFL.com",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+   "t": "Dec 13: Quinshon Judkins (concussion, ruled out Friday) is still in the Stroud of Turin lineup at RB2 as of Sunday morning, with Austin Ekeler and J.K. Dobbins on the bench. Cleveland hosts Atlanta at 1:00, and Judkins locks at kickoff, so RedDevil904 has until then.",
+   "src": "Sleeper",
+   "url": "https://sleeper.com/leagues/1339786949044473856"
   },
   {
-   "t": "Dec 11: Jahmyr Gibbs (ankle) is questionable against Tennessee, per NFL.com. He is starting for Achane in the Membrane against Llamageddon, and Sione Vaki is on the Lead Nagger bench.",
-   "src": "NFL.com",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
+   "t": "Dec 11: Jahmyr Gibbs (ankle) got in a limited practice Friday after missing Wednesday and Thursday, and is officially questionable against Tennessee, per Heavy. He starts for Achane in the Membrane against Llamageddon, and Sione Vaki is on the Lead Nagger bench.",
+   "src": "Heavy",
+   "url": "https://heavy.com/sports/nfl/detroit-lions/jahmyr-gibbs-injury-designation/"
+  },
+  {
+   "t": "Dec 12: Jacksonville ruled out Parker Washington (shoulder) for Monday night against Pittsburgh and listed Bhayshul Tuten (ankle, foot) as questionable, per Steel Curtain Network. Washington is on the Stroud of Turin bench and Tuten on the Ivefallenandicantgetup bench.",
+   "src": "Steel Curtain Network",
+   "url": "https://steelcurtainnetwork.com/steelers-vs-jaguars-injury-report-three-ruled-out-for-week-14/"
+  },
+  {
+   "t": "Dec 12: Rico Dowdle is questionable for Monday night with an illness but has cleared the concussion protocol, per Steel Curtain Network. He's on the Breece'sBurdenDeflowered bench.",
+   "src": "Steel Curtain Network",
+   "url": "https://steelcurtainnetwork.com/steelers-vs-jaguars-injury-report-three-ruled-out-for-week-14/"
   },
   {
    "t": "Dec 11: Kyle Pitts (foot) is questionable at Cleveland, per NFL.com. He is starting at tight end for Achane in the Membrane, with Mike Gesicki on the bench.",
@@ -66,52 +76,41 @@
    "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
   },
   {
-   "t": "Dec 9: Houston put David Montgomery on injured reserve with a foot injury from the loss to Pittsburgh, which could end his season, per TSN. MakeItRains dropped him Friday night for Jaylen Wright.",
-   "src": "TSN",
-   "url": "https://www.tsn.ca/nfl/article/texans-place-rb-montgomery-on-injured-reserve-with-foot-injury-n1-50733073/"
-  },
-  {
    "t": "Dec 11: dstafford4254 added J.J. McCarthy (dropped Jordyn Tyson) and Harrison Wallace III (dropped the Rams defense) on Friday morning, both $0. Anthony Richardson Sr. is still the NjigbaR Please! starting quarterback. Details in the Waiver Wire story.",
    "src": "Sleeper",
    "url": "https://sleeper.com/leagues/1339786949044473856"
-  },
-  {
-   "t": "Dec 10: Minnesota beat New England 10-9 on Thursday night, and Justin Jefferson (15.3 for Nothing to see here) took a late hit from Kevin Byard but said after the game he was fine, per NFL.com. Jordan Mason scored the only touchdown, and his 11.0 sat on the MY DAD IS DEAD bench.",
-   "src": "NFL.com",
-   "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-10"
   }
  ],
  "stories": [
+  {
+   "id": "sun14",
+   "kicker": "Game Day",
+   "title": "Game day: Quinshon Judkins is still in the Stroud of Turin lineup, Jahmyr Gibbs got in a Friday practice, and six playoff spots get settled by Monday night",
+   "dek": "Nothing has scored since Thursday and nobody has made a move since Friday night. Judkins locks at 1:00, Gibbs's status comes out about 90 minutes before kickoff, and three games won't be done until Pittsburgh at Jacksonville on Monday.",
+   "body": [
+    "WHERE IT STANDS. The last regular-season week resumes at 1:00 with nothing new on the board since Thursday night: Stroud of Turin leads Lawrence of a Labia 19.10-0.00, Nothing to see here leads NjigbaR Please! 22.80-0.00, Wild Goose Chase leads Breece'sBurdenDeflowered 9.70-0.00, Lead Nagger leads Bijan is your daddy 10.00-3.40, MY DAD IS DEAD leads Ivefallenandicantgetup 9.80-0.00, and Achane in the Membrane and Llamageddon are both at 0.00. There were no Saturday games and no transactions since MakeItRains added Jaylen Wright at 11:11 PM Friday. The desk re-ran the simulator this morning and nothing moved: Lead Nagger 95% to make it, Stroud of Turin 80%, Llamageddon 25%.",
+    "THE 1:00 DEADLINE. Quinshon Judkins was ruled out Friday with a concussion, per NFL.com, and as of Sunday morning he is still in the Stroud of Turin lineup at RB2. Cleveland hosts Atlanta at 1:00, and once that game kicks off Judkins is locked into the slot. RedDevil904 has two options sitting on the bench: Austin Ekeler (5.31 a game), whom he re-added Friday afternoon and who plays for Washington against Houston, and J.K. Dobbins (6.25), who plays Monday night for Jacksonville with Bhayshul Tuten questionable. Either one keeps the line at Stroud of Turin by 4.5. A zero at RB2 flips it to about Lawrence of a Labia by 6, and the commish gets the 1 seed on a technicality, which he would accept.",
+    "THE GIBBS WATCH. Jahmyr Gibbs (ankle) missed practice Wednesday and Thursday, got in a limited session Friday, and is officially questionable against Tennessee, per Heavy; he told reporters that if he can play, he wants to play, per Bleacher Report. He averages 29.41 a game and is starting for Achane in the Membrane, which is eliminated, against Llamageddon, which needs to win and get help. If he's active, Achane in the Membrane is an 11.5-point favorite; if he isn't and MakeItRains doesn't swap him, the line flips to Llamageddon. Kyle Pitts (foot) is also questionable and starting at tight end. And this one goes long: Ameer Abdullah, DK Metcalf, Jaylen Warren and the Jacksonville defense all play Monday night.",
+    "THE LATE STUFF. Josh Jacobs (finger, ankle) is questionable for Sunday night against Buffalo and starts for Breece'sBurdenDeflowered; Green Bay's inactives come out a little before 7:00, per ESPN. On Saturday Jacksonville ruled out Parker Washington (Stroud of Turin bench) and listed Tuten (Ivefallenandicantgetup bench) as questionable, and Rico Dowdle (Breece'sBurdenDeflowered bench) is questionable with an illness after clearing the concussion protocol, per Steel Curtain Network. Trevor Lawrence plays Monday night too, so the commish's 1 seed and Jakobi Meyers's part of Ivefallenandicantgetup's bye might not be decided until Monday. Full scenarios are in the Clinching Scenarios story."
+   ]
+  },
   {
    "id": "fri14",
    "kicker": "Friday Injury Report",
    "title": "Quinshon Judkins is ruled out and still starting for Stroud of Turin, Jahmyr Gibbs is questionable, and the 1 seed hangs on both",
    "dek": "Friday's designations are in: Judkins out, Gibbs, Kyle Pitts, D'Andre Swift and Josh Jacobs questionable, Brock Bowers expected to play, Malik Nabers cleared. Nine league starters carry a tag into the last week of the regular season.",
    "body": [
-    "THE ONE THAT MATTERS MOST. Cleveland ruled Quinshon Judkins (concussion) out for Sunday against Atlanta, per NFL.com, and as of Saturday morning he is still in the Stroud of Turin lineup at RB2. RedDevil904 clearly saw it coming: on Friday he re-added Austin Ekeler (5.31 a game), the same back he dropped for J.K. Dobbins (6.25) on Wednesday, and cut Jerry Jeudy, the receiver he added that same Wednesday. So the bench now has two running backs and the lineup has zero points coming from RB2. Swap either one in and the desk's line stays Stroud of Turin by 4.5 over Lawrence of a Labia; leave Judkins in and it's a zero at a spot that averages 11.56, and the commish is the favorite for the 1 seed. Stroud of Turin leads 19.10-0.00 after Thursday with seven starters left.",
-    "THE ONE THAT DECIDES A PLAYOFF SPOT. Jahmyr Gibbs (ankle) is questionable against Tennessee, per NFL.com, after missing practice all week. He averages 29.41 a game, and he's starting for Achane in the Membrane, which is eliminated, against Llamageddon, which needs to win and get help. If he plays, Achane in the Membrane is an 11.5-point favorite. If he sits and MakeItRains doesn't get a replacement in before the 1:00 games, the line flips to Llamageddon. Kyle Pitts (foot) is questionable at Cleveland too, per NFL.com, and starts at tight end with Mike Gesicki (8.26 a game) on the bench. On the other side, Brock Bowers (ankle) is questionable but expected to play, per Raiders coach Klint Kubiak.",
+    "THE ONE THAT MATTERS MOST. Cleveland ruled Quinshon Judkins (concussion) out for Sunday against Atlanta, per NFL.com, and as of Sunday morning he is still in the Stroud of Turin lineup at RB2. RedDevil904 clearly saw it coming: on Friday he re-added Austin Ekeler (5.31 a game), the same back he dropped for J.K. Dobbins (6.25) on Wednesday, and cut Jerry Jeudy, the receiver he added that same Wednesday. So the bench now has two running backs and the lineup has zero points coming from RB2. Swap either one in and the desk's line stays Stroud of Turin by 4.5 over Lawrence of a Labia; leave Judkins in and it's a zero at a spot that averages 11.56, and the commish is the favorite for the 1 seed. Stroud of Turin leads 19.10-0.00 after Thursday with seven starters left.",
+    "THE ONE THAT DECIDES A PLAYOFF SPOT. Jahmyr Gibbs (ankle) is questionable against Tennessee, per NFL.com, after missing practice Wednesday and Thursday (he got in a limited practice Friday, per Heavy). He averages 29.41 a game, and he's starting for Achane in the Membrane, which is eliminated, against Llamageddon, which needs to win and get help. If he plays, Achane in the Membrane is an 11.5-point favorite. If he sits and MakeItRains doesn't get a replacement in before the 1:00 games, the line flips to Llamageddon. Kyle Pitts (foot) is questionable at Cleveland too, per NFL.com, and starts at tight end with Mike Gesicki (8.26 a game) on the bench. On the other side, Brock Bowers (ankle) is questionable but expected to play, per Raiders coach Klint Kubiak.",
     "THE REST OF THE LIST. D'Andre Swift (knee) is questionable and starting for Wild Goose Chase. Josh Jacobs (finger, ankle), Mike Evans (Achilles) and Darren Waller (knee) are questionable, and all three start for Breece'sBurdenDeflowered. Chris Godwin Jr. (shoulder) is questionable and Jakobi Meyers (ankle) was limited Friday; both start for Ivefallenandicantgetup. Malik Nabers is off the Giants' injury report and starts for Nothing to see here. Ollie Gordon II is doubtful and on that bench. Dallas Goedert is out and on the Stroud of Turin bench, and Colston Loveland is out and on the Breece'sBurdenDeflowered bench. All of it per NFL.com's Friday roundup. Kyren Williams wasn't on it; dstafford4254 still has him benched for Audric Estime.",
-    "WHERE IT STANDS. Nothing new has scored since Thursday night. Lawrence of a Labia has a bye locked and plays for the 1 seed. Ivefallenandicantgetup gets the 2 seed with a win. Wild Goose Chase and NjigbaR Please! clinch with wins. Lead Nagger (95% in the simulator), Stroud of Turin (80%) and Llamageddon (25%) are fighting for the last two spots. Full scenarios are in the Clinching Scenarios story, and the bracket is on the Climax Bracket page."
-   ]
-  },
-  {
-   "id": "wire14",
-   "kicker": "Waiver Wire",
-   "title": "Waiver Wire: dstafford4254 grabs J.J. McCarthy and an Arizona receiver on bye, MakeItRains cuts David Montgomery, RedDevil904 brings Austin Ekeler back",
-   "dek": "Five free-agent adds on Friday, all $0, on top of Wednesday's seven claims. Every claim, every bid, and FAAB spent by team.",
-   "body": [
-    "NEW SINCE YESTERDAY (free-agent adds, all $0, Friday Dec 11). 9:40 AM ET: dstafford4254 added Harrison Wallace III (Arizona WR, 7.78 a game) and dropped the Rams defense. Arizona is on bye this week, so that's a playoff stash, not a Week 14 play. 9:48 AM ET: dstafford4254 added J.J. McCarthy (QB, 12.12 a game in 8 games) and dropped Jordyn Tyson (7.72 in 5). McCarthy is on the bench; Anthony Richardson Sr. (6.45) still starts. 1:28 PM ET: RedDevil904 added Austin Ekeler (5.31) and dropped Jerry Jeudy (6.28). He cut Ekeler for J.K. Dobbins on Wednesday and Jeudy came in the same night, so that's a full round trip in 58 hours, and it came hours after Quinshon Judkins was ruled out. 11:03 PM ET: MakeItRains added the Jacksonville defense and dropped the Cincinnati defense, and Jacksonville is now starting for Achane in the Membrane. 11:11 PM ET: MakeItRains added Jaylen Wright (1.21 a game) and dropped David Montgomery, who went on injured reserve Wednesday with a foot injury that could end his season, per TSN. Not a dumb drop. Also earlier: ChuckJ10 claimed Devin Singletary for $0 overnight Thursday (dropped Kalif Raymond), and Pudge247 added Eli Raridon Thursday (dropped Malachi Fields).",
-    "WAIVER CLAIMS, PROCESSED WEDNESDAY DEC 9 AT 3:05 AM ET. Pudge247 claimed the Chicago defense for $15 (dropped the Jacksonville defense). Pudge247 claimed Sione Vaki for $20 (dropped Josh Cameron). dstafford4254 claimed the Cleveland defense for $0 (dropped Baker Mayfield). dstafford4254 claimed Audric Estime for $0 (dropped Devin Singletary). RedDevil904 claimed Jerry Jeudy for $0 (dropped Romeo Doubs). RedDevil904 claimed J.K. Dobbins for $0 (dropped Austin Ekeler). rtmcruise claimed Darren Waller for $0 (dropped Colby Parkinson). Seven claims, $35, all of it from Lead Nagger.",
-    "THE ONES THAT MISSED. Chicago's defense drew four bids: Pudge247 won it at $15 over krunkdd at $12, dstafford4254 at $0 and OneSillyBannana at $0. dstafford4254 also lost Vaki to Pudge247's $20, and claims on the Raiders and Panthers defenses failed. Pudge247's $10 bid on the Cleveland defense failed too.",
-    "FREE-AGENT ADDS, WEDNESDAY MORNING (both $0). dcrabb added Keaton Mitchell at 9:52 AM ET with no drop; Mitchell averages 4.9 a game per Sleeper and is on the Llamageddon bench. krunkdd added the Las Vegas defense at 10:13 AM ET and dropped the Washington defense; the Raiders defense is starting for Ivefallenandicantgetup against MY DAD IS DEAD. Earlier in the week, also $0: Bill_Buttlicker dropped Wan'Dale Robinson and Chimere Dike, both on IR per Sleeper; Br0phy dropped the Buffalo defense; Pudge247 dropped Andrei Iosivas; RedDevil904 dropped Sam Darnold.",
-    "FAAB SPENT (of $200): rtmcruise $200, dstafford4254 $200, RedDevil904 $200, OneSillyBannana $200, Pudge247 $185, ChuckJ10 $151, MakeItRains $119, krunkdd $100, Br0phy $53, dcrabb $36, Bill_Buttlicker $9, FatMikeR $0. No trades since Nov 19. Every move since Wednesday's run was $0, so the totals didn't change. THE TAKE: Pudge247's $20 on Sione Vaki (3.66 a game) is now live: Jahmyr Gibbs is questionable, per NFL.com. And dstafford4254 has added a backup quarterback, a receiver on bye and a Wednesday defense in the last three days while his RB1-by-average, Kyren Williams (15.28), sits on the bench."
+    "WHERE IT STANDS. Nothing new has scored since Thursday night, and Saturday's only additions were for Monday night: Jacksonville ruled out Parker Washington (Stroud of Turin bench) and listed Bhayshul Tuten (Ivefallenandicantgetup bench) as questionable, and Rico Dowdle (Breece'sBurdenDeflowered bench) is questionable with an illness, per Steel Curtain Network. Lawrence of a Labia has a bye locked and plays for the 1 seed. Ivefallenandicantgetup gets the 2 seed with a win. Wild Goose Chase and NjigbaR Please! clinch with wins. Lead Nagger (95% in the simulator), Stroud of Turin (80%) and Llamageddon (25%) are fighting for the last two spots."
    ]
   },
   {
    "id": "clinch14",
    "kicker": "Clinching Scenarios",
    "title": "Clinching scenarios, Week 14: who's in, who's out, and exactly what every bubble team needs",
-   "dek": "Six playoff spots, two byes, one week. Lawrence of a Labia and Ivefallenandicantgetup are in, Lead Nagger and Stroud of Turin control their own fate, and Llamageddon needs a win and a favor. Ties go to points for. Updated Saturday morning; nothing has scored since Thursday night.",
+   "dek": "Six playoff spots, two byes, one week. Lawrence of a Labia and Ivefallenandicantgetup are in, Lead Nagger and Stroud of Turin control their own fate, and Llamageddon needs a win and a favor. Ties go to points for. Updated Sunday morning; nothing has scored since Thursday night.",
    "body": [
     "HOW IT WORKS. Six teams make it and the top two get byes. Ties in the standings are broken by season points for, so every scenario below that comes down to points lists the exact gap a team has to make up in Week 14. The desk ran all 64 win-loss combinations of the six Week 14 games in code.",
     "CLINCHED. Lawrence of a Labia (10-3) has clinched a playoff spot and a first-round bye. It clinches the 1 seed with a win over Stroud of Turin, or with an Ivefallenandicantgetup loss. If Lawrence of a Labia loses and Ivefallenandicantgetup wins, both finish 10-4 and Lawrence of a Labia keeps the 1 seed unless Ivefallenandicantgetup outscores it by 26.61 or more in Week 14. Ivefallenandicantgetup (9-4) has clinched a playoff spot. It clinches the 2 seed and a bye with a win over MY DAD IS DEAD. With a loss, it keeps the bye only if Wild Goose Chase and NjigbaR Please! both lose; if either wins, that team passes it on points (Wild Goose Chase leads by 68.82, NjigbaR Please! by 27.16) unless Ivefallenandicantgetup makes up the gap that week. Worst case for Ivefallenandicantgetup is the 4 seed.",
@@ -121,15 +120,16 @@
    ]
   },
   {
-   "id": "tnf14",
-   "kicker": "Thursday Night",
-   "title": "Stroud of Turin banks 19.1 on Thursday night, Lawrence of a Labia has all nine left, and Gibbs misses another practice",
-   "dek": "Minnesota 10, New England 9: Justin Jefferson's 15.3 gives Nothing to see here a 22.8-0 head start on NjigbaR Please!, Jordan Mason's touchdown sits on a bench, and the simulator moves Stroud of Turin from 84% to 80%.",
+   "id": "wire14",
+   "kicker": "Waiver Wire",
+   "title": "Waiver Wire: dstafford4254 grabs J.J. McCarthy and an Arizona receiver on bye, MakeItRains cuts David Montgomery, RedDevil904 brings Austin Ekeler back",
+   "dek": "No moves since Friday night. Friday's five free-agent adds, all $0, on top of Wednesday's seven claims: every claim, every bid, and FAAB spent by team.",
    "body": [
-    "THE GAME. Minnesota beat New England 10-9 in Foxborough, a game with one touchdown, five field goals and a game-ending interception, per NFL.com. Stroud of Turin got the most out of it: the Minnesota defense scored 11.0 and DeMario Douglas, who was limited all week with an ankle, scored 8.1. That's a 19.1-0.0 lead over Lawrence of a Labia with seven Stroud of Turin starters left to Lawrence of a Labia's nine. It sounds great until you run it: Stroud of Turin's 127.21 average expects about 28 points from two slots, so the simulator actually dropped RedDevil904's playoff odds from 84% to 80%. The commish is still a 4.5-point underdog for the 1 seed and is not complaining about it in writing.",
-    "THE REST OF THURSDAY. Justin Jefferson caught seven passes for 83 yards and scored 15.3 for Nothing to see here before Kevin Byard knocked a catch loose late; Jefferson said after the game he was fine, per NFL.com. Add Rhamondre Stevenson's 7.5 and ChuckJ10 leads NjigbaR Please! 22.8 to 0.0, with the 4-9 team now holding the clinch hostage. T.J. Hockenson scored 9.8 for MY DAD IS DEAD, Jordan Addison scored 10.0 for Lead Nagger against Mack Hollins's 3.4 for Bijan is your daddy, and Aaron Jones Sr. gave Wild Goose Chase 9.7. Bench points that will haunt somebody: Jordan Mason scored the game's only touchdown and 11.0 on the MY DAD IS DEAD bench, Hunter Henry put up 7.3 on the Ivefallenandicantgetup bench, and Kirk Cousins threw two interceptions for 4.54 on the Achane in the Membrane bench.",
-    "THURSDAY'S PRACTICE REPORT. Jahmyr Gibbs (ankle) missed his second straight practice, per Rotoworld, which says Sione Vaki would likely start if he can't go. Gibbs is still in the Achane in the Membrane lineup, and he's Llamageddon's best friend if he sits: the line is 11.5 with him and about a Llamageddon edge without him. Quinshon Judkins (concussion) didn't practice again and is still starting for Stroud of Turin. Kyren Williams and Harold Fannin Jr. were upgraded to limited, per NFL.com, and dstafford4254 benched Williams for Audric Estime (7.48 a game) anyway, which moves the NjigbaR Please! line from 10.5 to 5.5. Kyle Pitts was downgraded to a DNP with a foot injury, per the Falcons, and he's still MakeItRains's starting tight end. Tee Higgins practiced fully and says he's playing, and Pudge247 has him in the Lead Nagger lineup.",
-    "WHERE IT STANDS. Lawrence of a Labia has a bye locked, Ivefallenandicantgetup gets one with a win, and NjigbaR Please! and Wild Goose Chase are 100% in the simulator. Lead Nagger is 95% in the simulator, Stroud of Turin 80% and Llamageddon 25%. The most likely bracket: Lawrence of a Labia and Ivefallenandicantgetup on byes, Wild Goose Chase vs. Lead Nagger and NjigbaR Please! vs. Stroud of Turin in the wild card round, and Lead Nagger over Stroud of Turin in the Aniston. Friday's injury reports set the rest, and Ameer Abdullah's Jacksonville doesn't play until Monday night."
+    "NOTHING NEW SINCE FRIDAY NIGHT. No claims, no free-agent adds and no trades on Saturday; the last move was MakeItRains adding Jaylen Wright at 11:11 PM ET Friday. FRIDAY DEC 11 (free-agent adds, all $0). 9:40 AM ET: dstafford4254 added Harrison Wallace III (Arizona WR, 7.78 a game) and dropped the Rams defense. Arizona is on bye this week, so that's a playoff stash, not a Week 14 play. 9:48 AM ET: dstafford4254 added J.J. McCarthy (QB, 12.12 a game in 8 games) and dropped Jordyn Tyson (7.72 in 5). McCarthy is on the bench; Anthony Richardson Sr. (6.45) still starts. 1:28 PM ET: RedDevil904 added Austin Ekeler (5.31) and dropped Jerry Jeudy (6.28). He cut Ekeler for J.K. Dobbins on Wednesday and Jeudy came in the same night, so that's a full round trip in 58 hours, and it came hours after Quinshon Judkins was ruled out. 11:03 PM ET: MakeItRains added the Jacksonville defense and dropped the Cincinnati defense, and Jacksonville is now starting for Achane in the Membrane. 11:11 PM ET: MakeItRains added Jaylen Wright (1.21 a game) and dropped David Montgomery, who went on injured reserve Wednesday with a foot injury that could end his season, per TSN. Not a dumb drop. Also earlier: ChuckJ10 claimed Devin Singletary for $0 overnight Thursday (dropped Kalif Raymond), and Pudge247 added Eli Raridon Thursday (dropped Malachi Fields).",
+    "WAIVER CLAIMS, PROCESSED WEDNESDAY DEC 9 AT 3:05 AM ET. Pudge247 claimed the Chicago defense for $15 (dropped the Jacksonville defense). Pudge247 claimed Sione Vaki for $20 (dropped Josh Cameron). dstafford4254 claimed the Cleveland defense for $0 (dropped Baker Mayfield). dstafford4254 claimed Audric Estime for $0 (dropped Devin Singletary). RedDevil904 claimed Jerry Jeudy for $0 (dropped Romeo Doubs). RedDevil904 claimed J.K. Dobbins for $0 (dropped Austin Ekeler). rtmcruise claimed Darren Waller for $0 (dropped Colby Parkinson). Seven claims, $35, all of it from Lead Nagger.",
+    "THE ONES THAT MISSED. Chicago's defense drew four bids: Pudge247 won it at $15 over krunkdd at $12, dstafford4254 at $0 and OneSillyBannana at $0. dstafford4254 also lost Vaki to Pudge247's $20, and claims on the Raiders and Panthers defenses failed. Pudge247's $10 bid on the Cleveland defense failed too.",
+    "FREE-AGENT ADDS, WEDNESDAY MORNING (both $0). dcrabb added Keaton Mitchell at 9:52 AM ET with no drop; Mitchell averages 4.9 a game per Sleeper and is on the Llamageddon bench. krunkdd added the Las Vegas defense at 10:13 AM ET and dropped the Washington defense; the Raiders defense is starting for Ivefallenandicantgetup against MY DAD IS DEAD. Earlier in the week, also $0: Bill_Buttlicker dropped Wan'Dale Robinson and Chimere Dike, both on IR per Sleeper; Br0phy dropped the Buffalo defense; Pudge247 dropped Andrei Iosivas; RedDevil904 dropped Sam Darnold.",
+    "FAAB SPENT (of $200): rtmcruise $200, dstafford4254 $200, RedDevil904 $200, OneSillyBannana $200, Pudge247 $185, ChuckJ10 $151, MakeItRains $119, krunkdd $100, Br0phy $53, dcrabb $36, Bill_Buttlicker $9, FatMikeR $0. No trades since Nov 19. Every move since Wednesday's run was $0, so the totals didn't change. THE TAKE: Pudge247's $20 on Sione Vaki (3.66 a game) is now live: Jahmyr Gibbs is questionable, per NFL.com. And dstafford4254 has added a backup quarterback, a receiver on bye and a Wednesday defense in the last three days while his RB1-by-average, Kyren Williams (15.28), sits on the bench."
    ]
   }
  ],
@@ -342,7 +342,7 @@
    "own": "Bill_Buttlicker",
    "rec": "10-3",
    "ap": "79-64",
-   "take": "10-3, four straight wins and a clinched bye after beating Breece'sBurdenDeflowered by 29.86. Plays Stroud of Turin for the 1 seed as a 4.5-point underdog after Quinshon Judkins missed Wednesday's practice, and the simulator gives it the best title odds in the league, 21%. Down 19.10-0.00 after Thursday with all nine starters left. Friday break: Quinshon Judkins was ruled out and is still in the Stroud of Turin lineup as of Saturday morning."
+   "take": "10-3, four straight wins and a clinched bye after beating Breece'sBurdenDeflowered by 29.86. Plays Stroud of Turin for the 1 seed as a 4.5-point underdog after Quinshon Judkins missed Wednesday's practice, and the simulator gives it the best title odds in the league, 21%. Down 19.10-0.00 after Thursday with all nine starters left. Friday break: Quinshon Judkins was ruled out and is still in the Stroud of Turin lineup as of Sunday morning."
   },
   {
    "rk": 2,
@@ -405,7 +405,7 @@
    "own": "MakeItRains",
    "rec": "5-8",
    "ap": "80-63",
-   "take": "5-8 and eliminated, but beat NjigbaR Please! by 26.12 and is fourth in the league at 126.18 a game. Plays spoiler against Llamageddon, with Jahmyr Gibbs (29.4 a game) idle Wednesday and 38% to play per FantasyPros. Gibbs missed Thursday's practice too, per Rotoworld. Gibbs and Kyle Pitts are both questionable and both starting. Cut David Montgomery (injured reserve) for Jaylen Wright Friday night."
+   "take": "5-8 and eliminated, but beat NjigbaR Please! by 26.12 and is fourth in the league at 126.18 a game. Plays spoiler against Llamageddon, with Jahmyr Gibbs (29.4 a game) idle Wednesday and 38% to play per FantasyPros. Gibbs missed Thursday's practice too, per Rotoworld. Gibbs and Kyle Pitts are both questionable and both starting. Cut David Montgomery (injured reserve) for Jaylen Wright Friday night. Jahmyr Gibbs got in a limited practice Friday, per Heavy, and is still questionable."
   },
   {
    "rk": 9,
@@ -484,7 +484,7 @@
     "Javonte Williams: Dallas on bye in Week 14",
     "Chris Godwin Jr. (shoulder): questionable vs. Baltimore, per NFL.com; starting",
     "Jakobi Meyers (ankle): limited Friday, per NFL.com; starting",
-    "Bhayshul Tuten (ankle, foot): limited Friday, per NFL.com; on the bench"
+    "Bhayshul Tuten (ankle, foot): questionable for Monday night vs. Pittsburgh, per Steel Curtain Network; on the bench"
    ],
    "body": [
     "Lost to Nothing to see here 138.06 to 116.28, the most points by any loser this week. Carnell Tate scored 31.7 at FLEX to win the Week 13 payout and Josh Allen 22.68, but Cooper Kupp scored 2.2 on Monday night.",
@@ -583,14 +583,14 @@
    ],
    "w7": "vs. Lawrence of a Labia · favored by 4.5",
    "inj": [
-    "Quinshon Judkins (concussion): out vs. Atlanta, per NFL.com; still starting as of Saturday morning",
+    "Quinshon Judkins (concussion): out vs. Atlanta, per NFL.com; still starting as of Sunday morning",
     "DeMario Douglas (ankle): played Thursday, scored 8.1",
     "Dallas Goedert (shoulder): out, per NFL.com; on the bench",
-    "Parker Washington (shoulder): limited Friday, per NFL.com; on the bench"
+    "Parker Washington (shoulder): ruled out Saturday for Monday night vs. Pittsburgh, per Steel Curtain Network; on the bench"
    ],
    "body": [
     "Lost to Llamageddon 116.66 to 96.82 as a 17.5-point favorite. Ja'Marr Chase scored 29.2, C.J. Stroud 11.82, and Dalton Schultz started at tight end and scored 1.5 with Pat Freiermuth's 12.8 on the bench.",
-    "7-6, second in the league in points, 85% to make it. In with a win over Lawrence of a Labia, where it's a 5.5-point favorite. Scenario: clinches with a win. With a loss it's in if Llamageddon loses; if Llamageddon wins, it's out unless Lead Nagger also loses and it finishes ahead of Lead Nagger on points (trails by 32.08). RedDevil904 added Jerry Jeudy (for Romeo Doubs) and J.K. Dobbins (for Austin Ekeler) off waivers early Wednesday. Live after Thursday: Stroud of Turin 19.10 (Minnesota defense 11.0, DeMario Douglas 8.1), Lawrence of a Labia 0.00. Playoff odds slipped from 84% to 80% because 19.1 from two slots is below its pace. Friday: Judkins was ruled out and is still in the lineup as of Saturday morning; RedDevil904 re-added Austin Ekeler and dropped Jerry Jeudy."
+    "7-6, second in the league in points, 85% to make it. In with a win over Lawrence of a Labia, where it's a 5.5-point favorite. Scenario: clinches with a win. With a loss it's in if Llamageddon loses; if Llamageddon wins, it's out unless Lead Nagger also loses and it finishes ahead of Lead Nagger on points (trails by 32.08). RedDevil904 added Jerry Jeudy (for Romeo Doubs) and J.K. Dobbins (for Austin Ekeler) off waivers early Wednesday. Live after Thursday: Stroud of Turin 19.10 (Minnesota defense 11.0, DeMario Douglas 8.1), Lawrence of a Labia 0.00. Playoff odds slipped from 84% to 80% because 19.1 from two slots is below its pace. Friday: Judkins was ruled out and is still in the lineup as of Sunday morning; RedDevil904 re-added Austin Ekeler and dropped Jerry Jeudy."
    ]
   },
   {
@@ -607,7 +607,7 @@
    ],
    "w7": "vs. Llamageddon · favored by 11.5",
    "inj": [
-    "Jahmyr Gibbs (ankle): questionable vs. Tennessee, per NFL.com; starting",
+    "Jahmyr Gibbs (ankle): questionable vs. Tennessee; limited in practice Friday after missing Wednesday and Thursday, per Heavy; starting",
     "Kyle Pitts Sr. (foot): questionable at Cleveland, per NFL.com; starting",
     "De'Zhaun Stribling (ankle): IR per Sleeper",
     "Alec Pierce (heel): IR per Sleeper",
@@ -641,7 +641,7 @@
    ],
    "body": [
     "Beat Breece'sBurdenDeflowered 115.56 to 85.70 for a fourth straight win and clinched a first-round bye. Christian McCaffrey scored 24.8 and Tyler Allgeier 21.8 at FLEX, and Bill_Buttlicker started Trevor Lawrence (10.56) over Shedeur Sanders (22.86) and picked up Keon Coleman on Sunday morning, who was inactive. Left 15.20 on the bench.",
-    "10-3. Plays Stroud of Turin for the 1 seed as a 5.5-point underdog without Allgeier (Arizona bye). The simulator gives it 22% to win the Aniston, the best in the league, though the higher-scoring-team bracket has it losing to Lead Nagger in the semis. Scenario: clinched a playoff spot and a bye. Clinches the 1 seed with a win or an Ivefallenandicantgetup loss; if it loses and Ivefallenandicantgetup wins, it keeps the 1 seed unless Ivefallenandicantgetup outscores it by 26.61+. Live after Thursday: Stroud of Turin 19.10, Lawrence of a Labia 0.00, with all nine Lawrence of a Labia starters still to play. Friday: Judkins was ruled out and, as of Saturday morning, is still starting for Stroud of Turin."
+    "10-3. Plays Stroud of Turin for the 1 seed as a 5.5-point underdog without Allgeier (Arizona bye). The simulator gives it 22% to win the Aniston, the best in the league, though the higher-scoring-team bracket has it losing to Lead Nagger in the semis. Scenario: clinched a playoff spot and a bye. Clinches the 1 seed with a win or an Ivefallenandicantgetup loss; if it loses and Ivefallenandicantgetup wins, it keeps the 1 seed unless Ivefallenandicantgetup outscores it by 26.61+. Live after Thursday: Stroud of Turin 19.10, Lawrence of a Labia 0.00, with all nine Lawrence of a Labia starters still to play. Friday: Judkins was ruled out and, as of Sunday morning, is still starting for Stroud of Turin."
    ]
   },
   {
@@ -664,6 +664,7 @@
     "Mike Evans (Achilles): questionable vs. the Rams, per NFL.com; starting",
     "Darren Waller (knee): questionable vs. New Orleans, per NFL.com; starting",
     "Colston Loveland (knee): out, per NFL.com; on the bench",
+    "Rico Dowdle (illness): questionable for Monday night; cleared concussion protocol, per Steel Curtain Network; on the bench",
     "Tank Dell (shoulder): questionable, per NFL.com; on the bench",
     "A.J. Brown (hamstring): IR per Sleeper"
    ],
@@ -893,7 +894,7 @@
   "trying": [
    [
     "Stroud of Turin",
-    "Quinshon Judkins was ruled out Friday and he's still sitting in the RB2 slot, with Austin Ekeler and J.K. Dobbins on the bench and the playoffs on the line. You re-added Ekeler for a reason. Start trying."
+    "Quinshon Judkins was ruled out Friday and as of Sunday morning he's still sitting in the RB2 slot, with Austin Ekeler and J.K. Dobbins on the bench and the playoffs on the line. He locks at the 1:00 kickoff in Cleveland. You re-added Ekeler for a reason. Start trying."
    ],
    [
     "NjigbaR Please!",
@@ -926,7 +927,7 @@
    "spread": "-4.5",
    "total": "249.0",
    "prob": 56,
-   "note": "The biggest total of the week and the most at stake on one side: Stroud of Turin is 7-6 and 84% to make the playoffs, and Lawrence of a Labia has clinched a bye and plays for the 1 seed. Season PPG: Stroud of Turin 127.21, Lawrence of a Labia 121.74 (gap 5.47). Nudges (season average minus 10 for a bench replacement): Quinshon Judkins (11.56 a game) was ruled out Friday, per NFL.com, -1.56 for Stroud of Turin assuming a bench back replaces him; Tyler Allgeier (10.22) is on the Arizona bye, -0.22 for Lawrence of a Labia. Net 4.13, so the line drops from 5.5 to 4.5. Live: Stroud of Turin 19.10, Lawrence of a Labia 0.00 after Thursday night, from the Minnesota defense (11.0) and DeMario Douglas (8.1). Stroud of Turin has seven starters left and Lawrence of a Labia all nine, Judkins is still in the Stroud of Turin lineup as of Saturday morning, with Austin Ekeler (re-added Friday) and J.K. Dobbins on the bench; if he stays there, the line flips to about Lawrence of a Labia by 6. A Lawrence of a Labia win locks the 1 seed."
+   "note": "The biggest total of the week and the most at stake on one side: Stroud of Turin is 7-6 and 80% to make the playoffs, and Lawrence of a Labia has clinched a bye and plays for the 1 seed. Season PPG: Stroud of Turin 127.21, Lawrence of a Labia 121.74 (gap 5.47). Nudges (season average minus 10 for a bench replacement): Quinshon Judkins (11.56 a game) was ruled out Friday, per NFL.com, -1.56 for Stroud of Turin assuming a bench back replaces him; Tyler Allgeier (10.22) is on the Arizona bye, -0.22 for Lawrence of a Labia. Net 4.13, so the line drops from 5.5 to 4.5. Live: Stroud of Turin 19.10, Lawrence of a Labia 0.00 after Thursday night, from the Minnesota defense (11.0) and DeMario Douglas (8.1). Stroud of Turin has seven starters left and Lawrence of a Labia all nine, Judkins is still in the Stroud of Turin lineup as of Sunday morning, with Austin Ekeler (re-added Friday) and J.K. Dobbins on the bench; if he stays there, the line flips to about Lawrence of a Labia by 6. Judkins plays in the 1:00 game at Cleveland, so any swap has to happen before kickoff, when he locks. Trevor Lawrence plays Monday night at Jacksonville, so this one may not be settled until then. A Lawrence of a Labia win locks the 1 seed."
   },
   {
    "fav": "NjigbaR Please!",
@@ -942,7 +943,7 @@
    "spread": "-11.5",
    "total": "241.1",
    "prob": 64,
-   "note": "Llamageddon is 7-6 and 25% to make it, and needs a win plus a Lead Nagger or Stroud of Turin loss. Achane in the Membrane is 5-8, out of it, and still the fourth-best scoring team in the league. Season PPG: Achane in the Membrane 126.18, Llamageddon 114.95 (gap 11.23). No nudge yet: Jahmyr Gibbs (29.41 a game) is questionable against Tennessee, per NFL.com, after missing practice all week. If he sits, this line drops by about 19 points to a Llamageddon edge. Kyle Pitts (foot) is questionable at Cleveland and starting at tight end. Brock Bowers (ankle) is questionable but expected to play, per Raiders coach Klint Kubiak. MakeItRains swapped in the Jacksonville defense Friday night. Kirk Cousins scored 4.54 on the Achane in the Membrane bench Thursday night. Nobody here has played yet; both teams are 0.00 with nine starters left."
+   "note": "Llamageddon is 7-6 and 25% to make it, and needs a win plus a Lead Nagger or Stroud of Turin loss. Achane in the Membrane is 5-8, out of it, and still the fourth-best scoring team in the league. Season PPG: Achane in the Membrane 126.18, Llamageddon 114.95 (gap 11.23). No nudge yet: Jahmyr Gibbs (29.41 a game) is questionable against Tennessee, per NFL.com, after missing practice Wednesday and Thursday and getting in a limited practice Friday, per Heavy. If he sits, this line drops by about 19 points to a Llamageddon edge. Kyle Pitts (foot) is questionable at Cleveland and starting at tight end. Brock Bowers (ankle) is questionable but expected to play, per Raiders coach Klint Kubiak. MakeItRains swapped in the Jacksonville defense Friday night. Kirk Cousins scored 4.54 on the Achane in the Membrane bench Thursday night. Ameer Abdullah, DK Metcalf, Jaylen Warren and the Jacksonville defense all play Monday night, so this one goes to the last game of the regular season. Nobody here has played yet; both teams are 0.00 with nine starters left."
   },
   {
    "fav": "Wild Goose Chase",
@@ -958,7 +959,7 @@
    "spread": "-18.5",
    "total": "241.7",
    "prob": 72,
-   "note": "Lead Nagger has the league's best scoring average and has lost two straight; it's 7-6 and 93% to get in. Bijan is your daddy is 5-8 and out. Season PPG: Lead Nagger 129.68, Bijan is your daddy 112.07 (gap 17.61). Nudges: George Pickens (15.72 a game) is on the Dallas bye, -5.72 for Lead Nagger; Trey McBride (16.80) is on the Arizona bye, -6.80 for Bijan is your daddy. Net 18.69, so -18.5. FatMikeR benched McBride for Sam LaPorta on Wednesday and is starting Bo Nix with Jayden Daniels (ankle, limited) on the bench. Tee Higgins (hamstring) practiced fully Thursday and says he'll play, per NFL.com, and is in the lineup. Joe Burrow has no injury designation. Live: Lead Nagger 10.00, Bijan is your daddy 3.40 after Thursday night: Jordan Addison 10.0, Mack Hollins 3.4. Both teams have eight starters left."
+   "note": "Lead Nagger has the league's best scoring average and has lost two straight; it's 7-6 and 95% to get in. Bijan is your daddy is 5-8 and out. Season PPG: Lead Nagger 129.68, Bijan is your daddy 112.07 (gap 17.61). Nudges: George Pickens (15.72 a game) is on the Dallas bye, -5.72 for Lead Nagger; Trey McBride (16.80) is on the Arizona bye, -6.80 for Bijan is your daddy. Net 18.69, so -18.5. FatMikeR benched McBride for Sam LaPorta on Wednesday and is starting Bo Nix with Jayden Daniels (ankle, limited) on the bench. Tee Higgins (hamstring) practiced fully Thursday and says he'll play, per NFL.com, and is in the lineup. Joe Burrow has no injury designation. Live: Lead Nagger 10.00, Bijan is your daddy 3.40 after Thursday night: Jordan Addison 10.0, Mack Hollins 3.4. Both teams have eight starters left."
   },
   {
    "fav": "Ivefallenandicantgetup",
@@ -966,10 +967,22 @@
    "spread": "-6.5",
    "total": "225.4",
    "prob": 58,
-   "note": "Ivefallenandicantgetup is 9-4 and clinches the 2 seed and a bye with a win. MY DAD IS DEAD is 2-11 but just scored 129.02 and won by 36.62. Season PPG: Ivefallenandicantgetup 119.70, MY DAD IS DEAD 105.70 (gap 14.00). Nudge: Javonte Williams (17.87 a game) is on the Dallas bye, -7.87 for Ivefallenandicantgetup, so -6.5. krunkdd swapped the Washington defense for the Las Vegas defense on Wednesday morning. Chris Godwin Jr. (shoulder) is questionable and Jakobi Meyers (ankle) was limited Friday, per NFL.com; both start. Live: MY DAD IS DEAD 9.80, Ivefallenandicantgetup 0.00 after Thursday night, all from T.J. Hockenson. Ivefallenandicantgetup has all nine starters left and MY DAD IS DEAD eight; Hunter Henry's 7.3 sat on the Ivefallenandicantgetup bench and Jordan Mason's 11.0 on the MY DAD IS DEAD bench."
+   "note": "Ivefallenandicantgetup is 9-4 and clinches the 2 seed and a bye with a win. MY DAD IS DEAD is 2-11 but just scored 129.02 and won by 36.62. Season PPG: Ivefallenandicantgetup 119.70, MY DAD IS DEAD 105.70 (gap 14.00). Nudge: Javonte Williams (17.87 a game) is on the Dallas bye, -7.87 for Ivefallenandicantgetup, so -6.5. krunkdd swapped the Washington defense for the Las Vegas defense on Wednesday morning. Chris Godwin Jr. (shoulder) is questionable and Jakobi Meyers (ankle) was limited Friday, per NFL.com; both start. Meyers plays Monday night at Jacksonville. Bhayshul Tuten (ankle, foot) is questionable for Monday after limited practices all week, per Steel Curtain Network, and is on the Ivefallenandicantgetup bench. Live: MY DAD IS DEAD 9.80, Ivefallenandicantgetup 0.00 after Thursday night, all from T.J. Hockenson. Ivefallenandicantgetup has all nine starters left and MY DAD IS DEAD eight; Hunter Henry's 7.3 sat on the Ivefallenandicantgetup bench and Jordan Mason's 11.0 on the MY DAD IS DEAD bench."
   }
  ],
  "sources": [
+  [
+   "Lions Reveal Final Injury Designation for Jahmyr Gibbs in Week 14 (Heavy)",
+   "https://heavy.com/sports/nfl/detroit-lions/jahmyr-gibbs-injury-designation/"
+  ],
+  [
+   "Jahmyr Gibbs, Jayden Daniels NFL injury statuses and fantasy impact, Week 14 (Bleacher Report)",
+   "https://bleacherreport.com/articles/25544158-jahmyr-gibbs-jayden-daniels-nfl-injury-statuses-and-fantasy-impact-week-14"
+  ],
+  [
+   "Steelers vs. Jaguars Injury Report: Three ruled out for Week 14 (Steel Curtain Network)",
+   "https://steelcurtainnetwork.com/steelers-vs-jaguars-injury-report-three-ruled-out-for-week-14/"
+  ],
   [
    "NFL news roundup: latest league updates from Friday, Dec. 11 (NFL.com)",
    "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11"
@@ -1091,36 +1104,36 @@
    "rumor": true
   },
   {
-   "id": "gary-14f",
+   "id": "gary-14u",
    "by": "gary",
-   "kicker": "By the Numbers",
-   "rumor": true,
-   "title": "Connie Lingus: Scoring on Thursday is a losing strategy, and the 33-45 record proves it",
-   "dek": "Six teams put points on the board Thursday night. Their combined record is 33-45. The six that scored zero are 45-33. I didn't make the numbers. I just made them mean something.",
+   "kicker": "The Numbers",
+   "title": "Connie Lingus: Lineup efficiency is a losing strategy, and the 6-7 team that set the best lineups proves it",
+   "dek": "Breece'sBurdenDeflowered has scored 91.7% of its best possible points, the best in the league. Lawrence of a Labia is at 87.5% and has the 1 seed. I ran the numbers, and the numbers ran away from me.",
    "body": [
-    "Thursday night is the purest data set in fantasy football: one game, eight starters, no excuses. Minnesota beat New England 10-9, and six of our twelve teams got points out of it. Stroud of Turin 19.10, Nothing to see here 22.80, MY DAD IS DEAD 9.80, Lead Nagger 10.00, Wild Goose Chase 9.70, Bijan is your daddy 3.40. That's 74.80 points of what I call premature scoring.",
-    "Now look at who those teams are. Their combined record is 33-45. The six teams that scored exactly 0.00 on Thursday, Lawrence of a Labia, NjigbaR Please!, Achane in the Membrane, Llamageddon, Ivefallenandicantgetup and Breece'sBurdenDeflowered, are a combined 45-33. Twelve games better. The correlation between Thursday scoring and losing is, by my estimate, perfect. Bill_Buttlicker got nothing on Thursday and is 10-3. RedDevil904 got 19.10 and immediately lost four points of playoff odds, 84% to 80%, in the simulator. Scoring made him worse. I'm not saying it's causal. I'm saying it's obviously causal.",
-    "The bench tells the same story. Thursday's benches scored 22.84: Jordan Mason 11.0 for MY DAD IS DEAD, Hunter Henry 7.3 for Ivefallenandicantgetup, Kirk Cousins 4.54 for Achane in the Membrane and Eli Raridon 0.0 for Lead Nagger. That's 30.5% of the 74.80 the starters scored. By my efficiency model, every manager in the league is starting the wrong 70%.",
-    "I'm told RedDevil904 has filed a formal request with the commish to have Week 14 end at the Thursday final whistle, locking in a 19.10-0.00 win over Lawrence of a Labia, and that Bill_Buttlicker has countered by requesting the game be decided by Monday night only. Word is the two sides are 19.10 points apart. None of this is confirmed, and the commish denies a request exists, which is exactly what he'd do.",
-    "Bottom line: if your guys play Thursday, bench them. If your guys don't play Thursday, you're already winning. The numbers don't lie. They just haven't been asked the right question yet."
-   ]
+    "Every Sunday morning somebody in this league agonizes over their lineup like it matters. I'm here with data to tell you it doesn't, and that it actually hurts. Season to date, through 13 weeks, per Sleeper: Breece'sBurdenDeflowered has scored 1,451.56 of a possible 1,583.40, an efficiency of 91.7%, the best in the league. rtmcruise has left only 131.84 points on the table all year. That team is 6-7 and eliminated for all practical purposes.",
+    "Now look at the top. Lawrence of a Labia has scored 1,582.68 of a possible 1,808.74. That's 87.5%, ninth of twelve, and 226.06 points left on the bench. Bill_Buttlicker is 10-3 and has clinched a bye. Wild Goose Chase has left 619.36 points on its bench this season, the most in the league, and is 8-5 and in with a win. You see where this is going. Every point you leave on the bench is a point that can't lose you a game.",
+    "Some people will point out that the three least efficient teams, MY DAD IS DEAD (86.6%), Nothing to see here (86.7%) and Bijan is your daddy (86.7%), are a combined 11-28. Those people are looking at the wrong end of the chart. I only analyze the parts of a chart that agree with me, which is what makes it analytics.",
+    "Today's application: Stroud of Turin, the most efficient playoff contender at 90.7%, has Quinshon Judkins in the lineup after he was ruled out Friday, per NFL.com. My model reads that as RedDevil904 finally lowering his efficiency on purpose. A zero at RB2 drags Stroud of Turin toward Lawrence of a Labia territory, and Lawrence of a Labia territory is the 1 seed. I'm not saying it's genius. My spreadsheet is.",
+    "Sources say a manager in this league has asked Sleeper whether he can start nine players who are on bye, on the theory that players on bye have never once scored a negative point. I'm told the request was routed to a support agent who replied with a thumbs-up emoji, which the manager is treating as approval. None of this is confirmed.",
+    "The pick: whichever team leaves more points on its bench today wins. If you want to help, start the guy with the lowest projection. Trust the process. The process is me."
+   ],
+   "rumor": true
   },
   {
-   "id": "dale-14f",
+   "id": "dale-14u",
    "by": "dale",
-   "kicker": "From the Lawn Chair",
-   "rumor": true,
-   "title": "Oliver Klozoff: Five Friday lessons, starting with benching your best running back so he can't get hurt",
-   "dek": "Oliver watched Thursday night from the lawn chair with the radio on the wrong station. Please do the opposite of everything below.",
+   "kicker": "Lawn Chair",
+   "title": "Oliver Klozoff: Five Sunday-morning lineup rules, starting with 'bye weeks are the best weeks'",
+   "dek": "It's the last regular-season Sunday, it's cold out, and the lawn chair is staying in the garage today. My advice is not.",
    "body": [
-    "Folks, I've been up since four in the lawn chair, and the Week 14 transaction log reads like a cookbook written by a raccoon. I love it. Here's what we learned.",
-    "1. Bench your best running back the minute he gets healthier. Kyren Williams was upgraded to limited on Thursday, per NFL.com, and dstafford4254 benched him for Audric Estime. Williams scores 15.28 a game and Estime 7.48, which is a 7.80-point sacrifice to make sure Williams can't get hurt in your lineup. He can only get hurt in the Rams' lineup, which is not your problem.",
-    "2. Add a tight end six hours before kickoff and bench him. Pudge247 grabbed Eli Raridon at 12:36 PM on Thursday, dropped Malachi Fields, and Raridon scored 0.0 on the bench that night. Perfect execution. You can't lose points you never started.",
-    "3. Start the guys who don't practice. Jahmyr Gibbs has missed two straight practices, Quinshon Judkins hasn't practiced all week, and Kyle Pitts was downgraded to a DNP Thursday. All three are still starting for Achane in the Membrane and Stroud of Turin. Rest is preparation. I haven't practiced anything since 1994 and look at me: still in the lawn chair.",
-    "4. Bench whoever's going to score the touchdown. Jordan Mason scored the only touchdown Thursday night and 11.0 on the MY DAD IS DEAD bench. OneSillyBannana clearly knows something: touchdowns are flashy, and flashy is how you get a target on your back.",
-    "5. Claim the guy your playoff rival just dropped. ChuckJ10 picked up Devin Singletary overnight for $0, two days after dstafford4254 cut him, and now Nothing to see here leads NjigbaR Please! 22.80-0.00. Singletary hasn't played yet. Doesn't matter. It's the psychology.",
-    "Word around the cul-de-sac is that dcrabb has stopped setting a lineup and is just going to rely on Jahmyr Gibbs's ankle and a strongly worded text to Lead Nagger, and that MakeItRains plans to start Kirk Cousins at running back out of respect. None of this is confirmed. I heard it over the fence, and the fence is not a reliable source."
-   ]
+    "Final Sunday of the regular season, which means it's time for the most important column I write all year. People ask me how I set my lineup. I tell them I don't. I let the lineup set itself, like a sprinkler. Here are my five rules for today. Follow them exactly.",
+    "1. BYE-WEEK PLAYERS ARE THE MOST RESTED PLAYERS IN THE LEAGUE. CeeDee Lamb (22.58 a game), Trey McBride (16.80), George Pickens (15.72), Javonte Williams (17.87) and Tyler Allgeier (10.22) all have the week off. They have not scored one bad point all weekend. Br0phy, FatMikeR, Pudge247, krunkdd and Bill_Buttlicker all benched them, which tells me nobody in this league respects rest. 2. START THE QUARTERBACK WITH THE LOWER AVERAGE. Lower number, less pressure. Br0phy is starting Bryce Young (18.17 a game) over Jordan Love (19.85), and dstafford4254 is starting Anthony Richardson Sr. (6.45) over J.J. McCarthy (12.12). Those are my two smartest guys.",
+    "3. BENCH YOUR BEST RUNNING BACK SO NOBODY ELSE CAN HAVE HIM. dstafford4254 has Kyren Williams (15.28 a game) on the bench for Audric Estime (7.48) in a must-win game. If Kyren is on your bench, he can't be on anybody else's team. That's called defense. 4. THURSDAY POINTS COUNT DOUBLE. Stroud of Turin is up 19.10-0.00 on Lawrence of a Labia from Thursday night. In my math, that's 38.20. Game over. Go eat lunch.",
+    "5. DON'T SET IT, DON'T SWEAT IT. RedDevil904 hasn't touched his RB2 slot since Friday's injury report, and I respect a man who commits. Austin Ekeler and J.K. Dobbins are on the bench enjoying the view. Kickoff is 1:00. Whatever happens at 12:59 was meant to happen. (Everybody else: actually check your lineups before 1:00. I'm told my editor makes me say that.)",
+    "I'm HEARING one manager plans to set his whole playoff lineup by tossing each player's card into the air in his backyard and starting whichever ones land face up, and that he's been practicing with a deck of Uno cards all week. Word is the Draw Four came up at RB2 twice. None of this is confirmed, and my backyard is frozen, so I couldn't check.",
+    "Bonus rule: if your team is already eliminated, start your whole bench. It's not like it can get worse. That one goes out to everybody 5-8 and below. You know who you are."
+   ],
+   "rumor": true
   }
  ],
  "exits": [
@@ -1918,7 +1931,7 @@
     "body": [
      "This is the game of the week on scoring and on stakes. Stroud of Turin is 7-6, scores 127.21 a week, the second-best average in the league, and is 84-59 in all-play. It lost to Llamageddon by 19.84 as a 17.5-point favorite on Sunday and sits at 84% to make the playoffs. Lawrence of a Labia is 10-3, has won four straight, has clinched a first-round bye, scores 121.74 and is 79-64 in all-play. The 249.0 total is the highest of Week 14.",
      "The scoring gap is 5.47 in Stroud of Turin's favor. The desk nudges every missing starter by his season average minus 10 for a bench replacement. Lawrence of a Labia loses Tyler Allgeier (10.22 a game) to the Arizona bye, -0.22. Stroud of Turin loses Quinshon Judkins (11.56), who was ruled out Friday with a concussion, per NFL.com, -1.56 assuming a bench back takes his spot. Net 4.13, so the line moves from 5.5 to Stroud of Turin by 4.5, a 56% favorite. On Sunday Bill_Buttlicker started Trevor Lawrence (10.56) with Shedeur Sanders's 22.86 on the bench, and RedDevil904 started Dalton Schultz (1.5) with Pat Freiermuth's 12.8 on the bench. Schultz is still starting this week.",
-     "Thursday night went Stroud of Turin's way on the scoreboard: the Minnesota defense scored 11.0 and DeMario Douglas 8.1 in a 10-9 win at New England, so it's Stroud of Turin 19.10, Lawrence of a Labia 0.00, with seven Stroud of Turin starters left and nine for Lawrence of a Labia. That's actually below Stroud of Turin's pace (about 28 expected from two slots), and the simulator moved it from 84% to 80% to make the playoffs. Judkins was ruled out Friday and is still starting as of Saturday morning; RedDevil904 re-added Austin Ekeler that afternoon, so a swap looks like the plan. If Judkins stays in, it's a zero and the line flips to about Lawrence of a Labia by 6. A Lawrence of a Labia win locks the 1 seed. For Stroud of Turin, a win means the playoffs; a loss means sweating out Llamageddon against Achane in the Membrane, and Jahmyr Gibbs's ankle."
+     "Thursday night went Stroud of Turin's way on the scoreboard: the Minnesota defense scored 11.0 and DeMario Douglas 8.1 in a 10-9 win at New England, so it's Stroud of Turin 19.10, Lawrence of a Labia 0.00, with seven Stroud of Turin starters left and nine for Lawrence of a Labia. That's actually below Stroud of Turin's pace (about 28 expected from two slots), and the simulator moved it from 84% to 80% to make the playoffs. Judkins was ruled out Friday and is still starting as of Sunday morning; RedDevil904 re-added Austin Ekeler that afternoon, so a swap looks like the plan. If Judkins stays in, it's a zero and the line flips to about Lawrence of a Labia by 6. A Lawrence of a Labia win locks the 1 seed. For Stroud of Turin, a win means the playoffs; a loss means sweating out Llamageddon against Achane in the Membrane, and Jahmyr Gibbs's ankle."
     ]
    },
    {
