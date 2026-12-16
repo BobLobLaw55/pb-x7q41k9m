@@ -834,6 +834,8 @@ body.joe .tabbar,body.joe #buttrow,body.joe .sheet,body.joe .scrim{display:none!
 .jx-feat{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;align-items:center}
 @media(max-width:760px){.jx-feat{grid-template-columns:1fr}}
 .jx-feat .jx-pic img{max-height:560px}
+.jx-rev{grid-template-columns:minmax(0,1fr) minmax(0,340px)}
+@media(max-width:760px){.jx-rev{grid-template-columns:1fr}}
 .jx-q{margin:10px 0 0;font:600 clamp(26px,3.4vw,38px)/1.15 var(--display);color:#f4f4f6}
 </style>
 <style id="app-shell">
@@ -1279,6 +1281,7 @@ main{padding-top:14px!important}
     h+='<div><div class="kicker">'+esc(H.kicker)+'</div><h1 class="jx-h1"><a class="hl" href="#joe-s-lead">'+esc(H.title)+'</a></h1><p class="dek">'+esc(H.dek)+'</p>'+jby("joe")+'<a class="cta" href="#joe-s-lead">Read Joe\'s letter</a></div></div>';
     h+='<div class="sec">'+head("Wild Card Weekend","Week 15. Two games. The bye teams are watching.")+'<div class="jx-games">'+jgame(J.lines[0],jstory("wc1"))+jgame(J.lines[1],jstory("wc2"))+'</div></div>';
     if(J.photo2){var P2=J.photo2;h+='<div class="sec"><div class="jx-feat"><figure class="jx-pic" style="margin:0"><img src="'+esc(P2.img)+'" alt="Joe Watkins reviewing lineups" width="800" height="1390" loading="lazy"><figcaption class="jx-cap">'+esc(P2.cap)+'</figcaption></figure><div><div class="kicker">'+esc(P2.kicker)+'</div><h2 class="jx-h1" style="font-family:var(--display)">'+esc(P2.title)+'</h2><p class="jx-q">'+esc(P2.quote)+'</p>'+jby("joe")+'</div></div></div>';}
+    if(J.photo3){var P3=J.photo3;h+='<div class="sec"><div class="jx-feat jx-rev"><div><div class="kicker">'+esc(P3.kicker)+'</div><h2 class="jx-h1" style="font-family:var(--display)">'+esc(P3.title)+'</h2><p class="jx-q">'+esc(P3.quote)+'</p></div><figure class="jx-pic" style="margin:0"><img src="'+esc(P3.img)+'" alt="Joe Watkins, off-season" width="800" height="1071" loading="lazy"><figcaption class="jx-cap">'+esc(P3.cap)+'</figcaption></figure></div></div>';}
     h+='<div class="sec">'+headL("The Bracket","Joe\'s projected run to the Aniston. The percentage is the winner\'s chance in that game.","#joe-bracket","Full bracket")+jbracket()+'</div>';
     h+='<div class="sec">'+head("The Field","Six teams. Everyone else has been deleted.")+jfield()+'</div>';
     h+='<div class="sec">'+head("The Joe Desk","Every word in this edition was written by Joe. Or Woe. Or Jo. Or José.")+'<div class="jx-desk">'+J.stories.filter(function(s){return ["lead","wc1","wc2"].indexOf(s.id)<0;}).map(jcard).join("")+'</div></div>';
