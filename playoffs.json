@@ -1,0 +1,247 @@
+{
+ "date": "2026-12-17",
+ "updated": "Thursday, Dec 17, 2026 · Playoff Edition",
+ "hero": {
+  "img": "img/joe.jpg",
+  "bubble": "Playoffs by Joe",
+  "kicker": "A.N.A.L. Playoff Edition",
+  "title": "Joe Watkins has seized control of A.N.A.L. for one day. Nothing exists except the playoffs.",
+  "dek": "The 2016 Aniston champion left the league after last season. He's back today, he's dressed for the occasion, and he's writing every word. Six teams left. Four games until the Aniston."
+ },
+ "writers": [
+  {
+   "key": "joe",
+   "name": "Joe Watkins",
+   "role": "Editor-in-Chief, 2016 Aniston Champion"
+  },
+  {
+   "key": "woe",
+   "name": "Woe Jatkins",
+   "role": "Senior Bracket Correspondent"
+  },
+  {
+   "key": "what",
+   "name": "Joe Whatkins",
+   "role": "Lines, Spreads & Lies"
+  },
+  {
+   "key": "jo",
+   "name": "Jo Watkinz",
+   "role": "Team Files"
+  },
+  {
+   "key": "jose",
+   "name": "José Watkinsón",
+   "role": "International Rumor Desk"
+  },
+  {
+   "key": "joey",
+   "name": "Joseph \"Two-Thousand-Sixteen\" Watkins",
+   "role": "Picks"
+  }
+ ],
+ "lines": [
+  {
+   "fav": "Stroud of Turin",
+   "dog": "NjigbaR Please!",
+   "spread": "-1.5",
+   "total": "253.7",
+   "prob": 52,
+   "round": "Wild Card · 5 vs. 4"
+  },
+  {
+   "fav": "Wild Goose Chase",
+   "dog": "Llamageddon",
+   "spread": "-10.5",
+   "total": "240.2",
+   "prob": 63,
+   "round": "Wild Card · 3 vs. 6"
+  }
+ ],
+ "stories": [
+  {
+   "id": "lead",
+   "by": "joe",
+   "kicker": "From the Editor",
+   "title": "I left. I came back. The playoffs are mine now.",
+   "dek": "A letter from the only man in this league whose name is on the Aniston for 2016, whether the commissioner imported it or not.",
+   "body": [
+    "Look at the trophy. Second plaque from the top: Joe Watkins, 2016. That's me. The commissioner never imported the Yahoo years, which means the Hall of Fame thinks I don't exist. The Aniston disagrees, and the Aniston is made of wood, which is more than you can say for most of these lineups.",
+    "I left the league after last season. I've been gone for one regular season and in that time Lawrence of a Labia went 10-4, a team called Llamageddon made the playoffs from 2-5, and Lead Nagger scored 1,783.90 points and missed. So I've come back for one day to restore order. For this edition there is no Hall of Fame, no payouts, no losers bracket, no standings. There are six teams. Everything else has been deleted. You're welcome.",
+    "Here's the field. The byes: Lawrence of a Labia (10-4, 1,718.98 points) and Ivefallenandicantgetup (10-4, 1,703.42). The Wild Card: Stroud of Turin, the highest-scoring team in the league at 1,799.88, against NjigbaR Please!, tied with Stroud of Turin for the best all-play record at 93-61. And Wild Goose Chase, winners of four straight, against Llamageddon, winners of three straight and the only playoff team with a losing all-play record (75-79).",
+    "My staff and I, and by my staff I mean also me, ran the bracket 20,000 times. The bye teams win the Aniston 23% of the time each. Stroud of Turin and Wild Goose Chase, 17% each. NjigbaR Please! 13%. Llamageddon 6%. Somebody is about to put their name on wood next to mine. Act like it."
+   ]
+  },
+  {
+   "id": "wc1",
+   "by": "woe",
+   "kicker": "Wild Card · 5 vs. 4",
+   "title": "Stroud of Turin vs. NjigbaR Please!: the best offense in the league against the guy with three rings",
+   "dek": "253.7 projected points. A 1.5-point line. The winner gets Lawrence of a Labia.",
+   "body": [
+    "This is the game. Stroud of Turin scored 1,799.88 in the regular season, the most in the league, 128.56 a game, and put up eight scores over 130, the most of any playoff team. NjigbaR Please! scored 125.11 a game. Both teams went 93-61 in all-play. Nobody backed into this one.",
+    "They met in Week 11 and NjigbaR Please! won 116.50 to 106.56. Since then Stroud of Turin has scored 152.44, 96.82 and 146.14, and NjigbaR Please! has scored 125.60, 101.56 and 168.28, the high score of Week 14. Jaxon Smith-Njigba has 343.3 points in the NjigbaR Please! lineup this season, the most of any player on a playoff roster. Amon-Ra St. Brown leads Stroud of Turin with 259.4, and Chuba Hubbard has 195.4 since RedDevil904 traded for him in October, including 39.5 last week.",
+    "The line is Stroud of Turin by 1.5, a 52% favorite, nudged down from a 3.45-point scoring gap because Quinshon Judkins is listed out with a concussion on Sleeper. Parker Washington is also listed out on Sleeper (shoulder), and Denzel Boston is listed out with a concussion on the NjigbaR Please! side. None of those three are in either lineup's core. This is RedDevil904's offense against dstafford4254's résumé: dstafford4254 has won three titles (2021, 2022, 2023). RedDevil904 made the final in 2023 and lost it.",
+    "Woe Jatkins says: I've been in this league and I've been out of it, and the one thing that hasn't changed is that you don't bet against dstafford4254 in December. I'm doing it anyway. Stroud of Turin by 1.5. If I'm wrong, I was never here."
+   ]
+  },
+  {
+   "id": "wc2",
+   "by": "what",
+   "kicker": "Wild Card · 3 vs. 6",
+   "title": "Wild Goose Chase vs. Llamageddon: four straight against three straight, and somebody's streak dies Sunday",
+   "dek": "Wild Goose Chase gives 10.5. Llamageddon's last four scores average 96.14. Do the math, or let Joe Whatkins do it wrong.",
+   "body": [
+    "Wild Goose Chase is 9-5, has won four straight and averages 125.28. Br0phy is in his second season and his first playoffs. Llamageddon is 8-6, has won three straight, and averages 114.90; dcrabb is back in the playoffs for the third time in eight seasons.",
+    "They met in Week 6, and Wild Goose Chase won 119.00 to 110.96. Llamageddon's last four weeks: 58.52 (the fifth-lowest score in league history), 95.02, 116.66 and 114.34. Average 96.14. Wild Goose Chase's last four: 108.16, 127.42, 113.76 and 128.98. Average 119.58.",
+    "The line is Wild Goose Chase by 10.5, a 63% favorite. Tucker Kraft has a significant MCL tear that likely requires surgery, per Forbes, but Tyler Warren averages 9.85 a game in this league to Kraft's 8.39, so no adjustment. Drake Maye is out, but he's the backup to Jordan Love. CeeDee Lamb is listed questionable with an ankle on Sleeper and was expected to play. Llamageddon has Jonathan Taylor (229.0 points in its lineup this year), Brock Purdy (221.2) and Drake London (204.7); Puka Nacua is on IR.",
+    "Joe Whatkins says: the line should be 23. I made the line 10.5 because I'm a fair man. Wild Goose Chase wins by 10.5 exactly, nobody collects, and I keep everyone's money. That's how lines work. I think."
+   ]
+  },
+  {
+   "id": "byes",
+   "by": "jo",
+   "kicker": "The Byes",
+   "title": "The bye guys: Lawrence of a Labia and Ivefallenandicantgetup do nothing this week and get paid for it",
+   "dek": "Both finished 10-4. One has a quarterback in the concussion protocol, the other has the best title odds in the field.",
+   "body": [
+    "Lawrence of a Labia is the 1 seed on points, 1,718.98 to 1,703.42. Its last four scores average 137.34, the best of any playoff team. This is Bill_Buttlicker's seventh playoff trip in eight seasons, with one final and zero rings, and since 2019 the team with the outright best regular-season record has never won the Aniston. Lawrence of a Labia only tied for it, so maybe that's a loophole. Christian McCaffrey has scored 286.7 for Lawrence of a Labia this season. Trevor Lawrence entered the concussion protocol after Monday night, per Yahoo Sports, and he's listed questionable on Sleeper. Shedeur Sanders and Fernando Mendoza are the backups. Lawrence of a Labia plays the Stroud of Turin/NjigbaR Please! winner, and it's 1-1 against Stroud of Turin and 1-0 against NjigbaR Please! this year.",
+    "Ivefallenandicantgetup is the 2 seed and krunkdd's first year in the league. Josh Allen has scored 299.5 in its lineup, James Cook III 248.8 and Javonte Williams 232.3. Williams is listed questionable with an ankle on Sleeper. Ivefallenandicantgetup beat both possible semifinal opponents this season: Wild Goose Chase 105.04 to 89.82 in Week 10 and Llamageddon 119.22 to 88.14 in Week 8. It's 50% to make the final by the simulation, the best in the field.",
+    "Jo Watkinz says: in 2016 I didn't have a bye. I had a Yahoo account and a dream. These two get a week off. Use it to set a lineup that doesn't have 15.7 points on the bench, Bill_Buttlicker."
+   ]
+  },
+  {
+   "id": "rumor",
+   "by": "jose",
+   "kicker": "International Rumor Desk",
+   "title": "Sources tell José Watkinsón things that cannot possibly be true",
+   "dek": "The International Rumor Desk opened this morning. It will close tonight. None of it is confirmed.",
+   "body": [
+    "I'm HEARING from a source deep inside Sleeper that Bill_Buttlicker has drafted a commissioner's ruling that awards the 1 seed a bonus point for every Yahoo-era title nobody can prove. He then discovered the bonus would go to me. The ruling has been shredded. None of this is confirmed.",
+    "Word around the league is that dstafford4254 has cleared a spot on the Aniston for a fourth plaque and has already had it engraved with the words 'Again, Again.' Not confirmed.",
+    "I'm told dcrabb plans to set Llamageddon's lineup by holding a vote among actual llamas, and that the llamas want Brock Purdy, who scored 19.48 on the Llamageddon bench in Week 14 while Jared Goff scored 25.84 in the lineup. The llamas were wrong that week too, and have not responded to requests for comment. Not confirmed.",
+    "Sources say Br0phy has a laminated card in his wallet listing four straight wins, and he pulls it out at restaurants. Also not confirmed. José Watkinsón is a fictional correspondent and so are his sources."
+   ]
+  },
+  {
+   "id": "picks",
+   "by": "joey",
+   "kicker": "Joe's Picks",
+   "title": "Joseph \"Two-Thousand-Sixteen\" Watkins picks the whole thing, round by round",
+   "dek": "One championship in hand. Zero picks graded. This is the perfect record and I intend to keep it.",
+   "body": [
+    "Wild Card: Stroud of Turin over NjigbaR Please!. The simulation has it 54%, the line has it 1.5. I have it because 1,799.88 points is a lot of points.",
+    "Wild Card: Wild Goose Chase over Llamageddon. The simulation has it 62%. Llamageddon averaged 96.14 over its last four. You don't win a playoff game at 96.",
+    "Semifinals: Stroud of Turin over Lawrence of a Labia (57% by the simulation), and Wild Goose Chase over Ivefallenandicantgetup (54%). The bye teams have the best title odds because they skip a round, but by season average the Wild Card winners are the better teams. A bye doesn't score points.",
+    "The Aniston: Stroud of Turin over Wild Goose Chase, 54%. RedDevil904 gets his name on the wood, same trophy as mine. And Bill_Buttlicker gets one more year of 'Most Wins, No Ring.' I'll be watching. From wherever I am. In whatever I'm wearing."
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 1,
+   "team": "Lawrence of a Labia",
+   "own": "Bill_Buttlicker",
+   "rec": "10-4",
+   "pf": "1718.98",
+   "ap": "87-67",
+   "odds": 23,
+   "fin": 45,
+   "note": "Bye. Last four: 137.34 a game, best in the field. Trevor Lawrence in the concussion protocol."
+  },
+  {
+   "seed": 2,
+   "team": "Ivefallenandicantgetup",
+   "own": "krunkdd",
+   "rec": "10-4",
+   "pf": "1703.42",
+   "ap": "87-67",
+   "odds": 23,
+   "fin": 50,
+   "note": "Bye. First-year manager. Beat both possible semifinal opponents this season."
+  },
+  {
+   "seed": 3,
+   "team": "Wild Goose Chase",
+   "own": "Br0phy",
+   "rec": "9-5",
+   "pf": "1753.88",
+   "ap": "86-68",
+   "odds": 17,
+   "fin": 34,
+   "note": "Four straight wins. First playoff trip. Lost Tucker Kraft; Tyler Warren averages more."
+  },
+  {
+   "seed": 4,
+   "team": "NjigbaR Please!",
+   "own": "dstafford4254",
+   "rec": "9-5",
+   "pf": "1751.52",
+   "ap": "93-61",
+   "odds": 13,
+   "fin": 24,
+   "note": "Three titles. Jaxon Smith-Njigba: 343.3 points. Scored 168.28 last week."
+  },
+  {
+   "seed": 5,
+   "team": "Stroud of Turin",
+   "own": "RedDevil904",
+   "rec": "8-6",
+   "pf": "1799.88",
+   "ap": "93-61",
+   "odds": 17,
+   "fin": 30,
+   "note": "Most points in the league. Eight scores over 130. Projected champion."
+  },
+  {
+   "seed": 6,
+   "team": "Llamageddon",
+   "own": "dcrabb",
+   "rec": "8-6",
+   "pf": "1608.66",
+   "ap": "75-79",
+   "odds": 6,
+   "fin": 16,
+   "note": "From 2-5 to the playoffs. Last four: 96.14 a game."
+  }
+ ],
+ "bracket": {
+  "wc": [
+   {
+    "a": "NjigbaR Please!",
+    "b": "Stroud of Turin",
+    "w": "Stroud of Turin",
+    "p": 54
+   },
+   {
+    "a": "Wild Goose Chase",
+    "b": "Llamageddon",
+    "w": "Wild Goose Chase",
+    "p": 62
+   }
+  ],
+  "semis": [
+   {
+    "a": "Lawrence of a Labia",
+    "b": "Stroud of Turin",
+    "w": "Stroud of Turin",
+    "p": 57
+   },
+   {
+    "a": "Ivefallenandicantgetup",
+    "b": "Wild Goose Chase",
+    "w": "Wild Goose Chase",
+    "p": 54
+   }
+  ],
+  "final": {
+   "a": "Stroud of Turin",
+   "b": "Wild Goose Chase",
+   "w": "Stroud of Turin",
+   "p": 54
+  },
+  "champ": "Stroud of Turin",
+  "note": "Each game goes to the higher-scoring team by season average (sd 24); title odds from 20,000 simulated brackets. Wild Card is Week 15, semifinals Week 16, the Aniston Week 17."
+ },
+ "footer": "This edition was taken over by Joe Watkins, 2016 Aniston champion. Rumors are made up. Stats are real. Regular A.N.A.L. returns tomorrow."
+}

@@ -780,6 +780,58 @@ tr.outrow{opacity:.6}
 .line .match p span{display:inline!important;font-size:inherit!important;color:inherit}
 .line .match p .tmn{color:#ff7aa5!important}.line .match p .mgr{color:#ff9000!important}
 </style>
+
+<style id="joe-mode">
+/* One-day takeover: "Playoffs by Joe" (shown only on the date in playoffs.json, or with #joe in the URL) */
+body.joe{padding-bottom:24px}
+body.joe .tabbar,body.joe #buttrow,body.joe .sheet,body.joe .scrim{display:none!important}
+.jx-badge{display:inline-block;margin:10px auto 0;background:#ff9000;color:#000;font:700 11px var(--body);letter-spacing:.2em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.jx-top{text-align:center}
+.jx-hero{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:center;padding-top:16px}
+@media(max-width:760px){.jx-hero{grid-template-columns:1fr}}
+.jx-pic{position:relative;border-radius:14px;overflow:hidden;border:2px solid #ff2d6f;box-shadow:0 18px 50px -18px #ff2d6faa;background:#000}
+.jx-pic img{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;object-position:50% 12%}
+@media(max-width:760px){.jx-pic img{max-height:560px}}
+.jx-bub{position:absolute;top:4%;right:5%;max-width:62%;background:#fff;color:#000;font:700 clamp(22px,3.4vw,34px)/1.05 var(--display);text-transform:uppercase;letter-spacing:.02em;padding:12px 16px;border-radius:22px;box-shadow:0 6px 18px rgba(0,0,0,.45);transform:rotate(4deg);text-align:center}
+.jx-bub::after{content:"";position:absolute;left:18%;bottom:-16px;border:12px solid transparent;border-top:18px solid #fff;border-bottom:0;transform:rotate(18deg)}
+.jx-cap{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent);font:600 11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:#ff9000}
+.jx-h1{margin:8px 0 12px;font-size:clamp(34px,5vw,58px)!important;line-height:1.02!important}
+.jx-by{display:flex;align-items:center;gap:12px;margin:14px 0 18px}
+.jx-by img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #ff9000;flex:none}
+.jx-by b{display:block;color:#f4f4f6;font-size:15px}.jx-by small{font:500 11px var(--mono);color:#ff9000}
+.jx-games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:760px){.jx-games{grid-template-columns:1fr}}
+.jx-g{display:flex;flex-direction:column;gap:12px;text-decoration:none;color:inherit;border-radius:10px;padding:20px;border:1px solid #ff2d6f;background:linear-gradient(155deg,#5a0c28,#1a0710 70%);transition:transform .18s ease,box-shadow .18s ease}
+.jx-g:hover,.jx-g:focus-visible{transform:translateY(-4px);box-shadow:0 14px 34px -12px #ff2d6faa;outline:none}
+.jx-g .r{font:700 11px var(--body);letter-spacing:.16em;text-transform:uppercase;color:#ffc2d6}
+.jx-g h3{margin:0;font:600 26px/1.1 var(--display);display:grid;gap:2px}
+.jx-g h3 .vs{font:600 11px var(--mono);color:#c9c9d1;text-transform:uppercase}
+.jx-bar{height:8px;border-radius:4px;background:#2c2c33;overflow:hidden}.jx-bar i{display:block;height:100%;background:linear-gradient(90deg,#ff2d6f,#ff9000)}
+.jx-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.jx-nums small{display:block;font:500 10px var(--mono);text-transform:uppercase;color:#c9c9d1}.jx-nums b{font:600 18px var(--mono);color:#fff}
+.jx-g p{margin:0;color:rgba(255,255,255,.85);font-size:15px;line-height:1.5}
+.jx-g .go2{font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#ff9000}
+.jx-field{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.jx-field{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.jx-field{grid-template-columns:1fr}}
+.jx-s{background:#141417;border:1px solid #2c2c33;border-top:3px solid #ff9000;border-radius:8px;padding:14px 16px;display:grid;gap:6px;min-width:0}
+.jx-s .sd{font:600 34px/1 var(--display);color:#ff2d6f}
+.jx-s .tn{font:600 21px/1.15 var(--display);overflow-wrap:anywhere}
+.jx-s .mt{font:500 12px var(--mono);color:#8b8b96}
+.jx-s p{margin:0;color:#c9c9d1;font-size:14px;line-height:1.5}
+.jx-s .od{display:flex;justify-content:space-between;font:600 12px var(--mono);color:#ff9000}
+.jx-desk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.jx-desk{grid-template-columns:1fr}}
+.jx-c{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;background:#141417;border:1px solid #2c2c33;border-left:4px solid #ff9000;border-radius:6px;padding:18px;min-width:0;transition:transform .18s ease,border-color .18s ease}
+.jx-c:hover,.jx-c:focus-visible{transform:translateY(-4px);border-color:#ff2d6f;outline:none}
+.jx-c h3{margin:0;font:600 22px/1.2 var(--display);color:#f4f4f6}
+.jx-c p{margin:0;color:#c9c9d1;font-size:15px;line-height:1.5}
+.jx-foot{margin:26px 0 0;text-align:center;color:#8b8b96;font-size:13px}
+.jx-mb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:center}
+@media(max-width:760px){.jx-mb{grid-template-columns:1fr 1fr}}
+.jx-mb .col2{display:grid;gap:10px}
+.jx-mb .rh{font:700 11px var(--body);letter-spacing:.14em;text-transform:uppercase;color:#ff9000;text-align:center}
+</style>
 <style id="app-shell">
 /* App shell: sticky app bar + bottom tab bar over the base layout
    IDEA a sports-network app: slim sticky app bar, content in the middle, thumb-reach tab bar
@@ -1202,10 +1254,55 @@ main{padding-top:14px!important}
     var s=el.querySelector(".prose"); if(s) s.parentNode.appendChild(b);
   }
 
+
+  /* ---------- one-day takeover: Playoffs by Joe ---------- */
+  var J=null;
+  function joeOn(j){if(!j||!j.date) return false;if(/^#joe/.test(location.hash)) return true;var et="";try{et=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(new Date());}catch(e){}return et===j.date;}
+  function jw(k){return (J.writers||[]).filter(function(w){return w.key===k;})[0]||{name:"Joe Watkins",role:""};}
+  function jby(k){var w=jw(k);return '<div class="jx-by"><img src="img/joe-face.jpg" alt="" width="52" height="52"><div><b>'+esc(w.name)+'</b><small>'+esc(w.role)+'</small></div></div>';}
+  function jstory(id){return (J.stories||[]).filter(function(s){return s.id===id;})[0];}
+  function jgame(l,s){var pr=l.prob;return '<a class="jx-g" href="#joe-s-'+s.id+'"><span class="r">'+esc(l.round)+'</span><h3><span>'+esc(l.fav)+'</span><span class="vs">vs.</span><span>'+esc(l.dog)+'</span></h3><div class="jx-bar"><i style="width:'+pr+'%"></i></div><div class="jx-nums"><span><small>Spread</small><b>'+esc(l.spread)+'</b></span><span><small>Total</small><b>'+esc(l.total)+'</b></span><span><small>Fav win %</small><b>'+pr+'%</b></span></div><p>'+esc(s.dek)+'</p><span class="go2">Read it, by '+esc(jw(s.by).name)+' &rarr;</span></a>';}
+  function jcard(s){return '<a class="jx-c" href="#joe-s-'+s.id+'">'+jby(s.by)+'<span class="chip">'+esc(s.kicker)+'</span><h3>'+esc(s.title)+'</h3><p>'+esc(s.dek)+'</p><span class="go"><span>'+mins(s)+'</span><b>Read <i aria-hidden="true">&rarr;</i></b></span></a>';}
+  function jslot(tm,g){var S={};J.seeds.forEach(function(x){S[x.team]=x.seed;});var won=g&&g.w===tm,lost=g&&g.w&&g.w!==tm;return '<div class="bt2'+(won?' won':'')+(lost?' lost':'')+'"><b>'+(S[tm]||'')+'</b>'+tlink(tm)+(won?'<span class="pct">'+g.p+'%</span>':'')+'</div>';}
+  function jmu(g){return '<div class="mu">'+jslot(g.a,g)+jslot(g.b,g)+'</div>';}
+  function jbracket(){var B=J.bracket,col=function(l,i,c){return '<div class="rd'+(c?' '+c:'')+'"><div class="rd-h">'+l+'</div><div class="rd-b">'+i+'</div></div>';};
+    return '<div class="brk">'+col("Wild Card · Week 15",jmu(B.wc[0])+jmu(B.wc[1]))+col("Semifinals · Week 16",jmu(B.semis[0])+jmu(B.semis[1]))+col("Championship · Week 17",jmu(B.final))+col("The Aniston",'<div class="mu"><div class="bt2 won champ-t"><b>&#9733;</b>'+tlink(B.champ)+'</div></div>',"champ")+'</div>';}
+  function jfield(){return '<div class="jx-field">'+J.seeds.map(function(x){return '<div class="jx-s"><span class="sd">'+x.seed+'</span><span class="tn">'+tlink(x.team)+'</span><span class="mt">'+esc(x.own)+' · '+esc(x.rec)+' · '+esc(x.pf)+' PF · '+esc(x.ap)+' all-play</span><p>'+esc(x.note)+'</p><span class="od"><span>Title odds '+x.odds+'%</span><span>Final '+x.fin+'%</span></span></div>';}).join("")+'</div>';}
+  function joeHome(){
+    var H=J.hero,lead=jstory("lead");
+    var h='<div class="jx-top"><span class="jx-badge">Playoff Edition · Guest Editor Joe Watkins</span></div>';
+    h+='<div class="jx-hero"><figure class="jx-pic" style="margin:0"><img src="'+esc(H.img)+'" alt="Joe Watkins, guest editor of the playoff edition" width="900" height="1951"><span class="jx-bub">'+esc(H.bubble)+'</span><figcaption class="jx-cap">Joe Watkins · 2016 Aniston champion · dressed for the playoffs</figcaption></figure>';
+    h+='<div><div class="kicker">'+esc(H.kicker)+'</div><h1 class="jx-h1"><a class="hl" href="#joe-s-lead">'+esc(H.title)+'</a></h1><p class="dek">'+esc(H.dek)+'</p>'+jby("joe")+'<a class="cta" href="#joe-s-lead">Read Joe\'s letter</a></div></div>';
+    h+='<div class="sec">'+head("Wild Card Weekend","Week 15. Two games. The bye teams are watching.")+'<div class="jx-games">'+jgame(J.lines[0],jstory("wc1"))+jgame(J.lines[1],jstory("wc2"))+'</div></div>';
+    h+='<div class="sec">'+headL("The Bracket","Joe\'s projected run to the Aniston. The percentage is the winner\'s chance in that game.","#joe-bracket","Full bracket")+jbracket()+'</div>';
+    h+='<div class="sec">'+head("The Field","Six teams. Everyone else has been deleted.")+jfield()+'</div>';
+    h+='<div class="sec">'+head("The Joe Desk","Every word in this edition was written by Joe. Or Woe. Or Jo. Or José.")+'<div class="jx-desk">'+J.stories.filter(function(s){return ["lead","wc1","wc2"].indexOf(s.id)<0;}).map(jcard).join("")+'</div></div>';
+    h+='<p class="jx-foot">'+esc(J.footer)+'</p>';
+    return h;
+  }
+  function joeStory(id){
+    var s=jstory(id); if(!s) return joeHome(); var w=jw(s.by);
+    return '<div class="sec"><a class="back" href="#joe">← Playoffs by Joe</a><div class="kicker" style="margin-top:16px">'+esc(s.kicker)+'</div><h1>'+esc(s.title)+'</h1><p class="dek">'+esc(s.dek)+'</p>'+jby(s.by)+'<div class="prose">'+paras(s.body)+'</div>'+(s.id==="rumor"?'<p class="disclaim">Rumors are made up. The stats are real.</p>':'')+'</div>'+
+      '<div class="sec">'+head("More From Joe")+'<div class="jx-desk">'+J.stories.filter(function(x){return x.id!==id;}).map(jcard).join("")+'</div></div><p class="jx-foot">'+esc(J.footer)+'</p>';
+  }
+  function joeBracketPage(){
+    var B=J.bracket;
+    return '<div class="milf-h"><div class="kicker">Playoffs by Joe</div><h1>The Road to the Aniston</h1><p class="dek" style="margin:0 auto 6px">Joe ran it 20,000 times. Then he ran it once more, in a dress.</p></div><div class="sec">'+jbracket()+'<p class="disclaim">'+esc(B.note)+'</p></div><div class="sec">'+head("The Field")+jfield()+'</div><div class="sec"><a class="back" href="#joe">← Playoffs by Joe</a></div>';
+  }
+  function joeRoute(){
+    var h=(location.hash||"").slice(1),html;
+    if(h.indexOf("joe-s-")===0) html=joeStory(h.slice(6));
+    else if(h==="joe-bracket") html=joeBracketPage();
+    else html=joeHome();
+    pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!=="home");if(p==="home"){el.innerHTML=html;try{mark(el);}catch(e){}}});
+    window.scrollTo(0,0);
+  }
+
   /* ---------- router ---------- */
   var pages=["home","recap","bottoms","milf","fupa","bracket","trades","hour","payouts","hof","rip","commish","story","col","butt","sources"];
   var alias={rankings:"bottoms",teams:"bottoms",lines:"milf",history:"hof",opinion:"fupa",rumors:"fupa"};
   function route(){
+    if(J&&D){joeRoute();return;}
     if(!D) return;
     var h=(location.hash||"#home").slice(1), view=h, arg=null, openKey=null;
     if(h.indexOf("team-")===0){view="bottoms";openKey=h.slice(5);}
@@ -1237,6 +1334,7 @@ main{padding-top:14px!important}
     [["payouts",D.payouts],["commish",D.commish],["rip",D.ring&&D.ring.banners&&D.ring.banners.length],["hour",D.hour&&D.hour.length],["trades",D.tradehist]].forEach(function(x){if(!x[1]){var a=document.querySelector('#nav a[href="#'+x[0]+'"]');if(a)a.remove();}});
     var br=document.getElementById("buttrow");if(br&&D.butt&&D.butt.length)br.hidden=false;
     document.getElementById("run").innerHTML=items+items;
+    if(J){document.body.classList.add("joe");document.getElementById("tickTag").textContent="Playoffs by Joe";items=J.lines.map(function(l){return '<span><b>'+esc(l.fav)+' '+l.prob+'%</b> vs '+esc(l.dog)+' '+(100-l.prob)+'% · '+esc(l.spread)+' · '+esc(l.round)+'</span>';}).join("");document.getElementById("run").innerHTML=items+items;document.getElementById("stamp").textContent="Updated "+J.updated;}
     (function(){var tr=document.querySelector(".ticker .track"),rn=document.getElementById("run"),x=0,t0=null;if(!tr||!rn||!window.requestAnimationFrame)return;function tick(t){if(t0!==null){x+=Math.min(t-t0,100)*0.045;var half=rn.scrollWidth/2;if(half>0&&x>=half)x-=half;tr.scrollLeft=Math.round(x);}t0=t;requestAnimationFrame(tick);}requestAnimationFrame(tick);})();
     var src='<div class="sources">Sources: <a href="#sources">trust me bro</a></div>';
     document.querySelector("footer").insertAdjacentHTML("beforebegin",'<div class="wrap">'+src+'</div>');
@@ -1244,7 +1342,7 @@ main{padding-top:14px!important}
   }
   document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest("[data-car]");if(!b)return;var c=document.getElementById("car");if(!c)return;var card=c.querySelector(".mc");var step=card?card.getBoundingClientRect().width+16:300;c.scrollBy({left:step*parseInt(b.getAttribute("data-car"),10),behavior:"smooth"});});
   window.addEventListener("hashchange",route);
-  fetch("data.json",{cache:"no-store"}).then(function(r){if(!r.ok) throw new Error(r.status);return r.json();}).then(boot).catch(function(){
+  fetch("data.json",{cache:"no-store"}).then(function(r){if(!r.ok) throw new Error(r.status);return r.json();}).then(function(d){return fetch("playoffs.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}).then(function(j){if(joeOn(j))J=j;window.addEventListener("hashchange",function(){if(!J&&j&&joeOn(j)){J=j;document.body.classList.add("joe");}});boot(d);});}).catch(function(){
     document.getElementById("stamp").textContent="Couldn't load today's edition. Refresh the page to try again.";
   });
 })();
