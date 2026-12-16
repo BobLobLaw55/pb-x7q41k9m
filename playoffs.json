@@ -243,5 +243,12 @@
   "champ": "Stroud of Turin",
   "note": "Each game goes to the higher-scoring team by season average (sd 24); title odds from 20,000 simulated brackets. Wild Card is Week 15, semifinals Week 16, the Aniston Week 17."
  },
- "footer": "This edition was taken over by Joe Watkins, 2016 Aniston champion. Rumors are made up. Stats are real. Regular A.N.A.L. returns tomorrow."
+ "footer": "This edition was taken over by Joe Watkins, 2016 Aniston champion. Rumors are made up. Stats are real. Regular A.N.A.L. returns tomorrow.",
+ "photo2": {
+  "img": "img/joe2.jpg",
+  "kicker": "Film Room",
+  "title": "Joe Watkins has reviewed your Week 14 lineups.",
+  "quote": "Bill_Buttlicker benched 15.7 points of Shedeur Sanders. Br0phy benched 29.18 points of Bryce Young. rtmcruise left 24.50 on the bench. This is my review.",
+  "cap": "Joe Watkins, clipboard in hand, grading lineup decisions"
+ }
 }
