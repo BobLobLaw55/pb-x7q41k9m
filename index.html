@@ -1263,7 +1263,7 @@ main{padding-top:14px!important}
 
   /* ---------- one-day takeover: Playoffs by Joe ---------- */
   var J=null;
-  function joeOn(j){if(!j||!j.date) return false;if(/^#joe/.test(location.hash)) return true;var et="";try{et=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(new Date());}catch(e){}return et===j.date;}
+  function joeOn(j){if(!j||!j.date) return false;if(/^#joe/.test(location.hash)) return true;var et="";try{et=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(new Date());}catch(e){}return et>=(j.from||j.date)&&et<=(j.until||j.date);}
   function jw(k){return (J.writers||[]).filter(function(w){return w.key===k;})[0]||{name:"Joe Watkins",role:""};}
   function jby(k){var w=jw(k);return '<div class="jx-by"><img src="img/joe-face.jpg" alt="" width="52" height="52"><div><b>'+esc(w.name)+'</b><small>'+esc(w.role)+'</small></div></div>';}
   function jstory(id){return (J.stories||[]).filter(function(s){return s.id===id;})[0];}

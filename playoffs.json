@@ -1,12 +1,12 @@
 {
  "date": "2026-12-17",
- "updated": "Thursday, Dec 17, 2026 · Playoff Edition",
+ "updated": "Playoff Edition · Wild Card Weekend",
  "hero": {
   "img": "img/joe.jpg",
   "bubble": "Playoffs by Joe",
   "kicker": "A.N.A.L. Playoff Edition",
-  "title": "Joe Watkins has seized control of A.N.A.L. for one day. Nothing exists except the playoffs.",
-  "dek": "The 2016 Aniston champion left the league after last season. He's back today, he's dressed for the occasion, and he's writing every word. Six teams left. Four games until the Aniston."
+  "title": "Joe Watkins has seized control of A.N.A.L. for Wild Card weekend. Nothing exists except the playoffs.",
+  "dek": "The 2016 Aniston champion left the league after last season. He's back for Wild Card weekend, he's dressed for the occasion, and he's writing every word. Six teams left. Four games until the Aniston."
  },
  "writers": [
   {
@@ -67,7 +67,7 @@
    "dek": "A letter from the only man in this league whose name is on the Aniston for 2016, whether the commissioner imported it or not.",
    "body": [
     "Look at the trophy. Second plaque from the top: Joe Watkins, 2016. That's me. The commissioner never imported the Yahoo years, which means the Hall of Fame thinks I don't exist. The Aniston disagrees, and the Aniston is made of wood, which is more than you can say for most of these lineups.",
-    "I left the league after last season. I've been gone for one regular season and in that time Lawrence of a Labia went 10-4, a team called Llamageddon made the playoffs from 2-5, and Lead Nagger scored 1,783.90 points and missed. So I've come back for one day to restore order. For this edition there is no Hall of Fame, no payouts, no losers bracket, no standings. There are six teams. Everything else has been deleted. You're welcome.",
+    "I left the league after last season. I've been gone for one regular season and in that time Lawrence of a Labia went 10-4, a team called Llamageddon made the playoffs from 2-5, and Lead Nagger scored 1,783.90 points and missed. So I've come back for Wild Card weekend to restore order. For this edition there is no Hall of Fame, no payouts, no losers bracket, no standings. There are six teams. Everything else has been deleted. You're welcome.",
     "Here's the field. The byes: Lawrence of a Labia (10-4, 1,718.98 points) and Ivefallenandicantgetup (10-4, 1,703.42). The Wild Card: Stroud of Turin, the highest-scoring team in the league at 1,799.88, against NjigbaR Please!, tied with Stroud of Turin for the best all-play record at 93-61. And Wild Goose Chase, winners of four straight, against Llamageddon, winners of three straight and the only playoff team with a losing all-play record (75-79).",
     "My staff and I, and by my staff I mean also me, ran the bracket 20,000 times. The bye teams win the Aniston 23% of the time each. Stroud of Turin and Wild Goose Chase, 17% each. NjigbaR Please! 13%. Llamageddon 6%. Somebody is about to put their name on wood next to mine. Act like it."
    ]
@@ -115,7 +115,7 @@
    "by": "jose",
    "kicker": "International Rumor Desk",
    "title": "Sources tell José Watkinsón things that cannot possibly be true",
-   "dek": "The International Rumor Desk opened this morning. It will close tonight. None of it is confirmed.",
+   "dek": "The International Rumor Desk opened Wednesday. It closes Sunday night. None of it is confirmed.",
    "body": [
     "I'm HEARING from a source deep inside Sleeper that Bill_Buttlicker has drafted a commissioner's ruling that awards the 1 seed a bonus point for every Yahoo-era title nobody can prove. He then discovered the bonus would go to me. The ruling has been shredded. None of this is confirmed.",
     "Word around the league is that dstafford4254 has cleared a spot on the Aniston for a fourth plaque and has already had it engraved with the words 'Again, Again.' Not confirmed.",
@@ -243,7 +243,7 @@
   "champ": "Stroud of Turin",
   "note": "Each game goes to the higher-scoring team by season average (sd 24); title odds from 20,000 simulated brackets. Wild Card is Week 15, semifinals Week 16, the Aniston Week 17."
  },
- "footer": "This edition was taken over by Joe Watkins, 2016 Aniston champion. Rumors are made up. Stats are real. Regular A.N.A.L. returns tomorrow.",
+ "footer": "This edition was taken over by Joe Watkins, 2016 Aniston champion. Rumors are made up. Stats are real. Regular A.N.A.L. returns Monday.",
  "photo2": {
   "img": "img/joe2.jpg",
   "kicker": "Film Room",
@@ -257,5 +257,7 @@
   "title": "Off-season Joe: natural brunette, one lager, zero wigs.",
   "quote": "This is Joe's actual hair color. The blonde is a playoff-only look. Same face he made watching Lead Nagger miss the playoffs with 1,783.90 points.",
   "cap": "Joe Watkins, out of uniform"
- }
+ },
+ "from": "2026-12-16",
+ "until": "2026-12-20"
 }
