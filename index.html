@@ -836,6 +836,13 @@ body.joe .tabbar,body.joe #buttrow,body.joe .sheet,body.joe .scrim{display:none!
 .jx-feat .jx-pic img{max-height:560px}
 .jx-rev{grid-template-columns:minmax(0,1fr) minmax(0,340px)}
 @media(max-width:760px){.jx-rev{grid-template-columns:1fr}}
+.jx-locs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+@media(max-width:900px){.jx-locs{grid-template-columns:1fr}}
+.jx-loc{margin:0;background:#141417;border:1px solid #2c2c33;border-top:3px solid #ff2d6f;border-radius:8px;overflow:hidden}
+.jx-loc img{display:block;width:100%;height:auto}
+.jx-loc figcaption{display:grid;gap:6px;padding:14px 16px}
+.jx-loc b{font:600 21px/1.2 var(--display);color:#f4f4f6}
+.jx-loc figcaption>span:last-child{color:#c9c9d1;font-size:15px;line-height:1.5;font-style:italic}
 .jx-q{margin:10px 0 0;font:600 clamp(26px,3.4vw,38px)/1.15 var(--display);color:#f4f4f6}
 </style>
 <style id="app-shell">
@@ -1282,6 +1289,7 @@ main{padding-top:14px!important}
     h+='<div class="sec">'+head("Wild Card Weekend","Week 15. Two games. The bye teams are watching.")+'<div class="jx-games">'+jgame(J.lines[0],jstory("wc1"))+jgame(J.lines[1],jstory("wc2"))+'</div></div>';
     if(J.photo2){var P2=J.photo2;h+='<div class="sec"><div class="jx-feat"><figure class="jx-pic" style="margin:0"><img src="'+esc(P2.img)+'" alt="Joe Watkins reviewing lineups" width="800" height="1390" loading="lazy"><figcaption class="jx-cap">'+esc(P2.cap)+'</figcaption></figure><div><div class="kicker">'+esc(P2.kicker)+'</div><h2 class="jx-h1" style="font-family:var(--display)">'+esc(P2.title)+'</h2><p class="jx-q">'+esc(P2.quote)+'</p>'+jby("joe")+'</div></div></div>';}
     if(J.photo3){var P3=J.photo3;h+='<div class="sec"><div class="jx-feat jx-rev"><div><div class="kicker">'+esc(P3.kicker)+'</div><h2 class="jx-h1" style="font-family:var(--display)">'+esc(P3.title)+'</h2><p class="jx-q">'+esc(P3.quote)+'</p></div><figure class="jx-pic" style="margin:0"><img src="'+esc(P3.img)+'" alt="Joe Watkins, off-season" width="800" height="1071" loading="lazy"><figcaption class="jx-cap">'+esc(P3.cap)+'</figcaption></figure></div></div>';}
+    if(J.locations){h+='<div class="sec">'+head("Joe on Location","A.N.A.L. sent its guest editor everywhere. Illustrations, obviously.")+'<div class="jx-locs">'+J.locations.map(function(l){return '<figure class="jx-loc"><img src="'+esc(l.img)+'" alt="Illustration of Joe Watkins reporting: '+esc(l.k)+'" width="1200" height="900" loading="lazy"><figcaption><span class="kicker">'+esc(l.k)+'</span><b>'+esc(l.t)+'</b><span>'+esc(l.q)+'</span></figcaption></figure>';}).join("")+'</div></div>';}
     h+='<div class="sec">'+headL("The Bracket","Joe\'s projected run to the Aniston. The percentage is the winner\'s chance in that game.","#joe-bracket","Full bracket")+jbracket()+'</div>';
     h+='<div class="sec">'+head("The Field","Six teams. Everyone else has been deleted.")+jfield()+'</div>';
     h+='<div class="sec">'+head("The Joe Desk","Every word in this edition was written by Joe. Or Woe. Or Jo. Or José.")+'<div class="jx-desk">'+J.stories.filter(function(s){return ["lead","wc1","wc2"].indexOf(s.id)<0;}).map(jcard).join("")+'</div></div>';

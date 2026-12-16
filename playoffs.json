@@ -259,5 +259,25 @@
   "cap": "Joe Watkins, out of uniform"
  },
  "from": "2026-12-16",
- "until": "2026-12-20"
+ "until": "2026-12-20",
+ "locations": [
+  {
+   "img": "img/joe-loc1.jpg",
+   "k": "In the Booth",
+   "t": "Joe calls the Wild Card from Playoff Central",
+   "q": "\"Stroud of Turin by 1.5. NjigbaR Please! has three rings. I have a headset. Advantage: me.\""
+  },
+  {
+   "img": "img/joe-loc2.jpg",
+   "k": "Sideline · Tuscaloosa",
+   "t": "Joe works the sideline in houndstooth country",
+   "q": "\"Wild Goose Chase by 10.5. Llamageddon averaged 96.14 over its last four. I've seen walk-ons score more.\""
+  },
+  {
+   "img": "img/joe-loc3.jpg",
+   "k": "On Location",
+   "t": "Joe crashes the losers bracket watch party",
+   "q": "\"Lead Nagger is a 22.5-point favorite over Achane in the Membrane, and the winner gets absolutely nothing. Burgers are on.\""
+  }
+ ]
 }
