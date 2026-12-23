@@ -8,12 +8,13 @@ Update today's edition of "A.N.A.L." (Aniston News Always Live), the sports-netw
 
 HOW THE SITE IS LAID OUT (so you write the right content)
 - App shell (live since Dec 10, 2026): a slim sticky app bar with the orange football logo, the A.N.A.L. name on an orange-to-pink badge and "Aniston News Always Live" in orange, all in one row; the win-probability ticker under it. Black, hot pink and orange. The "Updated" stamp and the Team/Manager color key sit in the footer.
-- Bottom tab bar: Home, M.I.L.F., Bottoms (Power Bottoms), Climax (Climax Bracket), More. More opens a sheet with Recap, F.U.P.A., Payouts, Aniston Hour, Hall of Fame, R.I.P. and Contacts for Your Mom. A "Let's talk Butt Stuff" button appears under the app bar (and at the top of the More sheet) only when "butt" is non-empty. On phones, tables (standings, projected seeds, Hall of Fame) render as stacked cards, and the Climax Bracket stacks its rounds top to bottom.
+- Bottom tab bar: Home, Climax (Climax Bracket), M.I.L.F., Live Cams, Menu. Menu opens a sheet with Easy Games, Power Bottoms, F.U.P.A., Recap, Payouts, Hall of Fame, R.I.P. and Contacts for Your Mom. A "Let's talk Butt Stuff" button appears under the app bar (and at the top of the Menu sheet) only when "butt" is non-empty. On phones, tables (standings, projected seeds, Hall of Fame) render as stacked cards, and the Climax Bracket stacks its rounds top to bottom.
+- Built into the site, no daily work: Easy Games (games.js), fake ads (ads.js) and a Share link at the bottom of every page. Never remove these files; both must stay next to index.html in both places.
 - Front page, top to bottom:
   1. Two boxes: Weekly Payout (this week's category, last week's winner, from "payouts") and Climax Bracket ("My favorites to win the Aniston": the two projected finalists, then the projected champion, from "climax").
   2. Top Stories: the lead (stories[0]) with headline, dek and "Read the full story", and a side list of the other stories.
   3. The Picks: three cards (Matchup of the Week, Shit Show of the Week, Blowie of the Week) from "picks", each linking to its full write-up.
-  4. Live Cams: three cards linking to F.U.P.A., M.I.L.F. and the Climax Bracket (fixed in index.html; no data needed).
+  4. Live Cams: the Aniston Hour videos from "hour" as cam cards. Then Go Deeper: plain cards linking to F.U.P.A., M.I.L.F. and the Climax Bracket (fixed in index.html; no data needed).
   5. The Hot Seat: Start Trying and Go Fuck Yourself (from "hotseat").
   6. Quick Matchups: one card per "lines" entry with spread, total, win % and a short synopsis taken from the note (the sentence starting "Final:" or "Live:" plus the next sentence; if neither exists, the first two sentences), with "Full matchup" linking to that game on M.I.L.F. Then Under Wire (first sentence of the first 6 "wire" items).
   7. From the Desk: the four columns as cards with columnist photo, a "Rumors inside" tag, and "The whisper" (a sentence pulled from the column's rumor paragraph).
@@ -23,7 +24,7 @@ HOW THE SITE IS LAID OUT (so you write the right content)
 - F.U.P.A. (Fuck You Projections & Analysis): every story and every column, plus the staff list.
 - Climax Bracket: the projected playoff run left to right (Wild Card, Semifinals, Championship, The Aniston), each winner with its win %, then a projected-seeds table and the first three teams out.
 - Recap: the latest week's biggest blowout, the feature article, and week-by-week Blowout / Bad Beat / Shit the Bed.
-- Payouts, Hall of Fame (with awards and history), R.I.P. (ring banners plus "Where Is He Now?"), Aniston Hour (videos), Contacts for Your Mom (commish page).
+- Payouts, Hall of Fame (with awards and history), R.I.P. (ring banners plus "Where Is He Now?"), Live Cams (the Aniston Hour videos, from "hour"; #hour still works), Contacts for Your Mom (commish page).
 - Every story and column has its own link: #story-<id> and #col-<id>, so keep ids short and stable.
 
 STEPS

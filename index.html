@@ -13,7 +13,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23ff2d6f'/%3E%3Cpath d='M50 18 C72 30 72 70 50 82 C28 70 28 30 50 18 Z' fill='%23000'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Great+Vibes&family=Pacifico&family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
 <style>
 /* Layout: Sunday sports section. Centered slab-serif nameplate over a double rule, black ticker, hash-routed pages on newsprint white. Single light look by choice. */
 :root{
@@ -737,7 +737,6 @@ nav a[aria-current="page"]::after{background:#ff2d6f!important}
 .wihn{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .wihn div{background:#16161a;border:1px solid #2c2c33;border-radius:6px;padding:12px;color:#c9c9d1}.wihn h4{margin:0 0 4px;color:#f4f4f6}.wihn p{margin:0}
 .banner{background:linear-gradient(180deg,#ff2d6f,#7a0f33)!important}.banner .u{color:#fff!important}
-.sharebtn{display:block;margin:12px 0 0 auto;background:transparent;color:#ff9000;border:1px solid #ff9000;border-radius:99px;padding:6px 14px;font:600 11px var(--body);letter-spacing:1px;text-transform:uppercase;cursor:pointer}
 .st.paid{background:#3ddc97!important;border-color:#3ddc97!important;color:#0b0b0d!important}
 
 /* mini bracket on the front page */
@@ -784,7 +783,7 @@ tr.outrow{opacity:.6}
 <style id="joe-mode">
 /* One-day takeover: "Playoffs by Joe" (shown only on the date in playoffs.json, or with #joe in the URL) */
 body.joe{padding-bottom:24px}
-body.joe .tabbar,body.joe #buttrow,body.joe .sheet,body.joe .scrim{display:none!important}
+body.joe .tabbar,body.joe #buttrow,body.joe .sheet,body.joe .scrim,body.joe .share-end{display:none!important}
 .jx-badge{display:inline-block;margin:10px auto 0;background:#ff9000;color:#000;font:700 11px var(--body);letter-spacing:.2em;text-transform:uppercase;padding:5px 12px;border-radius:99px}
 .jx-top{text-align:center}
 .jx-hero{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:center;padding-top:16px}
@@ -912,6 +911,92 @@ footer{margin-bottom:8px}
 .page table.t td.tm{font-size:16px}
 .page table.t td.num{font-size:13px;white-space:nowrap!important}
 }
+.share{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:8px 10px;border:0;background:none;color:var(--dim);font:500 13.5px/1.2 var(--body);cursor:pointer}
+.share svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.share:hover,.share:focus-visible{color:var(--fg)}
+.share:focus-visible{outline:2px solid #ff7aa5;border-radius:6px}
+.share-end{text-align:right;padding:14px 0 0}
+.sheet .wide{grid-column:1/-1}
+.gms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}
+.gmc{display:block;padding:18px;border:1px solid #2c2c33;border-radius:8px;background:#141417;color:var(--fg);text-decoration:none}
+.gmc:hover,.gmc:focus-visible{border-color:#ff2d6f;outline:none}
+.gmc h3{margin:12px 0 4px;font-size:27px}.gmc p{margin:0;color:var(--soft)}
+.gm-art{display:flex;gap:6px;align-items:center;height:40px}
+.gm-art b{font:800 32px/1 var(--body);color:#ff2d6f;width:34px;text-align:center}.gm-art b:nth-child(2){color:#ff9000}
+.gm-art i{width:34px;height:34px;border-radius:50%;background:#ff2d6f}.gm-art i.y{background:#ff9000}
+.gm-art s{width:28px;height:28px;background:#ff2d6f}.gm-art s:nth-child(3){background:#ff9000}.gm-art s~b{color:#5fe3a8}
+.gm-tease{display:flex;justify-content:space-between;align-items:center;gap:14px;margin:16px 0;padding:14px 18px;border-radius:8px;background:#ff2d6f;color:#000;text-decoration:none;font-size:16px;line-height:1.35}
+.gm-tease em{flex:none;font-style:normal;font-weight:700;padding:9px 18px;border-radius:99px;background:#000;color:#fff}
+.gm{max-width:440px;margin-inline:auto}
+.gm h1{margin-bottom:4px}
+.gm-say{min-height:3.1em;margin:0 0 8px;font-size:17px;line-height:1.5;color:#ff9000}
+.gm-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px}
+.gm-btn{min-height:46px;padding:10px 22px;border:0;border-radius:99px;background:#ff2d6f;color:#000;font:700 15px var(--body);cursor:pointer}
+.gm-btn:focus-visible,.pad button:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.gm-rec{color:var(--soft);font-weight:600}
+.ttt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ttt button{aspect-ratio:1;border:0;border-radius:8px;background:#1c1c21;color:#ff2d6f;font:800 64px/1 var(--body);cursor:pointer;padding:0}
+.ttt button:hover:empty{background:#2c2c33}.ttt .o{color:#ff9000}.ttt .hit{background:#ff9000;color:#000}
+.ttt button:focus-visible,.c4 button:focus-visible{outline:3px solid #ff7aa5;outline-offset:-3px}
+.c4{display:grid;grid-template-columns:repeat(7,1fr);padding:6px;border-radius:12px;background:#2c2c33}
+.c4 button{display:grid;gap:6px;padding:3px;border:0;border-radius:8px;background:none;cursor:pointer}
+.c4 button:hover{background:#3a3a42}
+.c4 i{display:block;aspect-ratio:1;border-radius:50%;background:#0b0b0d}
+.c4 .you{background:#ff2d6f}.c4 .cpu{background:#ff9000}
+.c4 .hit{box-shadow:0 0 0 3px #fff}
+.c4 .new{animation:dropin .25s ease-in}.c4 .flip{animation:flip .5s 2}
+@keyframes dropin{from{transform:translateY(-160%)}}
+@keyframes flip{50%{transform:scaleX(0);background:#ff2d6f}}
+.gm{padding-top:14px}
+.snk{display:block;width:min(100%,46svh);margin-inline:auto;height:auto;border-radius:8px;border:1px solid #2c2c33;touch-action:none}
+.snk-n{margin:8px 0;text-align:center;font-weight:600;color:var(--soft)}
+.pad{display:grid;grid-template-columns:repeat(3,64px);justify-content:center;gap:6px}
+.pad button{height:52px;border:1px solid #2c2c33;border-radius:10px;background:#1c1c21;color:#f6eef2;font-size:19px;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.pad button:active{background:#3a0a1e}
+.pad button:nth-child(1){grid-column:2}.pad button:nth-child(2){grid-column:1;grid-row:2}.pad button:nth-child(3){grid-column:3;grid-row:2}.pad button:nth-child(4){grid-column:2;grid-row:2}
+@media(prefers-reduced-motion:reduce){.c4 .new,.c4 .flip{animation:none}}
+.ad{position:relative;display:grid;grid-template-columns:96px minmax(0,1fr);gap:6px 18px;align-items:center;width:100%;margin:22px 0;padding:30px 18px 18px;border:0;border-radius:4px;text-align:left;cursor:pointer;font:500 15px/1.4 var(--body)}
+.ad:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.ad-tag{position:absolute;top:8px;left:18px;font-size:11px;opacity:.8}
+.ad-art svg{display:block;width:100%;height:auto;transition:transform .2s}
+.ad:hover .ad-art svg{transform:rotate(-5deg)}
+.ad-tx{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-width:0}
+.ad b{font-size:23px;line-height:1.12;font-weight:700}
+.ad-br{font-weight:700}
+.ad-cta{margin-top:4px;padding:10px 18px;border-radius:4px;font-weight:700}
+.ad-cream{background:#ffd6e0;color:#5c0f2b}.ad-cream .ad-br{font:400 30px/1 "Pacifico",cursive;color:#c2255c}.ad-cream .ad-cta{background:#c2255c;color:#fff;border-radius:99px}
+.ad-lube{background:#5f3dc4;color:#fff}.ad-lube .ad-br{font:400 34px/1 "Great Vibes",cursive;color:#ffe066}.ad-lube .ad-cta{background:#ffe066;color:#2b1a66;border-radius:99px}
+.ad-tissue{background:#d0ebff;color:#0b3a66}.ad-tissue b{font-weight:500}.ad-tissue .ad-br{font-size:20px}.ad-tissue .ad-cta{background:#0b3a66;color:#fff}
+.ad-book{background:#fff4e6;color:#5c2a06}.ad-book b{font:400 29px/1.08 "Alfa Slab One",serif}.ad-book .ad-cta{border:2px solid #5c2a06}
+.ad-therapy{background:#d3f9d8;color:#14401f}.ad-therapy .ad-br{font-size:20px;color:#23702f}.ad-therapy .ad-cta{background:#23702f;color:#fff;border-radius:99px}
+.ad-advice{background:#ffe600;color:#111;border:5px dashed #e00023}.ad-advice b{font:700 27px/1.05 Impact,"Barlow Condensed",sans-serif;color:#d1001f}.ad-advice .ad-br{font:700 19px "Comic Sans MS","Comic Neue",cursive;color:#1b1bcc}.ad-advice .ad-cta{background:#0a7d21;color:#fff;font-size:17px;animation:adpulse 1.1s infinite}
+@keyframes adpulse{50%{transform:scale(1.06)}}
+@media(min-width:760px){.ad{max-width:720px;margin-inline:auto;grid-template-columns:120px minmax(0,1fr);gap:6px 28px;padding:32px 28px 24px}.ad b{font-size:28px}}
+.adlg{border:0;padding:0;width:min(420px,calc(100% - 32px));border-radius:10px;background:#fff;color:#1a1a1a;cursor:pointer}
+.adlg::backdrop{background:rgba(0,0,0,.75)}
+.adlg-in{display:grid;gap:24px;justify-items:center;align-content:center;padding:36px 24px 26px;text-align:center}
+.adlg p{margin:0;font:600 24px/1.25 var(--body);text-wrap:balance}
+.adlg button{min-height:46px;padding:10px 24px;border:0;border-radius:99px;background:#1a1a1a;color:#fff;font:700 15px var(--body);cursor:pointer}
+.adlg.diss{width:100vw;height:100dvh;max-width:none;max-height:none;border-radius:0}
+.adlg.diss .adlg-in{min-height:100dvh}
+.adlg.diss p{font-size:clamp(52px,15vw,130px);font-weight:400;line-height:1.08;overflow-wrap:break-word;max-width:100%}
+.adlg.diss p.wide{font-size:clamp(28px,8.5vw,84px);line-height:1.3}
+@media(prefers-reduced-motion:reduce){.ad-advice .ad-cta{animation:none}.ad-art svg{transition:none}}
+.toast{position:fixed;z-index:70;left:50%;bottom:calc(92px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);padding:12px 18px;border-radius:10px;background:#5fe3a8;color:#0c1a13;font:600 14.5px/1.35 var(--body);text-align:center}
+.toast:empty{display:none}
+/* live cams = the videos */
+.cams.vc{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.cam.v{min-height:0;aspect-ratio:16/10;max-height:460px;width:100%}
+.cam-th{position:absolute;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;transform:scale(1.36)}
+.cam.v::before{background:linear-gradient(0deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.35) 55%,rgba(0,0,0,.25) 100%)}
+.cam.v .cam-name{font-size:clamp(30px,4.4vw,46px)}
+.cam-note{margin:6px 0 0;font-size:15px;color:#e6e6ea}
+@media(max-width:560px){.cam.v{aspect-ratio:auto;min-height:290px}}
+.cams-page h1{text-align:center;font-size:clamp(46px,9vw,84px)!important;color:#ff2d6f;margin:12px 0 4px}
+.cams-page .dek{text-align:center;margin:0 auto 18px}
+.jump3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:860px){.jump3{grid-template-columns:1fr}}
+.jt b{font-family:var(--display);font-weight:600;font-size:34px;line-height:1;color:#ff2d6f}
 .srclist{margin:0;padding-left:22px;display:grid;gap:10px;font-size:16px;line-height:1.45}
 .srclist a{color:#f4f4f6;text-decoration-color:#ff2d6f;text-underline-offset:3px}
 .srclist a:hover{color:#ff7aa5}
@@ -958,7 +1043,8 @@ main{padding-top:14px!important}
       <a href="#milf">M.I.L.F.</a>
       <a href="#fupa">F.U.P.A.</a>
       <a href="#bracket">Climax Bracket</a>
-      <a href="#hour">Aniston Hour</a>
+      <a href="#cams">Live Cams</a>
+      <a href="#games">Easy Games</a>
       <a href="#payouts">Payouts</a>
       <a href="#hof">Hall of Fame</a>
       <a href="#rip">R.I.P.</a>
@@ -980,7 +1066,8 @@ main{padding-top:14px!important}
   <section class="page" id="p-fupa" hidden></section>
   <section class="page" id="p-bracket" hidden></section>
   <section class="page" id="p-trades" hidden></section>
-  <section class="page" id="p-hour" hidden></section>
+  <section class="page" id="p-cams" hidden></section>
+  <section class="page" id="p-games" hidden></section>
   <section class="page" id="p-payouts" hidden></section>
   <section class="page" id="p-hof" hidden></section>
   <section class="page" id="p-rip" hidden></section>
@@ -989,8 +1076,11 @@ main{padding-top:14px!important}
   <section class="page" id="p-col" hidden></section>
   <section class="page" id="p-butt" hidden></section>
   <section class="page" id="p-sources" hidden></section>
+  <div class="share-end"><button class="share" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 7.5 12 3.5l4 4M5 12v8h14v-8"/></svg><span>Share</span></button></div>
 </main>
-<footer><div class="wrap"><span>A.N.A.L. · Aniston News Always Live · Fantasy Addicks on Sleeper</span><span>Rumors are made up. Stats are real. Lines are for entertainment.</span></div></footer>
+<footer><div class="wrap"><span>A.N.A.L. · Aniston News Always Live · Fantasy Addicks on Sleeper</span><span>Rumors and ads are made up. Stats are real. Lines are for entertainment.</span></div></footer>
+<script src="games.js"></script>
+<script src="ads.js"></script>
 <script>
 (function(){
   var D=null;
@@ -1058,14 +1148,17 @@ main{padding-top:14px!important}
   function underWire(){
     return '<div class="uw"><div class="uw-h"><h3>Under Wire</h3><span>Quick hits that affect your lineup</span></div><ul>'+D.wire.slice(0,6).map(function(w){return '<li><a href="'+esc(w.url)+'" target="_blank" rel="noopener"><span class="uw-s">'+esc(w.src)+'</span>'+esc(first(w.t))+'</a></li>';}).join("")+'</ul></div>';
   }
-  function cams(){
-    var c=[
-      ['c1','#fupa','F.U.P.A.','Fuck You Projections &amp; Analysis','12,408',[['mouth','EVERY STORY. ALL OF IT.'],['tre','read it or stay soft']]],
-      ['c2','#milf','M.I.L.F.','Matchups, Injuries, Lines &amp; Forecasts','9,331',[['dale','take the dog, trust me'],['gary','64% is a feeling']]],
-      ['c3','#bracket','The Climax','The unbiased, totally realistic playoff projection','15,872',[['chat','who gets the bye??'],['mouth','SEED ONE!!!']]]];
-    return '<div class="sec">'+head("Live Cams","Three feeds. All of them about fantasy football.")+'<div class="cams">'+c.map(function(x){
-      return '<a class="cam '+x[0]+'" href="'+x[1]+'"><span class="skin" aria-hidden="true"></span><div class="cam-top"><span class="live">LIVE</span><span class="watch">&#128065; '+x[4]+' watching</span><span class="hd">HD</span></div><div class="cam-chat" aria-hidden="true">'+x[5].map(function(m){return '<span><b>'+m[0]+':</b>'+m[1]+'</span>';}).join("")+'</div><div><div class="cam-name">'+x[2]+'</div><span class="cam-sub">'+x[3]+'</span></div><span class="cam-go">Enter &rsaquo;</span></a>';}).join("")+'</div></div>';
+  function deeper(){
+    var c=[['#fupa','F.U.P.A.','Fuck You Projections &amp; Analysis. Every story and every column.'],['#milf','M.I.L.F.','Matchups, Injuries, Lines &amp; Forecasts. Every game on the board.'],['#bracket','The Climax','The unbiased, totally realistic playoff projection.']];
+    return '<div class="sec">'+head("Go Deeper")+'<div class="jump jump3">'+c.map(function(x){return '<a class="jt" href="'+x[0]+'"><b>'+x[1]+'</b><p>'+x[2]+'</p></a>';}).join("")+'</div></div>';
   }
+  function camCards(V){
+    var W=['12,408','9,331','15,872','6,969'],C=[[['mouth','TURN IT UP'],['chat','is this the whole draft??']],[['tre','film don\'t lie'],['gary','I counted the frames']],[['dale','I fell asleep, 10/10'],['mouth','RUN IT BACK!!!']]];
+    return '<div class="cams vc">'+V.map(function(v,i){
+      return '<a class="cam v" href="'+esc(v.url)+'" target="_blank" rel="noopener"><img class="cam-th" src="https://i.ytimg.com/vi/'+esc(v.id)+'/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><div class="cam-top"><span class="live">LIVE</span><span class="watch">&#128065; '+W[i%W.length]+' watching</span><span class="hd">HD</span></div><div class="cam-chat" aria-hidden="true">'+C[i%C.length].map(function(m){return '<span><b>'+m[0]+':</b>'+m[1]+'</span>';}).join("")+'</div><div><div class="cam-name">'+esc(v.title)+'</div>'+(v.note?'<p class="cam-note">'+esc(v.note)+'</p>':'')+'</div><span class="cam-go">Watch &rsaquo;</span></a>';}).join("")+'</div>';
+  }
+  function cams(){var V=D.hour||[]; if(!V.length) return "";
+    return '<div class="sec">'+headL("Live Cams","Aniston Hour, the league on video.","#cams","All cams")+camCards(V.slice(0,3))+'</div>';}
   function pull(c){var B=c.body||[];var r=B.filter(function(b){return /hearing|sources|word is|word around|i'm told|good authority/i.test(b);})[0]||B[0]||"";
     var ss=r.replace(/^\d+\.\s*/,"").split(/(?<=[.!?])\s+/);
     var hit=ss.filter(function(s){return s.length>50&&!/hearing things|none of this|not confirmed/i.test(s);});return (hit[0]||ss[0]||"");}
@@ -1073,9 +1166,10 @@ main{padding-top:14px!important}
     return '<a class="desk" href="#col-'+c.id+'"><div class="desk-by">'+(w.img?'<img src="'+esc(w.img)+'" alt="" width="52" height="52">':'')+'<div><b>'+esc(w.name)+'</b><small>'+esc(w.role)+'</small></div></div>'+
       (c.rumor?'<span class="chip">Rumors inside</span>':'')+'<h3>'+esc(c.title)+'</h3><p>'+esc(c.dek)+'</p>'+(pull(c)?'<blockquote>'+(c.rumor?'<em>The whisper:</em> ':'')+esc(pull(c))+'</blockquote>':'')+'<span class="go"><span>'+mins(c)+'</span><b>Read the column <i aria-hidden="true">&rarr;</i></b></span></a>';}
   function home(){
-    var h=topBoxes()+topStories();
+    var h=(window.ANGames?ANGames.tease():'')+topBoxes()+topStories();
     if(D.picks&&D.picks.items&&D.picks.items.length) h+='<div class="sec">'+headL("The Picks","From M.I.L.F.","#milf","All the lines")+pickCards()+pickReview()+'</div>';
     h+=cams();
+    h+=deeper();
     h+=hotSeat();
     h+='<div class="sec">'+matchCar()+underWire()+'</div>';
     if(D.columns&&D.columns.length) h+='<div class="sec">'+headL("From the Desk","Our writers on the teams, the managers and what the locker rooms are whispering.","#fupa","Read more")+'<div class="desks">'+D.columns.map(deskCard).join("")+'</div></div>';
@@ -1152,9 +1246,8 @@ main{padding-top:14px!important}
     var T=D.tradehist||[];
     return '<div class="sec">'+head("Trade Court: Who Got Fleeced","Every 2026 trade, judged on points, projections and injuries.")+(T.length?'<div class="grid two">'+T.map(function(t){return '<div class="deal"><div class="why"><span class="verdict">'+esc(t.verdict)+'</span> '+esc(t.date)+'</div><div class="sides"><div class="s"><div class="team">'+tlink(t.a)+'</div><div class="rcv">Receives</div><ul class="gets">'+t.aget.map(function(g){return '<li>'+esc(g)+'</li>';}).join("")+'</ul></div><div class="swap" aria-hidden="true">&#8644;</div><div class="s"><div class="team">'+tlink(t.b)+'</div><div class="rcv">Receives</div><ul class="gets">'+t.bget.map(function(g){return '<li>'+esc(g)+'</li>';}).join("")+'</ul></div></div><div class="why">'+esc(t.analysis)+'</div></div>';}).join("")+'</div>':'<p>No trades yet this season.</p>')+'</div>';
   }
-  function hour(){
-    var V=D.hour||[];
-    return '<div class="sec hourpg"><div class="onair"><span class="dot"></span>On Air</div><h1 class="hourh">Aniston Hour</h1><p class="dek" style="margin:0 auto;text-align:center">Tonight on A.N.A.L.: the league on video. New episodes land here.</p><div class="vids">'+V.map(function(v){return '<a class="vid" href="'+esc(v.url)+'" target="_blank" rel="noopener"><div class="scr"><img src="https://i.ytimg.com/vi/'+esc(v.id)+'/hqdefault.jpg" alt="" loading="lazy" onerror="this.style.display=\'none\'"><span class="play" aria-hidden="true">&#9654;</span></div><div class="vt"><small>Now showing'+(v.by?' · '+esc(v.by):'')+'</small><h3>'+esc(v.title)+'</h3>'+(v.note?'<p>'+esc(v.note)+'</p>':'')+'<span class="wt">Watch on YouTube</span></div></a>';}).join("")+'</div></div>';
+  function camsPage(){var V=D.hour||[];
+    return '<div class="sec cams-page"><h1>Live Cams</h1><p class="dek">The new home of Aniston Hour. The league on video. Nobody is naked, we checked.</p>'+(V.length?camCards(V):'<p class="dek">Nobody is on right now.</p>')+'</div>';
   }
   var stLabel={paid:"Paid",ruling:"Commish ruling",live:"This week",up:"Upcoming"};
   function payRow(x){var tm=x.win?teamOf(x.win):"";return '<div class="pay'+(x.st==="live"?" now":"")+'"><div class="wk"><small>WEEK</small>'+x.w+'</div><div class="cat">'+esc(x.c)+'</div><div class="who">'+(x.win?'<b>'+esc(x.win)+(tm?' · '+tlink(tm):'')+'</b>':'')+esc(x.detail||"")+'</div><span class="st '+x.st+'">'+stLabel[x.st]+'</span></div>';}
@@ -1260,13 +1353,6 @@ main{padding-top:14px!important}
       node.parentNode.replaceChild(frag,node);
     });
   }
-  function addShare(el){
-    var b=document.createElement("button");b.type="button";b.className="sharebtn";b.textContent="Copy link";
-    b.onclick=function(){var u=location.href,done=function(){b.textContent="Link copied";setTimeout(function(){b.textContent="Copy link";},1800);};
-      if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,function(){b.textContent=u;});}else b.textContent=u;};
-    var s=el.querySelector(".prose"); if(s) s.parentNode.appendChild(b);
-  }
-
 
   /* ---------- one-day takeover: Playoffs by Joe ---------- */
   var J=null;
@@ -1315,8 +1401,8 @@ main{padding-top:14px!important}
   }
 
   /* ---------- router ---------- */
-  var pages=["home","recap","bottoms","milf","fupa","bracket","trades","hour","payouts","hof","rip","commish","story","col","butt","sources"];
-  var alias={rankings:"bottoms",teams:"bottoms",lines:"milf",history:"hof",opinion:"fupa",rumors:"fupa"};
+  var pages=["home","recap","bottoms","milf","fupa","bracket","trades","cams","games","payouts","hof","rip","commish","story","col","butt","sources"];
+  var alias={rankings:"bottoms",teams:"bottoms",lines:"milf",history:"hof",opinion:"fupa",rumors:"fupa",hour:"cams"};
   function route(){
     if(J&&D){joeRoute();return;}
     if(!D) return;
@@ -1324,14 +1410,17 @@ main{padding-top:14px!important}
     if(h.indexOf("team-")===0){view="bottoms";openKey=h.slice(5);}
     else if(h.indexOf("story-")===0){view="story";arg=h.slice(6);}
     else if(h.indexOf("col-")===0){view="col";arg=h.slice(4);}
+    else if(h.indexOf("games-")===0){view="games";arg=h.slice(6);}
     else if(/^milf-\d+$/.test(h)){view="milf";arg=h.slice(5);}
     if(alias[view]) view=alias[view];
     if(pages.indexOf(view)<0) view="home";
-    var html={home:home,recap:recap,bottoms:function(){return bottoms(openKey);},milf:milf,fupa:fupa,bracket:bracket,trades:trades,hour:hour,payouts:payouts,hof:hof,rip:ring,commish:commish,story:function(){return story(arg);},col:function(){return column(arg);},butt:butt,sources:srcPage}[view]();
-    pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){el.innerHTML=html;try{mark(el);}catch(e){} if(view==="story"||view==="col") addShare(el);}});
+    var html={home:home,recap:recap,bottoms:function(){return bottoms(openKey);},milf:milf,fupa:fupa,bracket:bracket,trades:trades,cams:camsPage,games:function(){return window.ANGames?ANGames.page(arg):home();},payouts:payouts,hof:hof,rip:ring,commish:commish,story:function(){return story(arg);},col:function(){return column(arg);},butt:butt,sources:srcPage}[view]();
+    pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){el.innerHTML=html;try{mark(el);}catch(e){} if(window.ANAds) ANAds.place(el,view);}});
+    if(window.ANGames){if(view==="games"){if(arg) ANGames.start(arg);else ANGames.rec();}else ANGames.stop();}
     var navKey=view==="story"&&arg&&/^pick-/.test(arg)?"milf":view==="story"||view==="col"?"home":view;
     document.querySelectorAll("#nav a").forEach(function(a){if(a.getAttribute("href")==="#"+navKey) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current");});
     window.scrollTo(0,0);
+    if(view==="games"&&arg){var gm=document.querySelector("#p-games .gm"),ms=document.querySelector(".mast");if(gm) window.scrollTo(0,gm.getBoundingClientRect().top+window.scrollY-(ms?ms.offsetHeight:0));}
     if(view==="home"||view==="milf") setTimeout(startFx,0); else stopFx();
     if(view==="milf"&&arg!=null){var ln=document.getElementById("line-"+arg);if(ln){ln.classList.add("hit");setTimeout(function(){ln.scrollIntoView({block:"start"});},30);}}
     if(openKey){var dt=document.getElementById("rk-"+openKey);if(dt){dt.open=true;setTimeout(function(){dt.scrollIntoView({block:"start"});},30);}}
@@ -1347,7 +1436,7 @@ main{padding-top:14px!important}
       document.getElementById("tickTag").textContent="Wk "+(D.week-1)+" Final";
       items=D.ticker.map(function(t){return '<span><b>'+esc(t[0])+' '+esc(t[1])+'</b> · '+esc(t[2])+' '+esc(t[3])+'</span>';}).join("");
     }
-    [["payouts",D.payouts],["commish",D.commish],["rip",D.ring&&D.ring.banners&&D.ring.banners.length],["hour",D.hour&&D.hour.length],["trades",D.tradehist]].forEach(function(x){if(!x[1]){var a=document.querySelector('#nav a[href="#'+x[0]+'"]');if(a)a.remove();}});
+    [["payouts",D.payouts],["commish",D.commish],["rip",D.ring&&D.ring.banners&&D.ring.banners.length],["trades",D.tradehist]].forEach(function(x){if(!x[1]){var a=document.querySelector('#nav a[href="#'+x[0]+'"]');if(a)a.remove();}});
     var br=document.getElementById("buttrow");if(br&&D.butt&&D.butt.length)br.hidden=false;
     document.getElementById("run").innerHTML=items+items;
     if(J){document.body.classList.add("joe");document.getElementById("tickTag").textContent="Playoffs by Joe";items=J.lines.map(function(l){return '<span><b>'+esc(l.fav)+' '+l.prob+'%</b> vs '+esc(l.dog)+' '+(100-l.prob)+'% · '+esc(l.spread)+' · '+esc(l.round)+'</span>';}).join("");document.getElementById("run").innerHTML=items+items;document.getElementById("stamp").textContent="Updated "+J.updated;}
@@ -1363,40 +1452,40 @@ main{padding-top:14px!important}
   });
 })();
 </script>
-<div class="tabbar" id="tabbar" role="navigation" aria-label="App tabs">
-  <a class="tab" data-tab="home" href="#home"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></span><span>Home</span></a>
-  <a class="tab" data-tab="milf" href="#milf"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span>M.I.L.F.</span></a>
-  <a class="tab" data-tab="bottoms" href="#bottoms"><span class="ic"><svg viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12"/><path d="M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span>Bottoms</span></a>
-  <a class="tab" data-tab="bracket" href="#bracket"><span class="ic"><svg viewBox="0 0 24 24"><path d="M3 5h5v5H3M3 14h5v5H3"/><path d="M8 7.5h3v9H8M11 12h4"/><path d="M15 9h6v6h-6z"/></svg></span><span>Climax</span></a>
-  <button class="tab" type="button" data-tab="more" id="moreBtn" aria-haspopup="true" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg></span><span>More</span></button>
+<div class="tabbar" id="tabbar" role="navigation" aria-label="Main">
+  <a class="tab" data-tab="home" href="#home"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></span><span>Home</span></a>
+  <a class="tab" data-tab="bracket" href="#bracket"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h5v5H3M3 14h5v5H3"/><path d="M8 7.5h3v9H8M11 12h4"/><path d="M15 9h6v6h-6z"/></svg></span><span>Climax</span></a>
+  <a class="tab" data-tab="milf" href="#milf"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span>M.I.L.F.</span></a>
+  <a class="tab" data-tab="cams" href="#cams"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 11l6-3.5v9L15 13z"/></svg></span><span>Live Cams</span></a>
+  <button class="tab" type="button" data-tab="more" id="moreBtn" aria-haspopup="dialog" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span>Menu</span></button>
 </div>
 <div class="scrim" id="scrim" hidden></div>
-<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="More pages" hidden>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
   <div class="grab" aria-hidden="true"></div>
-  <h2>More from A.N.A.L.</h2>
   <ul id="sheetList"></ul>
 </div>
 <script>
 {
-const TABS=["home","milf","bottoms","bracket"];
+const TABS=["home","bracket","milf","cams"];
 const tabs=[...document.querySelectorAll("#tabbar .tab")];
 const sheet=document.getElementById("sheet"),scrim=document.getElementById("scrim"),moreBtn=document.getElementById("moreBtn"),list=document.getElementById("sheetList");
-const order=["recap","fupa","payouts","hour","hof","rip","commish"];
-const names={recap:"Recap",fupa:"F.U.P.A.",payouts:"Payouts",hour:"Aniston Hour",hof:"Hall of Fame",rip:"R.I.P.",commish:"Contacts for Your Mom"};
+const order=["games","bottoms","fupa","recap","payouts","hof","rip","commish"];
+const names={games:"Easy Games",bottoms:"Power Bottoms",recap:"Recap",fupa:"F.U.P.A.",payouts:"Payouts",hof:"Hall of Fame",rip:"R.I.P.",commish:"Contacts for Your Mom"};
 const view=()=>{const h=(location.hash||"#home").slice(1);
   if(h===""||h==="home"||/^col-/.test(h))return "home";
   if(/^story-pick-/.test(h)||/^milf/.test(h)||h==="lines")return "milf";
   if(/^story-/.test(h))return "home";
   if(/^team-/.test(h)||h==="bottoms"||h==="rankings"||h==="teams")return "bottoms";
-  if(h==="bracket")return "bracket";
+  if(h==="hour")return "cams";
+  if(/^games/.test(h))return "games";
   return h;};
 const sync=()=>{const v=view(),tab=TABS.includes(v)?v:"more";
   tabs.forEach(t=>{if(t.dataset.tab===tab)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current");});};
 const build=()=>{const v=view();
   const live=order.filter(k=>document.querySelector('#nav a[href="#'+k+'"]'));
-  let h=live.map(k=>'<li><a href="#'+k+'"'+(v===k?' aria-current="page"':'')+'>'+names[k]+'</a></li>').join("");
+  let h=live.map(k=>'<li'+(k==="games"||k==="commish"?' class="wide"':'')+'><a href="#'+k+'"'+(v===k?' aria-current="page"':'')+'>'+names[k]+'</a></li>').join("");
   const br=document.getElementById("buttrow");
-  if(br&&!br.hidden)h='<li><a class="butt" href="#butt">Let\'s talk Butt Stuff</a></li>'+h;
+  if(br&&!br.hidden)h='<li class="wide"><a class="butt" href="#butt">Let\'s talk Butt Stuff</a></li>'+h;
   list.innerHTML=h;};
 const open=()=>{build();sheet.hidden=false;scrim.hidden=false;moreBtn.setAttribute("aria-expanded","true");const a=list.querySelector("a");if(a)a.focus();};
 const close=()=>{sheet.hidden=true;scrim.hidden=true;moreBtn.setAttribute("aria-expanded","false");};
@@ -1414,6 +1503,32 @@ if(ft)ft.insertBefore(info,ft.firstChild);
 const label=()=>document.querySelectorAll(".page table.t").forEach(t=>{if(t.dataset.l)return;t.dataset.l="1";const hs=[...t.querySelectorAll("thead th")].map(th=>th.textContent.trim());t.querySelectorAll("tbody tr").forEach(tr=>[...tr.children].forEach((td,i)=>{if(hs[i])td.setAttribute("data-l",hs[i]);}));});
 const mo=new MutationObserver(label);mo.observe(document.getElementById("app"),{childList:true,subtree:true});label();
 }
+</script>
+<div class="toast" id="toast" role="status"></div>
+<script>
+(function(){
+  /* always hand out the league link, even from the Claude copy */
+  var SITE="https://bobloblaw55.github.io/pb-x7q41k9m/";
+  var toast=document.getElementById("toast"),timer;
+  function title(){
+    var h=location.hash.slice(1),el=null;
+    if(!h||h==="home") return "A.N.A.L. Fantasy Addicks";
+    if(h.indexOf("team-")===0) el=document.querySelector("#rk-"+CSS.escape(h.slice(5))+" .rk-t b");
+    var pg=document.querySelector(".page:not([hidden])");
+    if(h==="bracket") return "Climax Bracket";
+    if(pg&&pg.id==="p-home") return "A.N.A.L. Fantasy Addicks";
+    el=el||(pg&&(pg.querySelector("h1")||pg.querySelector("h2")));
+    return el?el.textContent.replace(/\*$/,"").trim():"A.N.A.L. Fantasy Addicks";}
+  function oldCopy(t){var a=document.createElement("textarea");a.value=t;a.setAttribute("readonly","");a.style.cssText="position:fixed;top:0;opacity:0";document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand("copy");}catch(e){}a.remove();return ok;}
+  function say(t){toast.textContent=t;clearTimeout(timer);timer=setTimeout(function(){toast.textContent="";},2600);}
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".share");if(!b) return;
+    var t=title()+"\n"+SITE+location.hash;
+    var done=function(){say("Copied. Paste it in the league chat.");};
+    var fail=function(){if(oldCopy(t)){b.focus();done();}else window.prompt("Copy this and send it to the league:",t.replace("\n"," "));};
+    if(navigator.clipboard&&navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done,fail);else fail();
+  });
+})();
 </script>
 </body>
 </html>
