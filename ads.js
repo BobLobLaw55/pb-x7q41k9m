@@ -60,7 +60,7 @@
     var story=page.querySelector(".prose");
     if(view==="home") spots=[1,3,6].map(function(i){return secs[i];});
     else if(view==="bracket") spots=[secs[1],secs[3]];
-    else if(story&&/^(story|col|where|recap)$/.test(view)){var p=story.querySelectorAll("p");spots=[p[Math.min(1,p.length-1)]];}
+    else if(story&&/^(story|col|singles|recap)$/.test(view)){var p=story.querySelectorAll("p");spots=[p[Math.min(1,p.length-1)]];}
     else spots=[secs[secs.length>1?0:secs.length-1]];
     spots=spots.filter(Boolean);
     if(!keep||shown.length!==spots.length){shown=spots.map(function(){return nextAd();});if(view==="home"&&shown.indexOf("advice")<0) shown[0]="advice";}

@@ -867,7 +867,7 @@ body{padding-bottom:calc(var(--tabh) + 24px + env(safe-area-inset-bottom,0px))}
 #nav{display:none!important}
 .buttrow{padding-top:12px}
 /* bottom tab bar */
-.tabbar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:rgba(11,11,13,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #2c2c33;padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
+.tabbar{position:fixed;z-index:50;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:rgba(11,11,13,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid #2c2c33;padding:6px max(8px,env(safe-area-inset-right,0px)) calc(6px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
 .tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;padding:4px 2px;border:0;background:none;color:#8b8b96;font:500 11px/1.1 var(--body);text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tab .ic{display:grid;place-items:center;width:52px;height:30px;border-radius:99px;transition:background .15s,color .15s}
 .tab svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
@@ -1003,6 +1003,25 @@ footer{margin-bottom:8px}
 .jump3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:860px){.jump3{grid-template-columns:1fr}}
 .jt b{font-family:var(--display);font-weight:600;font-size:34px;line-height:1;color:#ff2d6f}
+/* hot singles */
+@media(max-width:420px){.tab{font-size:10.5px!important;padding-inline:0!important;letter-spacing:-.01em}.tab .ic{width:46px}}
+.wns{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px}
+.wn{display:flex;flex-direction:column;padding:16px 18px 18px;text-decoration:none;color:var(--fg);background:#21180a;border:1px solid #4d3a17;border-radius:8px;min-width:0;transition:border-color .15s}
+.wn:hover,.wn:focus-visible{border-color:#ff9000;outline:none}
+.wn-l{font-size:12.5px;color:#c7a366}
+.wn-s{margin:0 0 12px;font-size:14px;line-height:1.45;color:#f0d9ae}
+.wn h3{margin:0 0 14px;font-size:25px;line-height:1.08}
+.wn-o{margin-top:auto;font-size:14px;overflow-wrap:anywhere}
+.wn-page{max-width:760px;margin-inline:auto}
+.rap{margin:0 0 24px;border:1px solid #4d3a17;background:#21180a;border-radius:8px;padding:4px 18px}
+.rap div{display:grid;grid-template-columns:140px minmax(0,1fr);gap:2px 14px;padding:10px 0;border-top:1px solid #3b2c12}
+.rap div:first-child{border-top:0}
+.rap dt{color:#c7a366;font-size:14px}.rap dd{margin:0;font-size:15px;overflow-wrap:anywhere}
+.wn-next{display:block;margin-top:22px;padding:18px;border-radius:8px;background:#ff2d6f;color:#000;text-decoration:none}
+.wn-next small{display:block;font-weight:600}.wn-next b{font-family:var(--display);font-weight:600;font-size:23px;line-height:1.1}
+.wn-next .mgr,.wn-next .tmn{color:inherit!important;font-weight:inherit!important}
+@media(prefers-reduced-motion:reduce){.wn{transition:none}}
+@media(max-width:560px){.rap div{grid-template-columns:1fr}}
 /* climax bracket, ITJF style */
 .pe{margin-top:22px;padding:22px 20px 18px;border:1px solid #2c2c33;border-radius:8px;background:radial-gradient(120% 130% at 100% 0%,#3a0a1e 0%,#141417 62%)}
 .pe-k{margin:0;font-family:"Great Vibes",cursive;font-size:30px;line-height:1.1;color:#ff9000}
@@ -1113,6 +1132,7 @@ main{padding-top:14px!important}
   <section class="page" id="p-trades" hidden></section>
   <section class="page" id="p-cams" hidden></section>
   <section class="page" id="p-games" hidden></section>
+  <section class="page" id="p-singles" hidden></section>
   <section class="page" id="p-payouts" hidden></section>
   <section class="page" id="p-hof" hidden></section>
   <section class="page" id="p-rip" hidden></section>
@@ -1126,6 +1146,7 @@ main{padding-top:14px!important}
 <footer><div class="wrap"><span>A.N.A.L. · Aniston News Always Live · Fantasy Addicks on Sleeper</span><span>Rumors and ads are made up. Stats are real. Lines are for entertainment.</span></div></footer>
 <script src="games.js"></script>
 <script src="ads.js"></script>
+<script src="singles.js"></script>
 <script>
 (function(){
   var D=null;
@@ -1214,6 +1235,7 @@ main{padding-top:14px!important}
     var h=(window.ANGames?ANGames.tease():'')+topBoxes()+topStories();
     if(D.picks&&D.picks.items&&D.picks.items.length) h+='<div class="sec">'+headL("The Picks","From M.I.L.F.","#milf","All the lines")+pickCards()+pickReview()+'</div>';
     h+=cams();
+    h+=singlesTease();
     h+=deeper();
     h+=hotSeat();
     h+='<div class="sec">'+matchCar()+underWire()+'</div>';
@@ -1347,7 +1369,29 @@ main{padding-top:14px!important}
       '<div class="to">'+A.map(function(x){var p=Math.round(x.p*100);return '<a class="to-r" href="#team-'+teamKey(x.t.team)+'"><span class="to-t"><b class="tmn">'+esc(x.t.team)+'</b><small class="mgr">'+esc(x.t.own)+'</small></span><b class="to-n">'+p+'%</b><span class="to-b"><i style="width:'+p+'%"></i></span></a>';}).join("")+'</div></div>'+
       '<div class="sec">'+head("Winners Bracket","Seeds 1 through 6. One gets the Aniston.")+bracketSide(B.w,["Wild Card","Semifinals","Finals"])+'</div>'+
       '<div class="sec">'+head("Losers Bracket","Seeds 7 through 12. The lower score keeps going, all the way to last place.")+bracketSide(B.l,["First round","Second round","Last round"])+'</div>'+
-      (D.picks&&D.picks.items&&D.picks.items.length?'<div class="sec">'+headL("The Picks","From M.I.L.F.","#milf","All the lines")+pickCards()+pickReview()+'</div>':'');}
+      (D.picks&&D.picks.items&&D.picks.items.length?'<div class="sec">'+headL("The Picks","From M.I.L.F.","#milf","All the lines")+pickCards()+pickReview()+'</div>':'')+singlesTease();}
+  /* ---------- hot singles: where are they now ---------- */
+  function singlesList(){
+    if(D.week<15||!window.ANSingles) return [];
+    var B=playoffs(),alive={};titleOdds(B).forEach(function(x){alive[x.t.own]=1;});
+    var lost={};[B.w.r[1][0],B.w.r[1][1],B.w.r[2][0]].forEach(function(g){if(g.out) lost[g.out.own]=g;});
+    return ANSingles.filter(function(x){return !alive[x.own]&&teamOf(x.own);}).map(function(x){
+      var g=lost[x.own];if(!g) return x;
+      var y={};Object.keys(x).forEach(function(k){y[k]=x[k];});y.since=g.w;
+      y.ended="Lost "+(g.w===17?"the Aniston":"the semifinal")+" to "+g.adv.team+" "+Math.max(g.pa,g.pb).toFixed(2)+" to "+Math.min(g.pa,g.pb).toFixed(2);return y;
+    }).filter(function(x){return x.ended;}).sort(function(a,b){return b.since-a.since;});}
+  function singleCard(x){return '<a class="wn" href="#singles-'+x.key+'"><span class="wn-l">Single since Week '+x.since+'</span><p class="wn-s">Last seen: '+esc(x.seen)+'</p><h3>'+esc(x.title)+'</h3><span class="wn-o"><b class="tmn">'+esc(teamOf(x.own))+'</b></span></a>';}
+  function singlesTease(){var L=singlesList();if(!L.length) return "";
+    return '<div class="sec">'+headL("Hot Singles in Your Area","Eliminated, available and not doing great.","#singles","All "+L.length)+'<div class="wns">'+L.slice(0,3).map(singleCard).join("")+'</div></div>';}
+  function nextGame(own){var B=playoffs(),out="";[B.w,B.l].forEach(function(S){S.r.forEach(function(r){r.forEach(function(g){if(!out&&g.a&&g.b&&g.state!=="final"&&(g.a.own===own||g.b.own===own)) out=g.label+", Week "+g.w+", against "+(g.a.own===own?g.b.team:g.a.team);});});});return out||(B.w.r[2][0].state==="final"?"Nothing. It's over.":"Waiting on the bracket");}
+  function singlesPage(k){
+    var L=singlesList(),i=-1;L.forEach(function(x,j){if(x.key===k) i=j;});
+    if(!L.length) return '<div class="sec"><h1>Hot Singles in Your Area</h1><p class="dek">Nobody has been eliminated yet. Check back when somebody gets dumped.</p></div>';
+    if(i<0) return '<div class="sec"><h1>Hot Singles in Your Area</h1><p class="dek">Where are they now? '+L.length+' teams can\'t win the Aniston anymore. They\'re lonely, they\'re local, and they left points on the bench.</p><div class="wns">'+L.map(singleCard).join("")+'</div><p class="disclaim">None of this happened. The scores did, which is worse.</p></div>';
+    var x=L[i],n=L[(i+1)%L.length];
+    return '<div class="sec wn-page"><a class="back" href="#singles">← All the hot singles</a><h1>'+esc(x.title)+'</h1><p class="dek">'+esc(x.tag)+'</p><dl class="rap">'+[["Name",x.own+", "+teamOf(x.own)],["Single since","Week "+x.since],["What happened",x.ended],["Last seen",x.seen],["Known for",x.known],["Looking for",x.seeking],["Still has to play",nextGame(x.own)],["Comeback odds",x.comeback]].map(function(f){return '<div><dt>'+f[0]+'</dt><dd>'+esc(f[1])+'</dd></div>';}).join("")+'</dl><div class="prose">'+paras(x.body)+'</div><p class="disclaim">None of this happened. The scores did, which is worse.</p>'+
+      (n!==x?'<a class="wn-next" href="#singles-'+n.key+'"><small>Next single</small><b>'+esc(n.title)+'</b></a>':'')+'</div>';}
+
   function loadLive(){
     var J=function(u){return fetch("https://api.sleeper.app/v1/"+u).then(function(r){if(!r.ok) throw 0;return r.json();}).catch(function(){return null;});}, L="league/1339786949044473856/";
     Promise.all([J("state/nfl"),J(L+"winners_bracket"),J(L+"losers_bracket"),J(L+"matchups/15"),J(L+"matchups/16"),J(L+"matchups/17")]).then(function(a){
@@ -1454,7 +1498,7 @@ main{padding-top:14px!important}
   function mark(root){
     if(!MARK) buildMark();
     var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,null), nodes=[], n;
-    while((n=w.nextNode())){ if(n.parentNode.closest && (n.parentNode.closest(".mgr,.tmn,script,style")||(n.parentNode.closest("a")&&!n.parentNode.closest("a.pk,a.tsr,a.tsc,a.desk,a.tb,a.hl,a.cam")))) continue; nodes.push(n); }
+    while((n=w.nextNode())){ if(n.parentNode.closest && (n.parentNode.closest(".mgr,.tmn,script,style")||(n.parentNode.closest("a")&&!n.parentNode.closest("a.pk,a.tsr,a.tsc,a.desk,a.tb,a.hl,a.cam,a.wn,a.wn-next")))) continue; nodes.push(n); }
     nodes.forEach(function(node){
       var t=node.nodeValue; MARK.lastIndex=0; if(!MARK.test(t)) return; MARK.lastIndex=0;
       var frag=document.createDocumentFragment(), last=0, m;
@@ -1516,22 +1560,23 @@ main{padding-top:14px!important}
   }
 
   /* ---------- router ---------- */
-  var pages=["home","recap","bottoms","milf","fupa","bracket","trades","cams","games","payouts","hof","rip","commish","story","col","butt","sources"];
-  var alias={rankings:"bottoms",teams:"bottoms",lines:"milf",history:"hof",opinion:"fupa",rumors:"fupa",hour:"cams"};
+  var pages=["home","recap","bottoms","milf","fupa","bracket","trades","cams","games","singles","payouts","hof","rip","commish","story","col","butt","sources"];
+  var alias={rankings:"bottoms",teams:"bottoms",lines:"milf",history:"hof",opinion:"fupa",rumors:"fupa",hour:"cams",where:"singles"};
   function route(keep){
     keep=keep===true;
-    if(keep&&(J||location.hash!=="#bracket")) return;
+    if(keep&&(J||!/^(#(home|bracket|singles.*|where))?$/.test(location.hash))) return;
     if(J&&D){joeRoute();return;}
     if(!D) return;
     var h=(location.hash||"#home").slice(1), view=h, arg=null, openKey=null;
     if(h.indexOf("team-")===0){view="bottoms";openKey=h.slice(5);}
     else if(h.indexOf("story-")===0){view="story";arg=h.slice(6);}
     else if(h.indexOf("col-")===0){view="col";arg=h.slice(4);}
+    else if(h.indexOf("singles-")===0){view="singles";arg=h.slice(8);}
     else if(h.indexOf("games-")===0){view="games";arg=h.slice(6);}
     else if(/^milf-\d+$/.test(h)){view="milf";arg=h.slice(5);}
     if(alias[view]) view=alias[view];
     if(pages.indexOf(view)<0) view="home";
-    var html={home:home,recap:recap,bottoms:function(){return bottoms(openKey);},milf:milf,fupa:fupa,bracket:bracket,trades:trades,cams:camsPage,games:function(){return window.ANGames?ANGames.page(arg):home();},payouts:payouts,hof:hof,rip:ring,commish:commish,story:function(){return story(arg);},col:function(){return column(arg);},butt:butt,sources:srcPage}[view]();
+    var html={home:home,recap:recap,bottoms:function(){return bottoms(openKey);},milf:milf,fupa:fupa,bracket:bracket,trades:trades,cams:camsPage,singles:function(){return singlesPage(arg);},games:function(){return window.ANGames?ANGames.page(arg):home();},payouts:payouts,hof:hof,rip:ring,commish:commish,story:function(){return story(arg);},col:function(){return column(arg);},butt:butt,sources:srcPage}[view]();
     pages.forEach(function(p){var el=document.getElementById("p-"+p);el.hidden=(p!==view);if(p===view){el.innerHTML=html;try{mark(el);}catch(e){} if(window.ANAds) ANAds.place(el,view,keep);}});
     if(window.ANGames){if(view==="games"){if(arg) ANGames.start(arg);else ANGames.rec();}else ANGames.stop();}
     var navKey=view==="story"&&arg&&/^pick-/.test(arg)?"milf":view==="story"||view==="col"?"home":view;
@@ -1575,6 +1620,7 @@ main{padding-top:14px!important}
   <a class="tab" data-tab="bracket" href="#bracket"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h5v5H3M3 14h5v5H3"/><path d="M8 7.5h3v9H8M11 12h4"/><path d="M15 9h6v6h-6z"/></svg></span><span>Climax</span></a>
   <a class="tab" data-tab="milf" href="#milf"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M7 15l4-4 3 3 5-6"/></svg></span><span>M.I.L.F.</span></a>
   <a class="tab" data-tab="cams" href="#cams"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="12" height="10" rx="2"/><path d="M15 11l6-3.5v9L15 13z"/></svg></span><span>Live Cams</span></a>
+  <a class="tab" data-tab="singles" href="#singles"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C5 15 3.5 11.5 3.5 8.7A4.5 4.5 0 0 1 12 6.5a4.5 4.5 0 0 1 8.5 2.2C20.5 11.5 19 15 12 20z"/></svg></span><span>Hot Singles</span></a>
   <button class="tab" type="button" data-tab="more" id="moreBtn" aria-haspopup="dialog" aria-expanded="false"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span><span>Menu</span></button>
 </div>
 <div class="scrim" id="scrim" hidden></div>
@@ -1584,7 +1630,7 @@ main{padding-top:14px!important}
 </div>
 <script>
 {
-const TABS=["home","bracket","milf","cams"];
+const TABS=["home","bracket","milf","cams","singles"];
 const tabs=[...document.querySelectorAll("#tabbar .tab")];
 const sheet=document.getElementById("sheet"),scrim=document.getElementById("scrim"),moreBtn=document.getElementById("moreBtn"),list=document.getElementById("sheetList");
 const order=["games","bottoms","fupa","recap","payouts","hof","rip","commish"];
@@ -1596,6 +1642,7 @@ const view=()=>{const h=(location.hash||"#home").slice(1);
   if(/^team-/.test(h)||h==="bottoms"||h==="rankings"||h==="teams")return "bottoms";
   if(h==="hour")return "cams";
   if(/^games/.test(h))return "games";
+  if(/^(singles|where)/.test(h))return "singles";
   return h;};
 const sync=()=>{const v=view(),tab=TABS.includes(v)?v:"more";
   tabs.forEach(t=>{if(t.dataset.tab===tab)t.setAttribute("aria-current","page");else t.removeAttribute("aria-current");});};
