@@ -1,23 +1,23 @@
 /* Fake ads. Every product, doctor and website here is made up. */
 (function(){
   var ADS={
-    /* new ads: each one shows up on its "from" date and stays in the pool */
-    candle:{from:"2026-12-22",brand:"Wick & Whiff",line:"The Second Place candle. Smells like almost.",sub:"Notes of regret, bench points and wet carpet. Burns for 17 weeks.",cta:"Light me up",
+    /* fresh:1 = the newer half of the pool */
+    candle:{fresh:1,brand:"Wick & Whiff",line:"The Second Place candle. Smells like almost.",sub:"Notes of regret, bench points and wet carpet. Burns for 17 weeks.",cta:"Light me up",
       art:'<svg viewBox="0 0 120 150"><path d="M60 12c12 15 15 21 15 28a15 15 0 0 1-30 0c0-7 3-13 15-28z" fill="#ff922b"/><path d="M60 28c6 8 7 11 7 14a7 7 0 0 1-14 0c0-3 1-6 7-14z" fill="#ffe066"/><path d="M60 52v14" stroke="#3b2417" stroke-width="4"/><rect x="26" y="64" width="68" height="74" rx="6" fill="#f3d9c0"/><rect x="26" y="84" width="68" height="34" fill="#7a3b1d"/><text x="60" y="110" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="24" fill="#ffe8cc">2nd</text></svg>',
       hit:["rtmcruise already owns three of these.","Also comes in Third. Nobody buys it.","Warning: do not burn near your trophy case. Kidding.","Your house now smells like Week 14."]},
-    ice:{from:"2026-12-27",brand:"Blue Ballers",line:"Ice packs for teams that got this close.",sub:"Fast relief when the season stops right before the good part.",cta:"Cool me down",
+    ice:{fresh:1,brand:"Blue Ballers",line:"Ice packs for teams that got this close.",sub:"Fast relief when the season stops right before the good part.",cta:"Cool me down",
       art:'<svg viewBox="0 0 120 150"><circle cx="42" cy="92" r="31" fill="#4dabf7"/><circle cx="80" cy="92" r="31" fill="#339af0"/><path d="M28 82q6-10 16-10M66 82q6-10 16-10" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M60 14v34M45 22l30 18M75 22L45 40" stroke="#1864ab" stroke-width="6" stroke-linecap="round"/></svg>',
       hit:["Apply directly to your playoff hopes.","Do not use for more than one season. You will.","Sold in pairs. Obviously.","Stroud of Turin went through a case of these."]},
-    loan:{from:"2026-12-31",brand:"FAAB Daddy",line:"Blew your whole budget? Daddy's got you.",sub:"Payday loans for waiver addicts. 900% interest. No refunds on tight ends.",cta:"Call me Daddy",
+    loan:{fresh:1,brand:"FAAB Daddy",line:"Blew your whole budget? Daddy's got you.",sub:"Payday loans for waiver addicts. 900% interest. No refunds on tight ends.",cta:"Call me Daddy",
       art:'<svg viewBox="0 0 120 150"><rect x="14" y="52" width="92" height="54" rx="5" fill="#2f9e44"/><rect x="21" y="59" width="78" height="40" rx="3" fill="none" stroke="#d3f9d8" stroke-width="3"/><circle cx="60" cy="79" r="15" fill="#d3f9d8"/><path d="M66 72q-6-5-11 0t5 7 5 7-11 0M60 66v26" fill="none" stroke="#2b8a3e" stroke-width="3.5" stroke-linecap="round"/><path d="M36 42l6-24 18 13 18-13 6 24z" fill="#ffd43b"/></svg>',
       hit:["Approved. You now owe us your first-round pick.","Denied. We saw what you spent it on.","Bill_Buttlicker barely spent a dime and thinks you're all sick.","Congrats! You bought a backup tight end for $40."]},
-    singles:{from:"2027-01-04",brand:"BenchMatch",line:"Hot running backs in your area are sitting on YOUR bench.",sub:"They're lonely, they're ready, and they just scored 22.",cta:"Start chatting",
+    singles:{fresh:1,brand:"BenchMatch",line:"Hot running backs in your area are sitting on YOUR bench.",sub:"They're lonely, they're ready, and they just scored 22.",cta:"Start chatting",
       art:'<svg viewBox="0 0 120 150"><rect x="28" y="10" width="64" height="126" rx="11" fill="#212529"/><rect x="34" y="22" width="52" height="100" rx="3" fill="#ffdeeb"/><circle cx="60" cy="54" r="15" fill="#c2255c"/><path d="M52 50h16M60 44v14" stroke="#ffdeeb" stroke-width="3"/><path d="M60 108c-22-15-19-28-9-28 5 0 8 4 9 7 1-3 4-7 9-7 10 0 13 13-9 28z" fill="#e64980"/></svg>',
       hit:["You have 1 new message: 'start me coward.'","It's a match! You benched him anyway.","He's 0.4 miles away. He's on your roster.","Your FLEX has unmatched you."]},
-    polish:{from:"2027-01-08",brand:"Knob Gob",line:"Trophy polish. Rub it until it shines.",sub:"No trophy? Rub something else. We're not your mom.",cta:"Start rubbing",
+    polish:{fresh:1,brand:"Knob Gob",line:"Trophy polish. Rub it until it shines.",sub:"No trophy? Rub something else. We're not your mom.",cta:"Start rubbing",
       art:'<svg viewBox="0 0 120 150"><path d="M36 16h48v30a24 24 0 0 1-48 0z" fill="#fab005"/><path d="M36 24H20c0 20 8 27 18 28M84 24h16c0 20-8 27-18 28" fill="none" stroke="#fab005" stroke-width="7"/><path d="M55 68h10v24H55z" fill="#e67700"/><rect x="38" y="92" width="44" height="14" rx="3" fill="#7a4a00"/><path d="M48 24v20" stroke="#fff3bf" stroke-width="6" stroke-linecap="round"/><path d="M12 128q24-20 48-6t48-4v18H12z" fill="#ff8787"/></svg>',
       hit:["dstafford4254 has a subscription.","Shake well. No, the bottle.","Results not visible on participation trophies.","That's enough rubbing."]},
-    resort:{from:"2027-01-12",brand:"Tanker's Cove",line:"The all-inclusive resort for teams with nothing left to play for.",sub:"Seven nights, no wins. The pool is just league fees.",cta:"Book my shame",
+    resort:{fresh:1,brand:"Tanker's Cove",line:"The all-inclusive resort for teams with nothing left to play for.",sub:"Seven nights, no wins. The pool is just league fees.",cta:"Book my shame",
       art:'<svg viewBox="0 0 120 150"><circle cx="88" cy="32" r="17" fill="#ffd43b"/><path d="M8 104h104v32H8z" fill="#ffe8a3"/><path d="M8 92q13-10 26 0t26 0 26 0 26 0v18H8z" fill="#22b8cf"/><path d="M46 112q-4-36 8-62" fill="none" stroke="#8a5a2b" stroke-width="8" stroke-linecap="round"/><path d="M54 50q-26-18-40 4 22-8 40-4zM54 50q24-22 42 0-24-6-42 0zM54 50q-8-26 14-34 0 18-14 34zM54 50q-20 4-22 26 14-10 22-26z" fill="#2f9e44"/></svg>',
       hit:["Checkout is whenever the draft is.","Your room overlooks Lead Nagger's 1,783.90 points.","The bar closes when you win a game. It has never closed.","No lineups to set. You'll fit right in."]},
     cream:{brand:"Cheeks",line:"Butt cream for that ass-whoopin.",sub:"Extra strength. Rated for losses up to 60 points.",cta:"Soothe my ass",
@@ -42,16 +42,13 @@
   var INK=[["#ffe600","#d6002a"],["#0a0a0a","#39ff14"],["#1b1bff","#fff"],["#ff7ad9","#250030"],["#fff","#0a0a0a"],["#ff6a00","#120600"],["#00d9c0","#06231f"]];
   var shuffle=function(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;};
   var deal=function(src){var d=[],last;return function(){if(!d.length){d=shuffle(src);if(d.length>1&&d[0]===last) d.push(d.shift());}return last=d.shift();};};
-  /* the lineup changes every other day (Eastern): LineupWizardz, the two newest ads, and three oldies taking turns */
+  /* the lineup changes every other day (Eastern): LineupWizardz, three newer ads and two originals, taking turns */
   function lineup(now){
     var et="";try{et=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(now);}catch(e){et=now.toISOString().slice(0,10);}
-    var slot=Math.floor((Date.parse(et)-Date.parse("2026-12-23"))/1728e5);
-    var fresh=[],old=[];Object.keys(ADS).forEach(function(k){if(k==="advice") return;if(!ADS[k].from) old.push(k);else if(ADS[k].from<=et) fresh.push(k);});
-    fresh.sort(function(a,b){return ADS[a].from<ADS[b].from?1:-1;});
-    old=fresh.slice(2).concat(old);
-    var out=["advice"].concat(fresh.slice(0,2));
-    for(var i=0;i<3;i++) out.push(old[(((slot*3+i)%old.length)+old.length)%old.length]);
-    return out;}
+    var slot=Math.floor((Date.parse(et)-Date.parse("2026-12-22"))/1728e5),fresh=[],old=[],out=["advice"];
+    Object.keys(ADS).forEach(function(k){if(k!=="advice") (ADS[k].fresh?fresh:old).push(k);});
+    var take=function(L,n){for(var i=0;i<n;i++) out.push(L[(((slot*n+i)%L.length)+L.length)%L.length]);};
+    take(fresh,3);take(old,2);return out;}
   var nextAd=deal(lineup(new Date())),nextDiss=deal(DISS),nextFont=deal(FONTS),nextInk=deal(INK),nextHit={},shown=[];
   Object.keys(ADS).forEach(function(k){if(ADS[k].hit) nextHit[k]=deal(ADS[k].hit);});
   function ad(k){var a=ADS[k],b=document.createElement("button");b.type="button";b.className="ad ad-"+k;b.dataset.ad=k;
