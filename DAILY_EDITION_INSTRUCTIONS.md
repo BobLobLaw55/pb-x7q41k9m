@@ -22,7 +22,7 @@ HOW THE SITE IS LAID OUT (so you write the right content)
 - Power Bottoms: power rankings ("rankings") where each team expands into its team file ("teams": record, PF, all-play, this week's matchup, since, titles, body, injuries, past lives).
 - M.I.L.F. (Matchups, Injuries, Lines & Forecasts): the three picks cards, last week's pick review, then every line with its full note.
 - F.U.P.A. (Fuck You Projections & Analysis): every story and every column, plus the staff list.
-- Climax Bracket: the projected playoff run left to right (Wild Card, Semifinals, Championship, The Aniston), each winner with its win %, then a projected-seeds table and the first three teams out.
+- Climax Bracket: from Week 15 on, title odds for every team still alive, then the winners and losers brackets with scores, then the picks. It builds itself from Sleeper (live), standings, lines and ticker. In the losers bracket the LOWER score advances. Before Week 15 it shows the projected playoff run from "climax". Keep filling "climax" either way; the front-page box uses it.
 - Recap: the latest week's biggest blowout, the feature article, and week-by-week Blowout / Bad Beat / Shit the Bed.
 - Payouts, Hall of Fame (with awards and history), R.I.P. (ring banners plus "Where Is He Now?"), Live Cams (the Aniston Hour videos, from "hour"; #hour still works), Contacts for Your Mom (commish page).
 - Every story and column has its own link: #story-<id> and #col-<id>, so keep ids short and stable.
