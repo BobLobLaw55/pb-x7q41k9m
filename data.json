@@ -1,5 +1,5 @@
 {
- "updated": "Wednesday, Dec 23, 2026 · 7:30 AM ET",
+ "updated": "Thursday, Dec 24, 2026 · 7:45 AM ET",
  "week": 16,
  "ticker": [
   [
@@ -29,94 +29,94 @@
  ],
  "wire": [
   {
-   "t": "Dec 22: DeVonta Smith (glute) practiced in full Tuesday, per the Texans' injury report. He's in the Lawrence of a Labia lineup, and he kicks off the semifinals Thursday night against Houston.",
-   "src": "HoustonTexans.com",
-   "url": "https://houstontexans.com/news/week-16-injury-report-texans-at-eagles"
-  },
-  {
-   "t": "Dec 21: Jacksonville expects Trevor Lawrence to clear the concussion protocol in time to practice Wednesday, per the AP. Bill_Buttlicker has him in an IR slot and will need a roster spot to use him.",
-   "src": "AP via FOX Sports",
-   "url": "https://www.foxsports.com/articles/nfl/jaguars-expect-qb-trevor-lawrence-to-clear-concussion-protocol-and-play-at-the-cowboys"
-  },
-  {
-   "t": "Dec 22: Christian Watson popped up with a quad injury and was limited Tuesday, per NBC Sports, on an estimated report. He starts for Wild Goose Chase, and Green Bay plays in Chicago on Christmas.",
+   "t": "Dec 23: Trevor Lawrence practiced in full Wednesday, per NBC Sports. He's still sitting in an IR slot for Bill_Buttlicker, whose bench is full, so somebody has to be dropped to start him.",
    "src": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/christian-watson-quad-pops-up-on-injury-report"
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/trevor-lawrence-concussion-practicing-in-full"
   },
   {
-   "t": "Dec 22: Zach Charbonnet (concussion) did not practice Tuesday, per the Seahawks. Draft Sharks calls him a long shot for Christmas night, which means Emanuel Wilson for MY DAD IS DEAD and a hole for Bijan is your daddy.",
+   "t": "Dec 23: Saquon Barkley (neck) is done for the season and Will Shipley (abdomen) is out tonight, which leaves Tank Bigsby as the lead back in Philadelphia, per the Eagles. Bigsby starts for Nothing to see here; the Eagles also signed A.J. Dillon on Wednesday.",
+   "src": "PhiladelphiaEagles.com",
+   "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"
+  },
+  {
+   "t": "Dec 23: The Rams ruled out Davante Adams (hamstring) for Christmas night. OneSillyBannana has him on the bench.",
+   "src": "TheRams.com",
+   "url": "https://www.therams.com/news/rams-wide-receiver-davante-adams-ruled-out-against-the-seahawks-on-christmas-night"
+  },
+  {
+   "t": "Dec 23: Bijan Robinson (knee) missed Wednesday's practice, per CBS Sports. He's in the Bijan is your daddy lineup, along with Deebo Samuel Sr. (shoulder), who also sat out.",
+   "src": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/"
+  },
+  {
+   "t": "Dec 23: Zach Charbonnet (concussion) missed a second straight practice, per the Seahawks. He's in the Bijan is your daddy lineup for Christmas night; Emanuel Wilson is in for MY DAD IS DEAD.",
    "src": "Seahawks.com",
    "url": "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks"
   },
   {
-   "t": "Dec 22: Chase Brown (ankle) is in \"real doubt\" for Saturday, per Ian Rapoport via NBC Sports. He's in the Breece'sBurdenDeflowered lineup; Samaje Perine, next in line, starts for Nothing to see here.",
-   "src": "NBC Sports",
-   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/chase-brown-ankle-in-doubt-for-week-16"
-  },
-  {
-   "t": "Dec 22: Tommy DeVito gets another start with Drake Maye staying out Sunday, per CBS Sports and Yahoo. Bill_Buttlicker has both of them.",
+   "t": "Dec 23: Carnell Tate (ankle) did not practice Wednesday, per CBS Sports. He's still starting for Ivefallenandicantgetup in the semifinal.",
    "src": "CBS Sports",
-   "url": "https://www.cbssports.com/fantasy/football/news/patriots-drake-maye-will-remain-out-in-week-16/"
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/"
   },
   {
-   "t": "Dec 22: Amon-Ra St. Brown got good news on his rib scans but could be a game-time decision Monday against the Giants, per Yahoo Sports. He's in the Stroud of Turin lineup for the last game of the week.",
+   "t": "Dec 23: Christian Watson (quad) was limited again Wednesday, and Colston Loveland (knee) practiced in full, per Yahoo Sports. Watson starts for Wild Goose Chase, Loveland for Breece'sBurdenDeflowered, and they play each other on Christmas.",
    "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/nfl/articles/lions-amon-ra-st-brown-100524015.html"
+   "url": "https://sports.yahoo.com/nfl/articles/bears-packers-wednesday-injury-report-193437582.html"
   },
   {
-   "t": "Dec 22: Aaron Jones Sr. (knee) and T.J. Hockenson (chest) were limited and Stefon Diggs (knee, foot) sat out on Tuesday's estimated report, per the Vikings. Jones starts for Wild Goose Chase on Saturday.",
-   "src": "Vikings.com",
-   "url": "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
+   "t": "Dec 23: Tank Dell (abdomen) is questionable tonight and DeVonta Smith has no designation, per the Texans' injury report. rtmcruise dropped Dell on Wednesday; Smith starts for Lawrence of a Labia.",
+   "src": "HoustonTexans.com",
+   "url": "https://houstontexans.com/news/week-16-injury-report-texans-at-eagles"
   }
  ],
  "stories": [
   {
-   "id": "qb5",
-   "kicker": "Semifinal Eve",
-   "title": "The commissioner just bought a fifth quarterback, and he's still starting the worst one",
-   "dek": "Bill_Buttlicker spent $13 on Tommy DeVito overnight. Shedeur Sanders is still in the lineup. On paper the semifinal is 128.82 to 128.79, and the fix is sitting on his own bench.",
+   "id": "eve16",
+   "kicker": "Christmas Eve",
+   "title": "The semifinals start tonight, and four managers fixed their lineups. The commissioner isn't one of them.",
+   "dek": "DeVonta Smith and Nico Collins kick off both semis in the same game. Shedeur Sanders is still the starting quarterback for Lawrence of a Labia.",
    "body": [
-    "Bill_Buttlicker won Tommy DeVito for $13 in the Wednesday waiver run. That makes five quarterbacks on Lawrence of a Labia: Shedeur Sanders (9.55 a game), DeVito (9.86), Fernando Mendoza (15.21), Trevor Lawrence (17.84) and Drake Maye, who's out again this week, per CBS Sports. Five of the 17 players on the roster play one position, and as of this morning the guy with the lowest average of the five is the starter. He had spent $9 all season. He's now at $28, and $13 of it went to a backup for the backup.",
-    "Here's how tight it is. Add up the season averages of both lineups as they're set right now and NjigbaR Please! comes to 128.82. Lawrence of a Labia comes to 128.79. That's three hundredths of a point. Swap in Mendoza and it's 134.45. Swap in Trevor Lawrence and it's 137.08. Jacksonville expects him to clear the protocol in time to practice Wednesday, per the AP, but he's in an IR slot and the bench is full, so somebody has to be dropped to play him.",
-    "It gets dumber. Sanders throws to Harold Fannin Jr. and KC Concepcion Jr., and both of them start for dstafford4254. So does the Cleveland defense. Every completion Bill_Buttlicker roots for has a decent chance of paying the other guy more. It's the only lineup decision in the league that helps the opponent when it works.",
-    "dstafford4254 has three rings, $0 of FAAB and nothing left to do. By season averages, NjigbaR Please! has its best possible lineup in already. The semifinal starts Thursday night with DeVonta Smith, who practiced in full on Tuesday, per the Texans' injury report. The Cleveland game is Sunday. Bill_Buttlicker has four days to figure out what everybody else in the league can see from here."
+    "Texans at Eagles, 8:15 tonight, and both semifinals get a player in it. DeVonta Smith (17.78 a game) goes for Lawrence of a Labia with no injury designation, per the Texans' report. Nico Collins (14.71) goes for Wild Goose Chase. dstafford4254 and krunkdd have nobody playing, so they get to spend Christmas Eve staring at a zero and pretending they're fine.",
+    "Since yesterday's edition, RedDevil904 took out Baker Mayfield and started C.J. Stroud. dcrabb benched Keenan Allen for Elic Ayomanor. MakeItRains put a defense in the defense spot. rtmcruise sat Chase Brown for Garrett Wilson. That's four managers who got yelled at and did something about it, and not one of them can win the Aniston.",
+    "Bill_Buttlicker can, and he's still starting Shedeur Sanders (9.55 a game). In fairness, Sanders scored 22.86 and 15.70 in Weeks 13 and 14 before last week's 4.52. But Fernando Mendoza averages 15.21, just scored 28.96 and gets Tennessee at home. And Trevor Lawrence practiced in full Wednesday, per NBC Sports. He averages 17.14. He's also in an IR slot behind a full bench, so using him means dropping somebody, and the obvious somebody is Tommy DeVito, who cost $13 yesterday.",
+    "One correction: the season averages in yesterday's edition used standard PPR scoring instead of this league's, which takes off more for interceptions and pays extra on 40-yard touchdowns. Done right, the lineups as set are Lawrence of a Labia 129.83 and NjigbaR Please! 129.74. So the famous three hundredths is nine hundredths, and it's pointing the other way. With Mendoza it's 135.50. With Trevor Lawrence it's 137.43. The swap was the right call yesterday and it's still the right call, and there's until Sunday to make it."
    ]
   },
   {
-   "id": "semi16",
-   "kicker": "Semifinal Clock",
-   "title": "Wild Goose Chase plays first, Ivefallenandicantgetup plays last, and the other one might come down to Monday night",
-   "dek": "Six Br0phy starters are done by Christmas night. krunkdd has seven still to go. Here's the schedule, and here's who sweats when.",
+   "id": "clock16",
+   "kicker": "Semifinal Two",
+   "title": "By the end of Christmas, Br0phy will have played six starters and krunkdd will have played two",
+   "dek": "Wild Goose Chase goes all in on Friday. Ivefallenandicantgetup has a receiver who didn't practice, another who caught nothing, and a decision due by Christmas night.",
    "body": [
-    "Correction first: yesterday's edition said most of the Wild Goose Chase and Ivefallenandicantgetup game would be over by Friday night. That's only half right. Wild Goose Chase has Nico Collins on Thursday, then Jordan Love, Christian Watson, D'Andre Swift, RJ Harvey and the Seattle defense on Christmas. That's six of nine. Ivefallenandicantgetup has Josh Allen and James Cook III on Christmas and seven players after that. Br0phy posts a number, and krunkdd spends the weekend chasing it.",
-    "krunkdd did fix some things. Bhayshul Tuten (15.30 a game) and Hunter Henry (9.05) are in; Jalen McMillan (3.14) and Dalton Kincaid are out. Derrick Henry is still sitting, and by the averages that's now correct, because he's a hair behind Tuten (15.14). The hole is receiver. Carnell Tate is week-to-week with an ankle sprain, per FantasyPros, and Chris Godwin Jr. averages 5.88 and saw one target last week, with no catches, in his first game back from a shoulder injury. Cooper Kupp just scored 16.6 on the bench, and he plays Christmas night, so that decision can't wait for Sunday.",
-    "Br0phy has his own worry. Watson (18.20 a game) showed up on Tuesday's report with a quad injury and was limited, though NBC Sports reads it as pointing toward him playing. Aaron Jones Sr. was limited with a knee, per the Vikings. By season averages the lineups as set are Wild Goose Chase 134.27, Ivefallenandicantgetup 122.88. The line is still 3.5, because the line uses what the teams actually scored all year.",
-    "The other semifinal runs the whole weekend. Jaxon Smith-Njigba and Kyren Williams play in the same game on Christmas night for NjigbaR Please!, six more starters go Sunday, and the last man standing is Jameson Williams for Lawrence of a Labia, Monday night against the Giants. If Amon-Ra St. Brown can't go, that's a lot of targets for a guy Bill_Buttlicker will be screaming at."
+    "Wild Goose Chase has Nico Collins tonight, then Jordan Love, Christian Watson, D'Andre Swift, RJ Harvey and the Seattle defense on Christmas. Those six average 92.73 between them. Ivefallenandicantgetup has Josh Allen and James Cook III on Christmas, and they average 42.31. If everybody just does what they usually do, krunkdd goes to bed Friday down 50 with seven guys left, and that's a perfectly normal place to be.",
+    "The full lineups as set average 135.39 for Wild Goose Chase and 122.47 for Ivefallenandicantgetup. The problem is receiver. Carnell Tate (14.52 a game) didn't practice Wednesday, per CBS Sports, and he's in the lineup. Chris Godwin Jr. (5.88) had zero catches last week, and he's in the lineup too. Cooper Kupp (7.71, and 16.60 last week) is on the bench and plays Christmas night, so if Tate's status isn't settled by then, krunkdd has to guess.",
+    "If Tate sits and Kupp goes in, the lineup drops to 115.67. That's not a death blow. Ivefallenandicantgetup won the Week 10 meeting 105.04 to 89.82, and Wild Goose Chase hasn't lost since. Tate averaged 22.95 over Weeks 11 through 14, which is why krunkdd is waiting. It's a reasonable reason. It's also how you end up with a zero.",
+    "Br0phy has names to watch too. Watson (18.49) was limited both days with a quad, per Yahoo Sports. Aaron Jones Sr. (knee) was limited both days, per the Vikings, and plays Saturday. By the averages, the best possible Wild Goose Chase lineup is the one that's already in. Br0phy spent Wednesday shuffling the bench anyway."
    ]
   },
   {
-   "id": "wire16",
+   "id": "wire16b",
    "kicker": "Waiver Wire",
-   "title": "Waivers: Bill_Buttlicker outbids ChuckJ10 by a dollar, Br0phy buys a third defense, and Tommy DeVito costs $13",
-   "dek": "The full Wednesday run, every free-agent move from last week, and the FAAB scoreboard. $47 went out the door overnight.",
+   "title": "Waivers: rtmcruise added a quarterback who's on injured reserve, and Br0phy traded one spare defense for another",
+   "dek": "Every move since Wednesday's run, the run itself, and the FAAB scoreboard. Nobody has spent a dollar since 3 AM yesterday, because a third of the league doesn't have one.",
    "body": [
-    "Wednesday's run (Dec 23), claims that went through. Bill_Buttlicker claimed Tommy DeVito for $13, no drop. Bill_Buttlicker claimed Tre Tucker for $6, no drop. ChuckJ10 claimed Brian Robinson Jr. for $15, no drop. ChuckJ10 claimed Eli Raridon for $2, no drop. Br0phy claimed the Baltimore defense for $10 and dropped Tucker Kraft (IR). MakeItRains claimed the Chargers defense for $1 and dropped the Jacksonville defense. OneSillyBannana claimed Gunnar Helm for $0 and dropped Treylon Burks.",
-    "Claims that failed. ChuckJ10 bid $5 on Tre Tucker and lost him to Bill_Buttlicker's $6. ChuckJ10 bid $2 on Gunnar Helm and it bounced because the roster was full, so OneSillyBannana got him for free. ChuckJ10 has now lost a player by a dollar and another one by arithmetic, in the same night.",
-    "Drops with no add. ChuckJ10 dropped Ted Hurst III on Tuesday, six days after paying $13 for him. OneSillyBannana dropped the Philadelphia defense and Chig Okonkwo at 5:33 this morning, because apparently that's when the ideas come.",
-    "Earlier Week 15 moves. Claims: Bill_Buttlicker claimed Drake Maye for $0 and dropped Keon Coleman; RedDevil904 claimed Justice Hill for $0 and dropped Isiah Pacheco. Free agents: dcrabb added Quentin Johnston, dropped Salvon Ahmed. FatMikeR added the Washington defense, dropped Detroit. krunkdd added the Baltimore defense, dropped Las Vegas; added the Cincinnati defense, dropped Justice Hill; added Jacoby Brissett, dropped Baltimore. Pudge247 added Tommy Tremble, Geno Smith and Sam Darnold, dropped Eli Raridon, Sione Vaki and the Chicago defense. OneSillyBannana added Justin Herbert, dropped Joe Milton. RedDevil904 added Baker Mayfield, dropped Dalton Schultz. ChuckJ10 dropped Chris Rodriguez Jr. and added nobody.",
-    "FAAB spent this season, per Sleeper: Breece'sBurdenDeflowered $200, NjigbaR Please! $200, Stroud of Turin $200, MY DAD IS DEAD $200, Nothing to see here $196, Lead Nagger $185, Achane in the Membrane $120, Ivefallenandicantgetup $100, Wild Goose Chase $73, Llamageddon $36, Lawrence of a Labia $28, Bijan is your daddy $0. That's $1,538 league-wide. ChuckJ10 has $4 left for the run at last place. FatMikeR has all $200, still in the wrapper."
+    "Free agents, Wednesday (Dec 23). Br0phy added the Jets defense and dropped Green Bay. Br0phy added Antonio Williams and dropped Xavier Worthy. rtmcruise added Lamar Jackson and dropped Jonathon Brooks. rtmcruise added Jordyn Tyson and dropped Tank Dell. OneSillyBannana added the New England defense, no drop. OneSillyBannana added Will Howard, no drop; he starts for Pittsburgh now with Mason Rudolph done for the year, per NBC Sports.",
+    "Drops with no add. rtmcruise dropped Matthew Stafford. ChuckJ10 dropped AJ Barner. OneSillyBannana dropped the Philadelphia defense and Chig Okonkwo. About Lamar Jackson: he's been on IR with a thumb injury since early November. Either rtmcruise is thinking about a keeper, or it's preparation for a fifth-place game with a quarterback who can't play in it. The desk is choosing to believe the first one.",
+    "Claims, Wednesday's 3 AM run. Bill_Buttlicker claimed Tommy DeVito for $13 and Tre Tucker for $6, no drops. ChuckJ10 claimed Brian Robinson Jr. for $15 and Eli Raridon for $2, no drops. Br0phy claimed the Baltimore defense for $10 and dropped Tucker Kraft (IR). MakeItRains claimed the Chargers defense for $1 and dropped Jacksonville. OneSillyBannana claimed Gunnar Helm for $0 and dropped Treylon Burks. Failed: ChuckJ10's $5 on Tre Tucker and $2 on Gunnar Helm.",
+    "Week 15. Claims: Bill_Buttlicker got Drake Maye for $0, dropped Keon Coleman; RedDevil904 got Justice Hill for $0, dropped Isiah Pacheco. Free agents: dcrabb added Quentin Johnston, dropped Salvon Ahmed. FatMikeR added Washington's defense, dropped Detroit's. krunkdd added Baltimore's defense for Las Vegas's, the Cincinnati defense for Justice Hill, and Jacoby Brissett for Baltimore. Pudge247 added Tommy Tremble, Geno Smith and Sam Darnold; dropped Eli Raridon, Sione Vaki and the Chicago defense. OneSillyBannana added Justin Herbert, dropped Joe Milton. RedDevil904 added Baker Mayfield, dropped Dalton Schultz. ChuckJ10 dropped Chris Rodriguez Jr. and Ted Hurst III and added nobody.",
+    "FAAB spent this season, per Sleeper: Breece'sBurdenDeflowered $200, NjigbaR Please! $200, Stroud of Turin $200, MY DAD IS DEAD $200, Nothing to see here $196, Lead Nagger $185, Achane in the Membrane $120, Ivefallenandicantgetup $100, Wild Goose Chase $73, Llamageddon $36, Lawrence of a Labia $28, Bijan is your daddy $0. That's $1,538 league-wide, same as yesterday."
    ]
   },
   {
-   "id": "lower16",
+   "id": "lower16b",
    "kicker": "Losers Bracket",
-   "title": "Losers bracket: ChuckJ10 finally set a lineup, MakeItRains forgot a defense, and only one of those helps",
-   "dek": "Sleeper posted the pairings and the desk had them right. The lower score keeps going, and Achane in the Membrane has an empty slot.",
+   "title": "Losers bracket: ChuckJ10 has the lead back tonight, and three FatMikeR starters didn't practice",
+   "dek": "Lower score keeps going. Tank Bigsby opens it for Nothing to see here, and Bijan is your daddy is three scratches away from being the underdog.",
    "body": [
-    "The Week 16 pairings are up on Sleeper: Achane in the Membrane against Nothing to see here, and Bijan is your daddy against MY DAD IS DEAD. Lower score moves on to the game nobody wants to be in. Lead Nagger and Breece'sBurdenDeflowered play for fifth and can go back to pretending this isn't happening.",
-    "ChuckJ10 scored 0.0 on the bye and has responded by filling all nine spots, which is eight more than last week. Caleb Williams, Justin Jefferson and Malik Nabers are in. So is Samaje Perine, who averages 6.52 but takes over the Cincinnati backfield if Chase Brown can't go, per NBC Sports. The lineup's season averages add up to 113.79. ChuckJ10 has never looked more dangerous, which is a low bar.",
-    "MakeItRains is at 116.94 with nobody at defense. The Chargers defense he paid $1 for overnight is on the bench, at 1-13 Miami on Sunday. He also swapped Patrick Mahomes out for Kirk Cousins after Monday's 6.46, a move that would have been worth 12.32 points if he'd made it a week earlier.",
-    "Bijan is your daddy has four starters listed questionable: Bijan Robinson (day-to-day, no structural damage, per SI), Zach Charbonnet (no practice Tuesday, per the Seahawks), Stefon Diggs (no practice Tuesday, per the Vikings) and Deebo Samuel Sr. MY DAD IS DEAD has Davante Adams in the lineup straight off IR; he was limited Tuesday, per the Seahawks. OneSillyBannana is trying to go 3-0 against FatMikeR and 0-12 against the rest of the planet."
+    "Nothing to see here gets the first swing. Tank Bigsby has 34 carries all season and averages 3.73 a game, and tonight he's the lead back in Philadelphia, with Saquon Barkley and Will Shipley both out, per the Eagles. The Eagles signed A.J. Dillon on Wednesday to help. ChuckJ10 has been a genius for about 12 hours and has until 8:15 to enjoy it.",
+    "The other side has Marvin Harrison Jr. in the same game for Achane in the Membrane. MakeItRains also put the Chargers defense in, so all nine spots are full and the lineup averages 122.63 to ChuckJ10's 99.54. Rhamondre Stevenson (knee) and Samaje Perine (hip) were both limited Wednesday, per CBS Sports, and both of them start for Nothing to see here.",
+    "Bijan is your daddy has bigger issues. Bijan Robinson, Deebo Samuel Sr. and Zach Charbonnet all missed Wednesday's practice. Stefon Diggs got up to limited. If all three sit and FatMikeR fills the holes from the bench, the lineup goes from 121.31 to 105.08, and MY DAD IS DEAD, at 109.21, becomes the favorite. FatMikeR has exactly one other running back on the bench, Cam Skattebo, and $200 that has never once been used.",
+    "OneSillyBannana took Davante Adams out of the lineup before Christmas night, and the Rams ruled Adams out Wednesday. Gunnar Helm is in at FLEX after 14.30 and 15.60 the last two weeks. A 2-12 team is making correct decisions in late December. Nobody in this league has ever learned anything faster than it stopped mattering."
    ]
   }
  ],
@@ -342,7 +342,7 @@
    "own": "dstafford4254",
    "rec": "9-5",
    "ap": "93-61",
-   "take": "Best lineup by season average is already in, zero FAAB, zero moves, zero panic. A 53% favorite over the 1 seed and its five quarterbacks."
+   "take": "Nobody plays until Christmas night, nobody's on the bench who should start, and KC Concepcion Jr. (knee, limited) is the only name to watch. Still a 53% favorite."
   },
   {
    "rk": 2,
@@ -351,7 +351,7 @@
    "own": "Br0phy",
    "rec": "9-5",
    "ap": "86-68",
-   "take": "The desk's title favorite at 28%. Christian Watson's quad is new, but NBC Sports reads it as him playing. Six of nine starters are done by Christmas night."
+   "take": "Title favorite at 28%. Nico Collins goes tonight, five more on Christmas. Br0phy has the best lineup in and is now collecting defenses for sport."
   },
   {
    "rk": 3,
@@ -360,7 +360,7 @@
    "own": "Bill_Buttlicker",
    "rec": "10-4",
    "ap": "87-67",
-   "take": "Five quarterbacks, and Shedeur Sanders (9.55) is still the starter. DeVonta Smith practiced in full Tuesday, so at least somebody's ready."
+   "take": "Trevor Lawrence practiced in full and Fernando Mendoza is right there. Shedeur Sanders (9.55 a game) is still starting. DeVonta Smith goes first tonight."
   },
   {
    "rk": 4,
@@ -369,7 +369,7 @@
    "own": "krunkdd",
    "rec": "10-4",
    "ap": "87-67",
-   "take": "Tuten and Hunter Henry are in, which is progress. Chris Godwin Jr. caught nothing last week and is starting anyway, with Cooper Kupp's 16.6 on the bench."
+   "take": "Carnell Tate didn't practice Wednesday and he's in the lineup. So is Chris Godwin Jr. Cooper Kupp is on the bench until Christmas night."
   },
   {
    "rk": 5,
@@ -378,7 +378,7 @@
    "own": "Pudge247",
    "rec": "7-7",
    "ap": "86-68",
-   "take": "The highest-averaging lineup in the league this week, 139.93, in the fifth-place game of the losers bracket. Joe Burrow (ribs) was limited Tuesday, with no concern about Saturday, per Cincy Jungle."
+   "take": "Still the highest-averaging lineup in the league at 140.09, still playing for fifth place in the losers bracket. Joe Burrow (ribs) was limited again Wednesday."
   },
   {
    "rk": 6,
@@ -387,7 +387,7 @@
    "own": "RedDevil904",
    "rec": "8-6",
    "ap": "93-61",
-   "take": "Starting Baker Mayfield, who scored 3.88, over C.J. Stroud, who averages 19.39 and is literally in the team name."
+   "take": "C.J. Stroud is starting for the team named after C.J. Stroud. It took RedDevil904 one loss and one newsletter. He plays tonight."
   },
   {
    "rk": 7,
@@ -396,7 +396,7 @@
    "own": "MakeItRains",
    "rec": "5-9",
    "ap": "82-72",
-   "take": "Benched Patrick Mahomes a week late and has nobody at defense. In this bracket that might be strategy."
+   "take": "Has a defense in the defense spot. We're proud. Marvin Harrison Jr. opens against the Eagles tonight."
   },
   {
    "rk": 8,
@@ -405,7 +405,7 @@
    "own": "dcrabb",
    "rec": "8-6",
    "ap": "75-79",
-   "take": "Keenan Allen (3.3 last week) is starting over Elic Ayomanor (19.0) again. dcrabb has learned nothing and we respect the consistency."
+   "take": "dcrabb finally benched Keenan Allen for Elic Ayomanor, one week and 6.02 points late. Drake London and Brock Bowers were limited Wednesday."
   },
   {
    "rk": 9,
@@ -414,7 +414,7 @@
    "own": "rtmcruise",
    "rec": "6-8",
    "ap": "66-88",
-   "take": "Chase Brown is in \"real doubt,\" per NBC Sports, and Garrett Wilson (13.45 a game) is on the bench behind a limping lineup."
+   "take": "Garrett Wilson is in, Chase Brown and Breece Hall are out, and Lamar Jackson is on the roster from injured reserve. Colston Loveland practiced in full."
   },
   {
    "rk": 10,
@@ -423,7 +423,7 @@
    "own": "FatMikeR",
    "rec": "6-8",
    "ap": "64-90",
-   "take": "Four starters listed questionable, $200 of FAAB unspent, and an 0-2 record against a 2-12 team. FatMikeR is saving it for something."
+   "take": "Three starters missed Wednesday's practice, including the one the team is named after. $200 of FAAB still in the drawer."
   },
   {
    "rk": 11,
@@ -432,7 +432,7 @@
    "own": "ChuckJ10",
    "rec": "4-10",
    "ap": "62-92",
-   "take": "Filled all nine lineup spots. Lost a waiver claim by $1. Net progress."
+   "take": "Tank Bigsby is the lead back in Philadelphia tonight. He averages 3.73. ChuckJ10 will take it."
   },
   {
    "rk": 12,
@@ -441,7 +441,7 @@
    "own": "OneSillyBannana",
    "rec": "2-12",
    "ap": "43-111",
-   "take": "Emanuel Wilson looks like Seattle's lead back on Christmas, per Draft Sharks, and OneSillyBannana finally has him in the lineup against the only team he beats."
+   "take": "Davante Adams is out for Friday and he's already out of the lineup. OneSillyBannana is having a very good week for a 2-12 team."
   }
  ],
  "teams": [
@@ -459,12 +459,13 @@
    ],
    "w7": "Week 16 semifinal against Ivefallenandicantgetup: favored by 3.5, 54%",
    "inj": [
-    "Christian Watson (quad): limited Tuesday on an estimated report, per NBC Sports",
-    "Aaron Jones Sr. (knee): limited Tuesday, per the Vikings"
+    "Christian Watson (quad): limited Tuesday and Wednesday, per Yahoo Sports",
+    "Aaron Jones Sr. (knee): limited Tuesday and Wednesday, per the Vikings",
+    "Antonio Williams (knee): limited Wednesday, per the Commanders"
    ],
    "body": [
     "Beat Llamageddon 114.70 to 108.68 for a fifth straight win. Jordan Love scored 27.3 and Christian Watson 17.6, and the best possible lineup was only 8.10 better, even with Bryce Young's 31.5 on the bench.",
-    "Title favorite at 28%. Lost to Ivefallenandicantgetup 105.04 to 89.82 in Week 10 and hasn't lost since. Br0phy claimed the Baltimore defense for $10 overnight and dropped Tucker Kraft, which makes three defenses. Nico Collins plays Thursday night; Love, Watson, D'Andre Swift, RJ Harvey and the Seattle defense all play on Christmas."
+    "Title favorite at 28%. Lost to Ivefallenandicantgetup 105.04 to 89.82 in Week 10 and hasn't lost since. Nico Collins plays tonight; Love, Watson, D'Andre Swift, RJ Harvey and the Seattle defense play on Christmas. Br0phy swapped the Green Bay defense for the Jets defense and Xavier Worthy for Antonio Williams on Wednesday. None of them are starting."
    ]
   },
   {
@@ -479,11 +480,12 @@
    "past": [],
    "w7": "Week 16 semifinal against Wild Goose Chase: 3.5-point underdog, 46%",
    "inj": [
-    "Carnell Tate (ankle): week-to-week with a low-grade sprain, per Adam Schefter via FantasyPros"
+    "Carnell Tate (ankle): did not practice Wednesday, per CBS Sports",
+    "Bhayshul Tuten (ankle, foot): limited Wednesday, expected to play, per NBC Sports"
    ],
    "body": [
     "Scored 62.04 on the bye. Josh Allen had 32.54 of it. Hunter Henry (15.0), Bhayshul Tuten (13.9) and Derrick Henry (13.4) sat on the bench.",
-    "Beat Wild Goose Chase 105.04 to 89.82 in Week 10. Tuten (15.30 a game) and Hunter Henry are in the lineup now, and Jalen McMillan is out. Tate and Chris Godwin Jr. (5.88 a game, one target last week) are still starting, with Cooper Kupp on the bench until Christmas night."
+    "Beat Wild Goose Chase 105.04 to 89.82 in Week 10. Nobody plays tonight; Josh Allen and James Cook III go on Christmas. Tate (14.52 a game) and Chris Godwin Jr. (5.88) are still in the lineup, and Cooper Kupp is still on the bench until Christmas night."
    ]
   },
   {
@@ -502,11 +504,12 @@
    ],
    "w7": "Week 16 semifinal against Lawrence of a Labia: favored by 2.5, 53%",
    "inj": [
-    "No players with a designation on Sleeper"
+    "KC Concepcion Jr. (knee): limited Wednesday, per CBS Sports",
+    "Denzel Boston (quad): limited Wednesday, per NBC Sports"
    ],
    "body": [
     "Beat Stroud of Turin 143.60 to 107.88, the biggest margin of Week 15. Tetairoa McMillan scored 35.1 and Travis Kelce added 11.2 on Monday night. The best possible lineup was 169.50.",
-    "Lost to Lawrence of a Labia 140.54 to 111.16 in Week 6. Second in the title odds at 27%, and the only semifinalist with a ring. dstafford4254 has three. Out of FAAB, and by season average the best possible lineup is already in."
+    "Lost to Lawrence of a Labia 140.54 to 111.16 in Week 6. Second in the title odds at 27%, and the only semifinalist with a ring. dstafford4254 has three. Out of FAAB, and by season average the best possible lineup is already in. Nobody plays until Jaxon Smith-Njigba and Kyren Williams on Christmas night."
    ]
   },
   {
@@ -526,11 +529,11 @@
    ],
    "w7": "Week 16, fifth place in the losers bracket against Breece'sBurdenDeflowered: favored by 15.5, 69%",
    "inj": [
-    "Joe Burrow (ribs): limited Tuesday, no apparent concern about Saturday, per Cincy Jungle"
+    "Joe Burrow (ribs): limited Tuesday and Wednesday, per CBS Sports"
    ],
    "body": [
     "Beat Achane in the Membrane 151.78 to 118.16. Kenneth Walker III scored 24.8 on Monday night, Jordan Addison 23.6, Tee Higgins 22.6 and Pat Bryant 21.4.",
-    "Second-most points in the regular season, 7-7, and now playing for fifth place in the bracket nobody wants. This week's lineup adds up to 139.93 by season average, the most in the league. Beat Breece'sBurdenDeflowered 153.28 to 127.28 in Week 8."
+    "Second-most points in the regular season, 7-7, and now playing for fifth place in the bracket nobody wants. This week's lineup adds up to 140.09 by season average, the most in the league. Beat Breece'sBurdenDeflowered 153.28 to 127.28 in Week 8."
    ]
   },
   {
@@ -548,12 +551,13 @@
    ],
    "w7": "Week 16, fifth-place game against Stroud of Turin: 13.5-point underdog, 33%",
    "inj": [
-    "Drake London (concussion): in the protocol, per SI; questionable on Sleeper",
-    "Puka Nacua (knee): IR, season over, per NBC Sports"
+    "Drake London (concussion): limited Wednesday, still in the protocol, per NBC Sports",
+    "Brock Bowers (ankle): limited Wednesday, per CBS Sports",
+    "Puka Nacua (knee): IR"
    ],
    "body": [
     "Lost to Wild Goose Chase by 6.02 with 30.70 left on the bench. Elic Ayomanor (19.0) for Keenan Allen (3.3) wins it by itself.",
-    "Plays Stroud of Turin for fifth. They split the regular season: Stroud of Turin 149.30 to 104.28 in Week 2, Llamageddon 116.66 to 96.82 in Week 13. Keenan Allen is in the lineup again, and Ayomanor is on the bench again."
+    "Plays Stroud of Turin for fifth. They split the regular season: Stroud of Turin 149.30 to 104.28 in Week 2, Llamageddon 116.66 to 96.82 in Week 13. dcrabb finally has Ayomanor in and Keenan Allen on the bench."
    ]
   },
   {
@@ -572,12 +576,14 @@
    ],
    "w7": "Week 16, fifth-place game against Llamageddon: favored by 13.5, 67%",
    "inj": [
-    "Amon-Ra St. Brown (ribs): good news on the scans, could be a game-time decision Monday, per Yahoo Sports",
-    "Quinshon Judkins (concussion): expected back in Week 16, per NBC Sports; questionable on Sleeper"
+    "Amon-Ra St. Brown (ribs): could be a game-time decision Monday, per Yahoo Sports",
+    "Pat Freiermuth (knee): did not practice Wednesday, per CBS Sports",
+    "Quinshon Judkins (concussion): practiced in full Wednesday, per NBC Sports",
+    "DeMario Douglas (hip, ankle): limited Wednesday, per NBC Sports"
    ],
    "body": [
     "Lost 143.60 to 107.88. Ja'Marr Chase (27.1) and Chuba Hubbard (26.0) scored 53.1 and the other seven starters scored 54.78.",
-    "Most points in the regular season (1,799.88), tied for the best all-play record, and playing Llamageddon for fifth. Baker Mayfield (3.88 last week) is starting over C.J. Stroud (19.39 a game) as of this morning."
+    "Most points in the regular season (1,799.88), tied for the best all-play record, and playing Llamageddon for fifth. RedDevil904 benched Baker Mayfield for C.J. Stroud (19.03 a game), who plays tonight in Philadelphia. Quinshon Judkins (11.56) is on the bench behind Justice Hill (9.49)."
    ]
   },
   {
@@ -594,13 +600,14 @@
    ],
    "w7": "Week 16 losers bracket against Nothing to see here: favored by 14.5, 68%",
    "inj": [
+    "Kyle Pitts Sr. (foot): limited Wednesday, per CBS Sports",
+    "Jaylen Wright (shoulder): limited Wednesday, per CBS Sports",
     "De'Zhaun Stribling (ankle): IR",
-    "Alec Pierce (heel): IR",
-    "Jaylen Wright (shoulder): questionable on Sleeper"
+    "Alec Pierce (heel): IR"
    ],
    "body": [
     "Lost to Lead Nagger 151.78 to 118.16. Jahmyr Gibbs scored 31.2 and Blake Corum 23.4, but Patrick Mahomes (6.46) and Rashee Rice (2.7) scored 9.16 on Monday night, with Kirk Cousins's 18.78 on the bench.",
-    "The lower score advances in the losers bracket, so MakeItRains is still in it. Claimed the Chargers defense for $1 overnight and left the defense slot empty. Kirk Cousins is starting over Mahomes this week. Beat Nothing to see here 155.28 to 132.98 in Week 8."
+    "The lower score advances in the losers bracket, so MakeItRains is still in it. The $1 Chargers defense is now in the lineup, at Miami on Sunday. Marvin Harrison Jr. plays tonight. Kirk Cousins is starting over Mahomes this week. Beat Nothing to see here 155.28 to 132.98 in Week 8."
    ]
   },
   {
@@ -619,13 +626,13 @@
    ],
    "w7": "Week 16 semifinal against NjigbaR Please!: 2.5-point underdog, 47%",
    "inj": [
-    "Trevor Lawrence (concussion): expected to clear in time to practice Wednesday, per the AP",
-    "DeVonta Smith (glute): practiced in full Tuesday, plays Thursday, per the Texans' injury report",
-    "Drake Maye (fibula): out Sunday, per CBS Sports"
+    "Trevor Lawrence (concussion): practiced in full Wednesday, per NBC Sports; questionable on Sleeper",
+    "Tommy DeVito (chest): limited Wednesday, per CBS Sports",
+    "Drake Maye (fibula): did not practice Wednesday, per CBS Sports; out on Sleeper"
    ],
    "body": [
     "Scored 152.22 on the bye, the week's high, and got nothing for it. DJ Moore scored 29.3, Christian McCaffrey 29.2 and Fernando Mendoza 28.96, that last one on the bench.",
-    "Beat NjigbaR Please! 140.54 to 111.16 in Week 6. Bill_Buttlicker claimed Tommy DeVito ($13) and Tre Tucker ($6) overnight and has $172 of FAAB left. Shedeur Sanders (9.55 a game) is still the starting quarterback as of this morning, with Mendoza (15.21) at home against Tennessee."
+    "Beat NjigbaR Please! 140.54 to 111.16 in Week 6. DeVonta Smith opens the semifinal tonight with no injury designation. Shedeur Sanders (9.55 a game) is still the starting quarterback as of this morning, with Mendoza (15.21) on the bench and Trevor Lawrence (17.14) in an IR slot. Bill_Buttlicker has $172 of FAAB left."
    ]
   },
   {
@@ -644,16 +651,17 @@
    ],
    "w7": "Week 16, fifth place in the losers bracket against Lead Nagger: 15.5-point underdog, 31%",
    "inj": [
-    "Chase Brown (ankle): in \"real doubt\" for Saturday, per Ian Rapoport via NBC Sports",
-    "Colston Loveland (knee): limited Tuesday in his return to practice, per Yahoo Sports",
-    "Josh Jacobs: limited Tuesday (finger, illness), per Yahoo Sports",
-    "Mike Evans (Achilles): questionable on Sleeper",
-    "Tank Dell (abdomen): limited Tuesday, per the Texans' injury report",
+    "Chase Brown (ankle): limited Tuesday and Wednesday, per NBC Sports",
+    "Mike Evans (Achilles): did not practice Wednesday, per Yahoo Sports",
+    "Josh Jacobs (finger, illness): limited Tuesday and Wednesday, per Yahoo Sports",
+    "Colston Loveland (knee): practiced in full Wednesday, per Yahoo Sports",
+    "Jordyn Tyson (knee): limited Wednesday, per CBS Sports",
+    "Lamar Jackson (thumb): IR",
     "A.J. Brown (hamstring): IR"
    ],
    "body": [
     "Beat Bijan is your daddy 110.66 to 107.38 with Braelon Allen (20.6) and Garrett Wilson (17.7) on the bench. Luther Burden III led with 21.2.",
-    "The win means it's out of the running for last place, and it plays Lead Nagger for fifth. Lost to Lead Nagger 153.28 to 127.28 in Week 8. Garrett Wilson (13.45 a game) is on the bench and ready if Chase Brown can't go."
+    "The win means it's out of the running for last place, and it plays Lead Nagger for fifth. Lost to Lead Nagger 153.28 to 127.28 in Week 8. rtmcruise benched Chase Brown and Breece Hall for Braelon Allen and Garrett Wilson, and picked up Lamar Jackson and Jordyn Tyson on Wednesday. The Houston defense plays tonight."
    ]
   },
   {
@@ -668,15 +676,15 @@
    "past": [],
    "w7": "Week 16 losers bracket against MY DAD IS DEAD: favored by 6.5, 58%",
    "inj": [
-    "Bijan Robinson (knee): day-to-day, no structural damage, per SI",
-    "Zach Charbonnet (concussion): did not practice Tuesday, per the Seahawks; a long shot, per Draft Sharks",
-    "Stefon Diggs (knee, foot): did not practice Tuesday, per the Vikings",
-    "Deebo Samuel Sr. (shoulder): questionable on Sleeper",
+    "Bijan Robinson (knee): did not practice Wednesday, per CBS Sports",
+    "Deebo Samuel Sr. (shoulder): did not practice Wednesday, per CBS Sports",
+    "Zach Charbonnet (concussion): did not practice Tuesday or Wednesday, per the Seahawks",
+    "Stefon Diggs (knee, foot): limited Wednesday, per the Commanders",
     "Jadarian Price (knee): IR"
    ],
    "body": [
     "Lost to Breece'sBurdenDeflowered by 3.28 with Bo Nix's 21.04 and Cam Skattebo's 19.2 on the bench. The best possible lineup was 132.94.",
-    "Now it's MY DAD IS DEAD, which went 2-0 against FatMikeR and 0-12 against everybody else. Four of the nine starters are listed questionable on Sleeper. Still $0 of FAAB spent."
+    "Now it's MY DAD IS DEAD, which went 2-0 against FatMikeR and 0-12 against everybody else. If Robinson, Samuel and Charbonnet all sit, the best lineup left averages 105.08. Still $0 of FAAB spent."
    ]
   },
   {
@@ -696,14 +704,15 @@
    ],
    "w7": "Week 16 losers bracket against Achane in the Membrane: 14.5-point underdog, 32%",
    "inj": [
-    "Bucky Irving: questionable on Sleeper",
-    "Samaje Perine (hip): limited Tuesday, per Cincy Jungle",
-    "Ollie Gordon II (ankle): questionable on Sleeper",
+    "Bucky Irving: did not practice Wednesday, per CBS Sports; doubtful on Sleeper",
+    "Samaje Perine (hip): limited Wednesday, per CBS Sports",
+    "Rhamondre Stevenson (knee): limited Wednesday, per CBS Sports",
+    "Ollie Gordon II (ankle): limited Wednesday, per NBC Sports",
     "Michael Wilson (neck): IR"
    ],
    "body": [
     "Scored 0.0 on the bye with 154.58 on the bench, led by Caleb Williams (32.54), Malik Nabers (21.4) and Justin Jefferson (19.4).",
-    "The lineup is full this time, with Caleb Williams, Jefferson and Nabers in it. ChuckJ10 claimed Brian Robinson Jr. for $15 and Eli Raridon for $2 overnight, and lost Tre Tucker to Bill_Buttlicker by $1. He has $4 left."
+    "The lineup is full this time, with Caleb Williams, Jefferson and Nabers in it. Tank Bigsby plays tonight as Philadelphia's lead back with Saquon Barkley and Will Shipley out, per the Eagles. ChuckJ10 has $4 of FAAB left."
    ]
   },
   {
@@ -723,14 +732,14 @@
    ],
    "w7": "Week 16 losers bracket against Bijan is your daddy: 6.5-point underdog, 42%",
    "inj": [
-    "Saquon Barkley (neck): did not practice Tuesday, per the Texans' injury report",
-    "Davante Adams (hamstring): on IR, limited at Tuesday's practice, per the Seahawks",
-    "T.J. Hockenson (chest): limited Tuesday, per the Vikings",
-    "Jeremiyah Love (ankle): IR"
+    "Davante Adams (hamstring): ruled out for Friday, per the Rams",
+    "Saquon Barkley (neck): out for the season, per CBS Sports",
+    "T.J. Hockenson (chest): practiced in full Wednesday, per the Vikings",
+    "Jeremiyah Love (ankle): on IR, limited in practice Wednesday, per Yahoo Sports"
    ],
    "body": [
     "Scored 108.30 on the bye behind Dak Prescott (28.04) and Chris Olave (20.4).",
-    "Went 2-12, and both wins came against this week's opponent: 127.86 to 106.00 and 129.02 to 92.40. Emanuel Wilson is in the lineup and in line to lead Seattle's backfield on Christmas if Zach Charbonnet can't go, per Draft Sharks."
+    "Went 2-12, and both wins came against this week's opponent: 127.86 to 106.00 and 129.02 to 92.40. Emanuel Wilson is in the lineup for Christmas night, with Zach Charbonnet still not practicing. OneSillyBannana added the New England defense and Will Howard on Wednesday and hasn't found room for either in the lineup."
    ]
   }
  ],
@@ -879,29 +888,29 @@
   "trying": [
    [
     "Lawrence of a Labia",
-    "Paid $13 for a fifth quarterback who averages 9.86 to back up the one who averages 9.55, with Fernando Mendoza's 15.21 right there. Bill_Buttlicker, this is a semifinal, not a collection. Start trying."
+    "Two better quarterbacks on the roster and Shedeur Sanders is still in. Four other managers fixed their lineups in 24 hours. Bill_Buttlicker, you wrote the article telling them to. Start trying."
    ],
    [
     "Ivefallenandicantgetup",
-    "Chris Godwin Jr. had one target and zero catches last week and got a starting job in the semifinal. Cooper Kupp scored 16.6 on the bench. Start trying."
+    "One receiver didn't practice, the other didn't catch a ball last week, and Cooper Kupp's 16.60 is sitting right there. krunkdd, you have until Christmas night. Start trying."
    ],
    [
-    "Achane in the Membrane",
-    "No defense in the lineup. There is one on the bench. MakeItRains bought it last night. Start trying."
+    "Bijan is your daddy",
+    "Three starters missed practice Wednesday, one running back on the bench, $200 unspent. FatMikeR, it isn't a savings account. Start trying."
    ]
   ],
   "gfy": [
    [
     "NjigbaR Please!",
-    "No money, no moves, no weak spots, and two of the starters catch passes from the other team's quarterback. Three rings already. Go fuck yourself."
+    "No players tonight, no moves to make, no FAAB, no stress. dstafford4254 gets to watch the 1 seed fight with its own quarterback room until Sunday. Go fuck yourself."
    ],
    [
     "Wild Goose Chase",
-    "Br0phy now owns three defenses and starts the one he already had. $20 in a week just so nobody else can have them. Go fuck yourself."
+    "Dropped the Green Bay defense for the Jets defense just to keep three. Seattle starts. Seattle was always going to start. Go fuck yourself."
    ],
    [
-    "MY DAD IS DEAD",
-    "Got Gunnar Helm for $0 because ChuckJ10's $2 bid didn't fit on the roster. OneSillyBannana can win anything but a game. Go fuck yourself."
+    "Nothing to see here",
+    "Went 4-10, started eight empty spots last week, and backed into the lead running back on Christmas Eve. ChuckJ10, go fuck yourself."
    ]
   ]
  },
@@ -911,7 +920,7 @@
    "dog": "Lawrence of a Labia",
    "spread": "-2.5",
    "total": "247.9",
-   "note": "Semifinal, the 4 seed against the 1 seed, and the lineups as set are three hundredths of a point apart by season average. Bill_Buttlicker claimed Tommy DeVito for $13 overnight and still has Shedeur Sanders (9.55 a game) in at quarterback. Season scoring is NjigbaR Please! 125.11 and Lawrence of a Labia 122.78, a 2.32-point gap, and no nudge. DeVonta Smith (glute) practiced in full Tuesday, per the Texans' injury report. Trevor Lawrence is expected to clear the protocol in time to practice Wednesday, per the AP; Fernando Mendoza (15.21) is available either way. Lawrence of a Labia won the Week 6 meeting 140.54 to 111.16. Winner plays for the Aniston.",
+   "note": "Semifinal, the 4 seed against the 1 seed, and DeVonta Smith opens it tonight for Lawrence of a Labia. NjigbaR Please! doesn't have anybody playing until Christmas night. Season scoring is NjigbaR Please! 125.11 and Lawrence of a Labia 122.78, a 2.32-point gap, and no nudge. By season average the lineups as set are Lawrence of a Labia 129.83 and NjigbaR Please! 129.74, with Shedeur Sanders (9.55 a game) still in at quarterback. Trevor Lawrence (17.14) practiced in full Wednesday, per NBC Sports, and Fernando Mendoza (15.21) is on the bench. KC Concepcion Jr. (knee) was limited Wednesday, per CBS Sports. Lawrence of a Labia won the Week 6 meeting 140.54 to 111.16. Winner plays for the Aniston.",
    "prob": 53
   },
   {
@@ -919,7 +928,7 @@
    "dog": "Ivefallenandicantgetup",
    "spread": "-3.5",
    "total": "247.0",
-   "note": "Semifinal, the 3 seed against the 2 seed, and Wild Goose Chase has six of nine starters done by Christmas night. Ivefallenandicantgetup has seven left after that, with Carnell Tate's ankle still a question. Season scoring is Wild Goose Chase 125.28 and Ivefallenandicantgetup 121.67, a 3.60-point gap. No nudge: Tate (14.35 a game) is week-to-week, per FantasyPros, Christian Watson (18.20) was limited Tuesday with a quad, per NBC Sports, and until somebody's ruled out they cancel. Ivefallenandicantgetup won the Week 10 meeting 105.04 to 89.82, the last game Wild Goose Chase lost. Winner plays for the Aniston.",
+   "note": "Semifinal, the 3 seed against the 2 seed, and Nico Collins opens it tonight for Wild Goose Chase. Six of nine Wild Goose Chase starters are done by Christmas night; Ivefallenandicantgetup will have seven to go. Season scoring is Wild Goose Chase 125.28 and Ivefallenandicantgetup 121.67, a 3.60-point gap. No nudge yet: Carnell Tate (14.52 a game) didn't practice Wednesday, per CBS Sports, but he hasn't been ruled out, and Christian Watson (18.49) was limited again with a quad. Ivefallenandicantgetup won the Week 10 meeting 105.04 to 89.82, the last game Wild Goose Chase lost. Winner plays for the Aniston.",
    "prob": 54
   },
   {
@@ -927,7 +936,7 @@
    "dog": "Llamageddon",
    "spread": "-13.5",
    "total": "243.5",
-   "note": "Fifth-place game between the two Wild Card losers. RedDevil904 has Baker Mayfield (3.88 last week) starting over C.J. Stroud, on a team named after C.J. Stroud. Season scoring is Stroud of Turin 128.56 and Llamageddon 114.90, a 13.66-point gap. No nudge: Amon-Ra St. Brown (ribs) could be a game-time decision Monday, per Yahoo Sports, and Drake London is in the concussion protocol, so they cancel out. They split the regular season.",
+   "note": "Fifth-place game between the two Wild Card losers, and C.J. Stroud is finally starting for Stroud of Turin. He plays tonight in Philadelphia. Season scoring is Stroud of Turin 128.56 and Llamageddon 114.90, a 13.66-point gap. No nudge: Amon-Ra St. Brown (ribs) could be a game-time decision Monday, per Yahoo Sports, and Drake London (concussion) and Brock Bowers (ankle) were both limited Wednesday, per CBS Sports. dcrabb has Elic Ayomanor in over Keenan Allen. They split the regular season.",
    "prob": 67
   },
   {
@@ -935,7 +944,7 @@
    "dog": "Breece'sBurdenDeflowered",
    "spread": "-15.5",
    "total": "239.8",
-   "note": "Losers bracket, fifth-place game, and the biggest spread of the week. Chase Brown is in \"real doubt\" for Saturday, per NBC Sports, and he's still in the Breece'sBurdenDeflowered lineup. Season scoring is Lead Nagger 127.42 and Breece'sBurdenDeflowered 112.40, a 15.02-point gap. No nudge: rtmcruise has Garrett Wilson (13.45 a game) on the bench, and he averages slightly more than Brown (13.19). Joe Burrow (ribs) was limited Tuesday. Lead Nagger won 153.28 to 127.28 in Week 8.",
+   "note": "Losers bracket, fifth-place game, and the biggest spread of the week. The Houston defense opens it tonight for Breece'sBurdenDeflowered. Season scoring is Lead Nagger 127.42 and Breece'sBurdenDeflowered 112.40, a 15.02-point gap. No nudge: rtmcruise already benched Chase Brown (ankle, limited Wednesday) for Garrett Wilson (13.45 a game), so the lineup doesn't lose anything. Joe Burrow (ribs) was limited Wednesday, per CBS Sports. Colston Loveland practiced in full, per Yahoo Sports. Lead Nagger won 153.28 to 127.28 in Week 8.",
    "prob": 69
   },
   {
@@ -943,7 +952,7 @@
    "dog": "Nothing to see here",
    "spread": "-14.5",
    "total": "233.8",
-   "note": "Losers bracket, and the lower score keeps going. ChuckJ10 has all nine spots filled this time; MakeItRains has nobody at defense as of this morning. Season scoring is Achane in the Membrane 124.23 and Nothing to see here 109.53, a 14.70-point gap, and no nudge, because the Chargers defense is on the bench and there's until Sunday to use it. Achane in the Membrane won 155.28 to 132.98 in Week 8.",
+   "note": "Losers bracket, and the lower score keeps going. Both teams play tonight: Tank Bigsby is the lead back in Philadelphia for Nothing to see here, and Marvin Harrison Jr. goes for Achane in the Membrane. Season scoring is Achane in the Membrane 124.23 and Nothing to see here 109.53, a 14.70-point gap, and no nudge. MakeItRains has the Chargers defense in, so all 18 spots in this game are full. Samaje Perine (hip) and Rhamondre Stevenson (knee) were limited Wednesday, per CBS Sports. Achane in the Membrane won 155.28 to 132.98 in Week 8.",
    "prob": 68
   },
   {
@@ -951,82 +960,62 @@
    "dog": "MY DAD IS DEAD",
    "spread": "-6.5",
    "total": "216.7",
-   "note": "Losers bracket, and the lower score keeps going. The favorite has four starters listed questionable and is 0-2 against the underdog. Season scoring is Bijan is your daddy 111.47 and MY DAD IS DEAD 105.24, a 6.23-point gap. No nudge: Zach Charbonnet is a long shot, per Draft Sharks, but Cam Skattebo (11.34 a game) covers most of his 12.29, and Bijan Robinson is day-to-day with no structural damage, per SI. If Robinson is ruled out, this line moves. Lowest total on the board.",
+   "note": "Losers bracket, and the lower score keeps going. Three of the favorite's starters missed Wednesday's practice: Bijan Robinson (knee), Deebo Samuel Sr. (shoulder) and Zach Charbonnet (concussion). Season scoring is Bijan is your daddy 111.47 and MY DAD IS DEAD 105.24, a 6.23-point gap. No nudge, because none of them has been ruled out. If all three are, the best lineup FatMikeR has averages 105.08 to MY DAD IS DEAD's 109.21, and this line flips. MY DAD IS DEAD is 2-0 in this matchup and 0-12 in every other one. Lowest total on the board.",
    "prob": 58
   }
  ],
  "sources": [
   [
-   "Week 16 injury report: Texans at Eagles, updated Tuesday (HoustonTexans.com)",
+   "Week 16 injury report: Texans at Eagles, final statuses (HoustonTexans.com)",
    "https://houstontexans.com/news/week-16-injury-report-texans-at-eagles"
   ],
   [
-   "Jaguars expect Trevor Lawrence to clear concussion protocol and play at the Cowboys (AP via FOX Sports)",
-   "https://www.foxsports.com/articles/nfl/jaguars-expect-qb-trevor-lawrence-to-clear-concussion-protocol-and-play-at-the-cowboys"
+   "Texans vs. Eagles injury report, Christmas Eve (PhiladelphiaEagles.com)",
+   "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"
   ],
   [
-   "Patriots' Drake Maye: Will remain out in Week 16 (CBS Sports)",
-   "https://www.cbssports.com/fantasy/football/news/patriots-drake-maye-will-remain-out-in-week-16/"
+   "Trevor Lawrence (concussion) practicing in full (NBC Sports)",
+   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/trevor-lawrence-concussion-practicing-in-full"
   ],
   [
-   "Patriots' Drake Maye still not ready to return after Tommy DeVito's heroics vs. Chiefs (Yahoo Sports)",
-   "https://sports.yahoo.com/nfl/articles/patriots-drake-maye-still-not-002206512.html"
+   "Davante Adams ruled out against the Seahawks (TheRams.com)",
+   "https://www.therams.com/news/rams-wide-receiver-davante-adams-ruled-out-against-the-seahawks-on-christmas-night"
   ],
   [
-   "Christian Watson (quad) pops up on injury report (NBC Sports)",
-   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/christian-watson-quad-pops-up-on-injury-report"
+   "NFL Week 16 injuries: Davante Adams ruled out, Bijan Robinson misses practice (CBS Sports)",
+   "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/"
   ],
   [
-   "Micah Parsons listed as full, Christian Watson limited on Tuesday injury report (Yahoo Sports)",
-   "https://sports.yahoo.com/nfl/articles/micah-parsons-listed-full-christian-213113674.html"
-  ],
-  [
-   "Chase Brown (ankle) in doubt for Week 16 (NBC Sports)",
-   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-22/chase-brown-ankle-in-doubt-for-week-16"
-  ],
-  [
-   "Bengals vs. Colts injury report: Joe Burrow, Chase Brown limited (Cincy Jungle)",
-   "https://www.cincyjungle.com/cincinnati-bengals-injuries/209392/bengals-vs-colts-injury-report-joe-burrow-chase-brown"
+   "NFL Week 16 injury report (NBC Sports)",
+   "https://www.nbcsports.com/fantasy/football/news/nfl-week-16-injury-report-davante-adams-to-return-to-practice-chase-brown-banged-up-plus-more"
   ],
   [
    "Week 16 injury report: Rams at Seahawks (Seahawks.com)",
    "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks"
   ],
   [
-   "Zach Charbonnet out Tuesday (Draft Sharks)",
-   "https://www.draftsharks.com/fantasy-football-news/85160/zach-charbonnet-out-tuesday"
-  ],
-  [
-   "Initial Vikings against Commanders injury report for Week 16 (Vikings.com)",
+   "Vikings against Commanders injury report for Week 16 (Vikings.com)",
    "https://www.vikings.com/news/injury-report-commanders-week-16-2026-nfl-season"
   ],
   [
-   "Falcons provide injury update on Bijan Robinson and Drake London (SI)",
-   "https://www.si.com/nfl/falcons/onsi/falcons-provide-injury-update-on-bijan-robinson-and-drake-london"
+   "Commanders vs. Vikings Week 16 injury report (Commanders.com)",
+   "https://www.commanders.com/news/commanders-vs-vikings-week-16-injury-report-2026"
   ],
   [
-   "Lions' Amon-Ra St. Brown could be game-time decision for Giants clash (Yahoo Sports)",
-   "https://sports.yahoo.com/nfl/articles/lions-amon-ra-st-brown-100524015.html"
+   "Bears-Packers Wednesday injury report (Yahoo Sports)",
+   "https://sports.yahoo.com/nfl/articles/bears-packers-wednesday-injury-report-193437582.html"
   ],
   [
    "NFL news, live updates: Week 16 (Yahoo Sports)",
    "https://sports.yahoo.com/nfl/live/nfl-news-injury-updates-week-16-131528276.html"
   ],
   [
-   "Carnell Tate (ankle) considered week-to-week (FantasyPros)",
-   "https://www.fantasypros.com/nfl/news/628215/carnell-tate-ankle-considered-week-to-week.php"
-  ],
-  [
-   "Fantasy football waiver wire, Week 16 (NBC Sports)",
-   "https://www.nbcsports.com/fantasy/football/news/fantasy-football-waiver-wire-week-16-emanuel-wilson-is-back-harrison-wallace-stays-hot"
+   "Lions' Amon-Ra St. Brown could be game-time decision for Giants clash (Yahoo Sports)",
+   "https://sports.yahoo.com/nfl/articles/lions-amon-ra-st-brown-100524015.html"
   ],
   [
    "Fantasy Addicks league, matchups, brackets and transactions (Sleeper)",
    "https://sleeper.com/leagues/1339786949044473856"
-  ],
-  [
-   "NFL Week 16 injury report (NBC Sports)",
-   "https://www.nbcsports.com/fantasy/football/news/nfl-week-16-injury-report-davante-adams-to-return-to-practice-chase-brown-banged-up-plus-more"
   ]
  ],
  "columnists": [
@@ -1061,67 +1050,66 @@
  ],
  "columns": [
   {
-   "id": "mouth-16b",
+   "id": "mouth-16c",
    "by": "mouth",
    "kicker": "The Mouth",
    "rumor": true,
-   "title": "Barry \"The Mouth\" McCockiner: I SAID FIX THE QUARTERBACK, NOT BUY ANOTHER ONE",
-   "dek": "Yesterday I begged the commissioner to make one swap. He went shopping. I have to be walked around the parking lot.",
+   "title": "Barry \"The Mouth\" McCockiner: FOUR managers listened to me! FOUR! Guess who DIDN'T!",
+   "dek": "Every lineup in the league is getting fixed in front of my eyes, except for the one that belongs to the person who runs the league.",
    "body": [
-    "Yesterday I stood in this press box, on this chair, and I said FIX IT. Two words! I thought that was clear! And at three o'clock this morning Bill_Buttlicker went out and spent THIRTEEN DOLLARS on Tommy DeVito!",
-    "FIVE! FIVE QUARTERBACKS! That's not a depth chart, that's a CARPOOL! Sanders, 9.55 a game. DeVito, 9.86. Mendoza, 15.21. Trevor Lawrence, 17.84. Drake Maye, who isn't even playing. And who's in the lineup? WHO'S IN THE LINEUP? The LOWEST NUMBER I JUST READ!",
-    "And I'll give DeVito his flowers. 255 yards and two touchdowns on Monday night! Beat Kansas City! Lovely story! You know who else had a nice week? MENDOZA! 28.96! He was ALREADY ON THE TEAM! He was FREE!",
-    "I'm HEARING things. I'm hearing the five of them share one helmet and it's on a sign-up sheet. I'm hearing Bill_Buttlicker put all five quarterbacks' names in a hat and then started the HAT. None of this is confirmed! But I'd like to see the hat's splits!",
-    "And LOOK who he's playing! dstafford4254 starts Harold Fannin Jr.! He starts KC Concepcion Jr.! He starts the CLEVELAND DEFENSE! The man owns the whole CITY, and you're starting the guy who drives the bus! You're not picking a quarterback, commissioner, you're making a DONATION!",
-    "128.82 to 128.79! That's the game on paper! THREE HUNDREDTHS! Mendoza is worth almost SIX POINTS! You have until SUNDAY! I'm not asking for a trade! I'm not asking for a claim! I am asking a grown man to MOVE! ONE! THUMB!"
+    "I came into this press box this morning ready to be DISAPPOINTED! I had my disappointed sweater on! And then I opened the lineups! C.J. Stroud is STARTING for Stroud of Turin! Keenan Allen is on the BENCH! MakeItRains has a DEFENSE! rtmcruise put Garrett Wilson in! I got emotional! I hugged a vending machine!",
+    "And then I got to Lawrence of a Labia. And I looked at the quarterback spot. And it said SHEDEUR SANDERS! 4.52 last week! NINE POINT FIVE FIVE A GAME! STILL!",
+    "Trevor Lawrence practiced IN FULL on Wednesday! 17.14 a game! It's HIS NAME! It's on the TEAM! RedDevil904 figured out that Stroud of Turin should start Stroud! That's the whole trick! You read the team name and you START THE GUY!",
+    "I'm HEARING things. I'm hearing Bill_Buttlicker has been holding tryouts in the garage, and that Sanders won the job because he was the only one who could find the garage. I'm hearing Mendoza was told to wait in the car. None of this is confirmed! But the car's RUNNING!",
+    "Oh, but Barry, the commissioner would have to DROP somebody! YES! Drop the THIRTEEN-DOLLAR MAN! Tommy DeVito's been on this team for ONE DAY! I've had SANDWICHES longer than that! Let it GO!",
+    "DeVonta Smith kicks this thing off TONIGHT! 129.83 to 129.74! You are winning by NINE HUNDREDTHS on paper with the WRONG QUARTERBACK! Do you understand what happens if you put in the RIGHT ONE? DO YOU? 137.43! It's CHRISTMAS EVE! Unwrap the QUARTERBACK!"
    ]
   },
   {
-   "id": "tre-16b",
+   "id": "tre-16c",
    "by": "tre",
    "kicker": "Film Room",
    "rumor": true,
-   "title": "Dick Fitzwell: krunkdd put his pads back on. Now finish the drill.",
-   "dek": "Tuten's in. McMillan's out. But there's a receiver in that lineup who saw one target last week.",
+   "title": "Dick Fitzwell: Three starters skipped practice and FatMikeR has one running back behind them",
+   "dek": "Depth is a decision. So is not having any.",
    "body": [
-    "I called Ivefallenandicantgetup soft yesterday. This morning Bhayshul Tuten's in the lineup and Jalen McMillan's on the bench. That's how you take coaching. Good.",
-    "Derrick Henry's still sitting. I hate it. But I went and looked, and Tuten's at 15.30 a game and Henry's at 15.14, and there's only so many spots. Fine. I'll allow it. I won't enjoy it.",
-    "Chris Godwin Jr. is a different conversation. He missed Week 14 hurt, and that's football. But he came back Sunday to one target and no catches, and he's at 5.88 a game for the year. You don't build a semifinal on that. Cooper Kupp put up 16.6 last week from the bench. He goes Friday night. Make the call before then or don't call yourself a competitor.",
-    "Sources say krunkdd has been holding two-a-days in his living room, just him and a tackling dummy with \"FLEX\" written on it, and the dummy's been named a captain. I'm told the dummy started ahead of Godwin in walkthroughs. That's not confirmed.",
-    "Now watch the other sideline. Six of Br0phy's nine are done by Friday night. That's a team that hits first. Christian Watson came up with a quad on Tuesday, but he was limited, not out, and NBC Sports expects him to be available. He averages 18.20. That's the matchup.",
-    "So krunkdd's going to be behind on Saturday morning with seven guys left. That's not a bad spot. That's a fourth quarter. We'll find out who's in shape."
+    "Wednesday's report on Bijan is your daddy: Bijan Robinson, no practice. Deebo Samuel Sr., no practice. Zach Charbonnet, no practice, two days running. I don't hold it against the players. They're hurt. I hold it against the front office.",
+    "Here's the bench. Cam Skattebo at 11.34 a game. Sam LaPorta. Bo Nix. Two receivers under 9.2. That's one running back for three possible holes. If they all sit, that lineup goes from 121.31 to 105.08. And there's $200 sitting there. All of it. 16 weeks to buy a backup and not a dollar on the table. That's soft.",
+    "Word around the weight room is that FatMikeR keeps the $200 in a glass case marked \"Break In Emergency,\" and that somebody was seen Wednesday reading the sign and polishing the glass. None of this is confirmed.",
+    "Compare that to the other sideline. OneSillyBannana is 2-12. Nobody'd blame them for quitting. Instead they pulled Davante Adams out of the lineup, and the Rams ruled him out Wednesday. Gunnar Helm's in after 14.30 and 15.60 the last two weeks. That's a team still going to meetings.",
+    "MY DAD IS DEAD beat this team by 21.86 and by 36.62. Everybody calls it a fluke. I call it a tendency. On paper I still take Bijan is your daddy. On effort, it's not close."
    ]
   },
   {
-   "id": "dale-16b",
+   "id": "dale-16c",
    "by": "dale",
    "kicker": "Lawn Chair",
    "rumor": true,
-   "title": "Oliver Klozoff: Six waiver tips I learned from last night, all of them expensive",
-   "dek": "$47 changed hands overnight. I've studied every penny, from the chair, with my eyes mostly closed.",
+   "title": "Oliver Klozoff: How to win your semifinal on Christmas Eve without getting up",
+   "dek": "Five steps. I tested all of them from the chair and I've never lost a semifinal I wasn't in.",
    "body": [
-    "Folks ask me, Oliver, how do you win on waivers? And I tell them you can't lose if you don't know what you're doing, because then how would you know. Here's what last night taught me.",
-    "1. Own five quarterbacks. Bill_Buttlicker gets it. One quarterback can get hurt. Five quarterbacks can only get hurt five times. 2. Own three defenses. Br0phy has Seattle, Green Bay and now Baltimore. If you stack them, that's one very tall defense, and nobody throws over a tall defense. 3. Own zero defenses. MakeItRains left the spot empty. A defense can score negative points, and an empty chair can't. I'm in a chair right now and I haven't given up a touchdown all day.",
-    "4. Always bid one dollar less than the other guy. ChuckJ10 bid $5 on Tre Tucker and Bill_Buttlicker bid $6. ChuckJ10 kept the $5. That's profit. 5. Pay $13 for a player and drop him in six days, like ChuckJ10 did with Ted Hurst III. That's $2.17 a day. You can't rent a canoe for that.",
-    "6. Never spend anything. FatMikeR still has all $200. Next year he'll have $200 again. That's $400 if you don't think about it, and I don't.",
-    "Word around the bait shop is that FatMikeR is holding the $200 to buy the waiver wire itself and charge everybody a toll. I'm told there'll be a little booth, and a possum in the booth. None of this is confirmed, but the possum has a vest.",
-    "My lock of the week: the over on quarterbacks owned by Bill_Buttlicker. The number's five. I like seven."
+    "Big night, folks. Two semifinals, one football game, and I've got a cooler, a blanket and a string of lights I'm not technically allowed to plug in out here. Let's get you to the Aniston.",
+    "1. Have nobody playing tonight. dstafford4254 and krunkdd have zero players in Philadelphia, which means neither one can have a bad game. You can't trip on stairs you didn't build. 2. If you do have somebody playing, make sure it's only one. Bill_Buttlicker has DeVonta Smith. Br0phy has Nico Collins. One fella can't let down his teammates if they're all at home.",
+    "3. Stock up on quarterbacks like you're stocking a pond. OneSillyBannana has Dak Prescott, Justin Herbert and Will Howard, and only one's allowed in the lineup. The other two are bait. 4. Start the running back with the smallest number. Tank Bigsby averages 3.73 a game, so ChuckJ10 only needs 3.74 for a career year. That's just managing expectations.",
+    "5. Swap one defense you're not using for a different defense you're not using. Br0phy traded in Green Bay for the Jets. It's like rotating your tires, except the car's parked and you've got three spare cars.",
+    "I'm told Br0phy is storing all three defenses in a shed, and the Seattle one won't let the other two near the heater. Word is the Jets defense has already been traded for a rake. None of this is confirmed, but I did see a rake.",
+    "My lock of the night: Smith and Collins finish with the same score. They're both wide receivers. That's how it works."
    ]
   },
   {
-   "id": "gary-16",
+   "id": "gary-16b",
    "by": "gary",
    "kicker": "By the Numbers",
    "rumor": true,
-   "title": "Connie Lingus: Both underdogs are 1-0 against the favorites by 44.60 points, so the semifinals already happened",
-   "dek": "I ran the regular-season meetings through my model. It printed two final scores and asked for a snack.",
+   "title": "Connie Lingus: Wild Goose Chase will lead by 50 on Friday night, which my model considers a loss",
+   "dek": "I fed Christmas into the spreadsheet. The spreadsheet has asked for the day off.",
    "body": [
-    "The public sees two close games. NjigbaR Please! by 2.5. Wild Goose Chase by 3.5. The public hasn't seen my spreadsheet, and after the last time, the public has asked not to.",
-    "Facts first. Lawrence of a Labia beat NjigbaR Please! by 29.38 in Week 6. Ivefallenandicantgetup beat Wild Goose Chase by 15.22 in Week 10. That's 44.60 combined. The two spreads add up to 6.0. Divide 44.60 by 6.0 and you get 7.43, which means the underdogs are 7.43 times as good as the favorites. I don't make the rules. I do, however, make the spreadsheet.",
-    "Next, bye-week momentum. The two bye teams averaged 107.13 last week, 152.22 and 62.04. The two Wild Card winners averaged 129.15. A lazy analyst says the Wild Card winners are better. But the bye teams have a standard deviation of 45.09, and theirs is only 14.45. More deviation means more standard. The bye teams have three times the standards.",
-    "Finally, Monday night. Kenneth Walker III scored 24.8. Patrick Mahomes and Rashee Rice scored 9.16. All three play for Kansas City, so Kansas City outscored Kansas City by 15.64. The Chiefs still lost, 23-20, to somebody else. My model has flagged this as impossible and moved on.",
-    "I'm told dstafford4254 keeps three championship rings inside a hollowed-out calculator, and that pressing the equals sign just makes it say \"dstafford4254\". I'm also told Br0phy's one-cell spreadsheet has reached three cells and is now legally a database. None of this is confirmed.",
-    "The model's championship: Lawrence of a Labia over Ivefallenandicantgetup, 152.22 to 62.04. I've been told those are last week's scores. I've been told a lot of things."
+    "Let's begin with the truth, so we can leave it behind. By Friday night Wild Goose Chase will have used six starters who average 92.73 combined. Ivefallenandicantgetup will have used two who average 42.31. That's a 50.42-point lead. An amateur would call that good.",
+    "But Br0phy's six work out to 15.46 apiece, and krunkdd's two work out to 21.16 apiece. krunkdd's players are 37% better. If krunkdd had nine of them, that's 190.41 points. krunkdd doesn't have nine of them. That's a roster problem, not a math problem.",
+    "Now the quarterbacks. Bill_Buttlicker's five average 69.96 points a week combined. Ivefallenandicantgetup scored 62.04 as an entire team last week. So the Lawrence of a Labia quarterback room would've won that game by 7.92, and nobody would've had to block. The league only lets you start one, which I've written to the league about.",
+    "I also have a correction on behalf of this website. Yesterday's three-hundredths gap is now nine hundredths, in the other direction. That's a 12-hundredths swing in one day without a game being played. At that rate Lawrence of a Labia will be ahead by 0.57 on Monday. I'd stop playing the games entirely.",
+    "I'm told krunkdd consults a snow globe before every lineup decision, and that the snow globe has Chris Godwin Jr. ranked first because he's the only one who fits inside. I'm also told Cooper Kupp has filed a grievance with the globe. None of this is confirmed.",
+    "The model's final Christmas projection is Ivefallenandicantgetup 190.41, everyone else pending. I showed my work. Nobody asked me to."
    ]
   }
  ],
@@ -1916,11 +1904,11 @@
     "prob": 53,
     "pick": "NjigbaR Please! by 2.5",
     "title": "NjigbaR Please! at Lawrence of a Labia: three rings against zero, and a 2.5-point line",
-    "dek": "247.9 projected points, a trip to the Aniston, and a commissioner with five quarterbacks.",
+    "dek": "247.9 projected points, a trip to the Aniston, and it starts tonight with DeVonta Smith.",
     "body": [
      "The 1 seed is an underdog. Lawrence of a Labia went 10-4 and averaged 122.78; NjigbaR Please! went 9-5 and averaged 125.11, with a 93-61 all-play record to Lawrence of a Labia's 87-67. dstafford4254 has three titles. Bill_Buttlicker has 71 regular-season wins and none.",
-     "The gap is 2.32, no nudge, so it's NjigbaR Please! by 2.5, a 53% favorite. By the season averages of the lineups as set, it's 128.82 to 128.79. Fernando Mendoza instead of Shedeur Sanders would add 5.66 to the short side. Bill_Buttlicker spent $13 on Tommy DeVito instead. The total is 247.9, the highest of Week 16, and Lawrence of a Labia won the Week 6 meeting 140.54 to 111.16.",
-     "Nothing has kicked off. DeVonta Smith goes first on Thursday night and practiced in full Tuesday, per the Texans' injury report. Jaxon Smith-Njigba (25.34 a game) and Kyren Williams face off in Seattle on Christmas night, both of them for NjigbaR Please!. Christian McCaffrey, George Kittle and Travis Kelce share a field in Kansas City on Sunday, and Jameson Williams goes last, on Monday night."
+     "The gap is 2.32, no nudge, so it's NjigbaR Please! by 2.5, a 53% favorite. By the season averages of the lineups as set, in this league's scoring, it's Lawrence of a Labia 129.83, NjigbaR Please! 129.74. Fernando Mendoza instead of Shedeur Sanders would make it 135.50. Trevor Lawrence, who practiced in full Wednesday, per NBC Sports, would make it 137.43. The total is 247.9, the highest of Week 16, and Lawrence of a Labia won the Week 6 meeting 140.54 to 111.16.",
+     "Nothing has kicked off. DeVonta Smith goes first tonight with no injury designation. Kyle Monangai and DJ Moore play on Christmas, and so do Jaxon Smith-Njigba (25.77 a game) and Kyren Williams for NjigbaR Please!, in the same game in Seattle. Christian McCaffrey, George Kittle and Travis Kelce share a field in Kansas City on Sunday, and Jameson Williams goes last, on Monday night."
     ]
    },
    {
@@ -1937,8 +1925,8 @@
     "dek": "216.7 projected points, the lowest on the board, and the lower score keeps going.",
     "body": [
      "MY DAD IS DEAD is 2-12 and averaged 105.24, the worst in the league. Bijan is your daddy is 6-8 and averaged 111.47. Their combined all-play record is 107-201. MY DAD IS DEAD's two wins this year were 127.86 to 106.00 and 129.02 to 92.40, both over Bijan is your daddy.",
-     "The gap is 6.23, so it's Bijan is your daddy by 6.5, a 58% favorite, and yes, the desk knows about the 0-2. No nudge yet. Zach Charbonnet didn't practice Tuesday, per the Seahawks, but Cam Skattebo is close to a straight swap. Bijan Robinson is day-to-day, per SI, and if he sits this line is a joke. The total is 216.7.",
-     "Nothing has kicked off. OneSillyBannana has moved Emanuel Wilson into the lineup, and he's the lead back in Seattle if Charbonnet can't go, per Draft Sharks. Davante Adams is in there too, trying to come back from IR; he was limited Tuesday. Christmas night decides a lot of this."
+     "The gap is 6.23, so it's Bijan is your daddy by 6.5, a 58% favorite, and yes, the desk knows about the 0-2. No nudge yet, but it's close. Bijan Robinson, Deebo Samuel Sr. and Zach Charbonnet all missed practice Wednesday. If all three sit, the best Bijan is your daddy lineup averages 105.08 and the underdog's averages 109.21. The total is 216.7.",
+     "Nothing has kicked off, and neither team plays tonight. Khalil Shakir and Rome Odunze start it on Christmas, and then it's Charbonnet, if he's cleared, against Emanuel Wilson from the same backfield. The Rams ruled out Davante Adams, and OneSillyBannana has him on the bench."
     ]
    },
    {
@@ -1955,8 +1943,8 @@
     "dek": "The second-best offense in the league versus a team that's out of FAAB.",
     "body": [
      "Lead Nagger averaged 127.42, second in the league, and just scored 151.78. Breece'sBurdenDeflowered averaged 112.40 and just won with 110.66. Lead Nagger won the Week 8 meeting 153.28 to 127.28.",
-     "The gap is 15.02, so it's Lead Nagger by 15.5, a 69% favorite and the biggest spread of the week. No nudge. Chase Brown is in \"real doubt,\" per NBC Sports, but Garrett Wilson (13.45 a game) is on the rtmcruise bench and averages more. Josh Jacobs was limited Tuesday, per Yahoo Sports. Joe Burrow was limited too, with no concern about Saturday, per Cincy Jungle. The total is 239.8.",
-     "Nothing has kicked off. The Houston defense opens for Breece'sBurdenDeflowered on Thursday night against Tanner McKee, who starts for Philadelphia, per Yahoo Sports. Pat Bryant and Jonah Coleman start for Lead Nagger on Christmas in Denver."
+     "The gap is 15.02, so it's Lead Nagger by 15.5, a 69% favorite and the biggest spread of the week. No nudge. rtmcruise swapped Chase Brown (ankle) for Garrett Wilson, who averages slightly more. By season average the lineups as set are Lead Nagger 140.09 and Breece'sBurdenDeflowered 115.29. Joe Burrow (ribs) was limited Wednesday, per CBS Sports, and so was Josh Jacobs. The total is 239.8.",
+     "Nothing has kicked off. The Houston defense goes first for Breece'sBurdenDeflowered tonight against Tanner McKee, who starts for Philadelphia, per the Eagles. Josh Jacobs, Luther Burden III and Colston Loveland are in the early game on Christmas, and Pat Bryant and Jonah Coleman start for Lead Nagger in Denver that afternoon."
     ]
    }
   ]
