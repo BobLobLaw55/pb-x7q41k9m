@@ -128,6 +128,9 @@
         if(k==="-") return '<button type="button" class="wg-wide" data-k="back" aria-label="Delete">⌫</button>';
         return '<button type="button" data-k="'+k+'">'+k+'</button>';}).join("")+'</div>';}).join("")+'</div>';
       x.B.innerHTML=h;
+      /* on a phone, bring the whole board and keyboard into view, above the tab bar */
+      try{var top=x.B.getBoundingClientRect().top,tb=document.getElementById("tabbar"),room=window.innerHeight-(tb?tb.getBoundingClientRect().height+12:0);
+        if(top+x.B.offsetHeight>room&&top>0) window.scrollBy(0,Math.min(top-8,top+x.B.offsetHeight-room));}catch(e){}
       var R=[].slice.call(x.B.querySelectorAll(".wg-r")),KB={};
       [].slice.call(x.B.querySelectorAll(".wg-kb button")).forEach(function(b){KB[b.dataset.k]=b;});
       function paint(i,g,sc){var cells=R[i].children;for(var c=0;c<5;c++){var t=cells[c];t.textContent=g[c]||"";
