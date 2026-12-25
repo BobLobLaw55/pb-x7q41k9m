@@ -38,7 +38,8 @@
   var LIST=[
     {k:"tictactoe",t:"Tic Tac Toe",d:"You go first. A child could win this.",art:"<b>X</b><b>O</b><b>X</b>"},
     {k:"connect4",t:"Connect 4",d:"Line up four. You have started worse things on purpose.",art:"<i></i><i class=y></i><i></i><i class=y></i>"},
-    {k:"snake",t:"Snake",d:"Collect ten W's. That's nine more than you're used to.",art:"<s></s><s></s><s></s><b>W</b>"}];
+    {k:"snake",t:"Snake",d:"Collect ten W's. That's nine more than you're used to.",art:"<s></s><s></s><s></s><b>W</b>"},
+    {k:"words",t:"Pigskin Peep Show",d:"Five letters, six peeks. Every word is football. Get in, get out.",art:"<u>B</u><u class=y>L</u><u class=z>I</u><u>T</u><u>Z</u>"}];
   var LOSE=["You lost. Again. It's kind of your thing.","That's another L. Frame it.","Beaten by a web page. Tell your league.","Have you considered a bye week?","Somewhere, OneSillyBannana is nodding.","Your bench would have won that.","Set a better lineup next time."];
   var TIE=["It's a tie. Ties go to the higher seed, and that isn't you.","A tie. The commish wins those. That's not a rule, it's just how it goes.","Tied. The computer advances."];
   var CORR=["Stat correction. One of your discs was reviewed and it's mine now.","That's not four. Sleeper just updated the scoring.","The commissioners vetoed that disc.","Under review... overturned."];
@@ -55,7 +56,7 @@
       say:function(t){document.getElementById("gm-say").textContent=t;},
       end:function(t,tie){this.say(t);if(!tie) losses(true);rec();document.getElementById("gm-new").textContent="Lose again";}};
     document.getElementById("gm-new").onclick=function(){this.textContent="Start over";start(k);var f=k!=="snake"&&B.querySelector("button");if(f) f.focus({preventScroll:true});};
-    ({tictactoe:ttt,connect4:c4,snake:snake})[k](ctx);}
+    ({tictactoe:ttt,connect4:c4,snake:snake,words:words})[k](ctx);}
   function ttt(x){
     var b=[0,0,0,0,0,0,0,0,0],busy=false;x.say("You're X. Go ahead.");
     x.B.innerHTML='<div class="ttt">'+b.map(function(_,i){return '<button type="button" data-i="'+i+'"></button>';}).join("")+'</div>';
@@ -98,6 +99,66 @@
     cv.addEventListener("pointermove",function(e){if(!o) return;var dx=e.clientX-o[0],dy=e.clientY-o[1];if(Math.max(Math.abs(dx),Math.abs(dy))<22) return;go(Math.abs(dx)>Math.abs(dy)?[dx>0?1:-1,0]:[0,dy>0?1:-1]);o=[e.clientX,e.clientY];});
     ["pointerup","pointercancel"].forEach(function(n){cv.addEventListener(n,function(){o=null;});});
     draw();}
+  /* ---- football word game: five letters, six guesses, every answer is football ----
+     Shared code from the league-sites hub (games/wordgame.js); WG holds this site's name and lines.
+     The answer list lives in words.js, built from games/football-words.json. */
+  var WG={"hello": "Guess the football word. Five letters, six peeks. Type or tap.", "daily": "Today's word. Same one for the whole league. New one at midnight Eastern.", "practice": "Practice word. Doesn't count, like your bench.", "back": "Welcome back. The word didn't go anywhere. Neither did your season.", "short": ["Five letters. Count them.", "That's not five. You'd know if you read the rules."], "bad": ["Not a word. Unlike your lineup, it has to be real.", "We checked. That's not a word.", "Made-up words don't score. Ask your projections."], "miss": ["Cold.", "Not even close. Classic.", "Bold guess. Wrong, but bold.", "That one went straight to the bench."], "close": ["Warm. Don't choke.", "Getting close. That's usually when you blow it.", "Almost. Your specialty."], "win": [["First try? Somebody peeked."], ["Two tries. Who are you?"], ["Three tries. A W. Frame it, it won't happen again."], ["Four tries. A win is a win. You'd know, you rarely get one."], ["Five tries. Ugly, but it counts."], ["Last peek. You squeaked it out. Doesn't go on your record."]], "lose": ["Six peeks and nothing.", "Out of tries. Very on brand.", "That's another L."], "reveal": "The word was {w}.", "key": "anal-words"};
+  var WL=null,wAgain=false;
+  function wReady(){var F=root.FootballWords;if(!F) return null;if(!F.ok){var m={};F.allowed.forEach(function(w){m[w]=1;});F.ok=m;}return WL=F;}
+  function wLoad(cb){if(WL||wReady()) return cb(WL);
+    var s=document.createElement("script");s.src="words.js";s.onload=function(){cb(wReady());};s.onerror=function(){cb(null);};document.head.appendChild(s);}
+  function wDay(){try{return new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"}).format(new Date());}catch(e){return new Date().toISOString().slice(0,10);}}
+  function wScore(g,a){var r=[0,0,0,0,0],left={},i;for(i=0;i<5;i++){if(g[i]===a[i]) r[i]=2;else left[a[i]]=(left[a[i]]||0)+1;}
+    for(i=0;i<5;i++) if(!r[i]&&left[g[i]]){r[i]=1;left[g[i]]--;}return r;}
+  function wOrder(list){var a=list.slice(),h=7;for(var i=a.length-1;i>0;i--){h=(h*1103515245+12345)%2147483648;var j=h%(i+1),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function words(x){
+    x.say(WG.hello);
+    wLoad(function(L){if(!x.on()) return;
+      if(!L||!L.ok){x.say("The word list didn't load. Try again in a minute.");return;}
+      var day=wDay(),n=Math.floor((Date.parse(day)-Date.parse("2026-12-25"))/864e5),order=wOrder(L.answers),key=WG.key+"-"+day;
+      var saved=null;try{saved=JSON.parse(localStorage.getItem(key)||"null");}catch(e){}
+      var daily=!(wAgain&&saved&&saved.done);wAgain=false;
+      var ans=daily?order[((n%order.length)+order.length)%order.length]:pick(L.answers);
+      var rows=daily&&saved&&saved.g?saved.g.slice(0,6):[],cur="",done=false,busy=false;
+      var NAMES=["not in the word","in the word, wrong spot","right spot"];
+      var h='<p class="wg-day">'+(daily?WG.daily:WG.practice)+'</p><div class="wg" role="grid" aria-label="Guesses">';
+      for(var r=0;r<6;r++){h+='<div class="wg-r" role="row">';for(var c=0;c<5;c++) h+='<i role="gridcell"></i>';h+='</div>';}
+      h+='</div><div class="wg-kb">'+["qwertyuiop","asdfghjkl","+zxcvbnm-"].map(function(row){return '<div>'+row.split("").map(function(k){
+        if(k==="+") return '<button type="button" class="wg-wide" data-k="enter">Enter</button>';
+        if(k==="-") return '<button type="button" class="wg-wide" data-k="back" aria-label="Delete">⌫</button>';
+        return '<button type="button" data-k="'+k+'">'+k+'</button>';}).join("")+'</div>';}).join("")+'</div>';
+      x.B.innerHTML=h;
+      var R=[].slice.call(x.B.querySelectorAll(".wg-r")),KB={};
+      [].slice.call(x.B.querySelectorAll(".wg-kb button")).forEach(function(b){KB[b.dataset.k]=b;});
+      function paint(i,g,sc){var cells=R[i].children;for(var c=0;c<5;c++){var t=cells[c];t.textContent=g[c]||"";
+          t.className=sc?["x","n","h"][sc[c]]:(g[c]?"f":"");t.setAttribute("aria-label",g[c]?g[c].toUpperCase()+(sc?", "+NAMES[sc[c]]:""):"empty");
+          if(sc){var kb=KB[g[c]];if(kb){var was=+(kb.dataset.s||-1);if(sc[c]>was){kb.dataset.s=sc[c];kb.className=["x","n","h"][sc[c]];}}}}}
+      function save(){if(!daily) return;try{localStorage.setItem(key,JSON.stringify({g:rows,done:done}));}catch(e){}}
+      function finish(win,replay){done=true;save();var again=document.getElementById("gm-new");
+        if(win){var m=pick(WG.win[Math.min(rows.length,6)-1]||WG.win[5]);if(replay) x.say(m);else x.end(m,true);}
+        else{var m2=pick(WG.lose)+" "+WG.reveal.replace("{w}",ans.toUpperCase());if(replay) x.say(m2);else x.end(m2);}
+        again.textContent="Practice word";again.onclick=function(){wAgain=true;this.textContent="Start over";start("words");};}
+      rows.forEach(function(g,i){paint(i,g,wScore(g,ans));});
+      if(rows.length&&rows[rows.length-1]===ans) finish(true,true);else if(rows.length>=6) finish(false,true);
+      else if(rows.length) x.say(WG.back);
+      else x.say(WG.hello);
+      function bump(msg){x.say(msg);var row=R[rows.length];row.classList.remove("no");void row.offsetWidth;row.classList.add("no");}
+      function press(k){if(done||busy||!x.on()) return;
+        if(k==="back"){cur=cur.slice(0,-1);paint(rows.length,cur);return;}
+        if(k==="enter"){if(cur.length<5) return bump(pick(WG.short));
+          if(!L.ok[cur]) return bump(pick(WG.bad));
+          rows.push(cur);var sc=wScore(cur,ans);paint(rows.length-1,cur,sc);var g=cur;cur="";save();
+          if(g===ans) return finish(true);if(rows.length>=6) return finish(false);
+          x.say(pick(sc.reduce(function(a,b){return a+b;},0)>=6?WG.close:WG.miss));return;}
+        if(/^[a-z]$/.test(k)&&cur.length<5){cur+=k;paint(rows.length,cur);}}
+      x.B.querySelector(".wg-kb").addEventListener("click",function(e){var b=e.target.closest("button");if(b){press(b.dataset.k);}});
+      function onKey(e){if(!x.on()){document.removeEventListener("keydown",onKey);return;}
+        if(e.metaKey||e.ctrlKey||e.altKey) return;var t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA")) return;
+        var k=e.key==="Enter"?"enter":e.key==="Backspace"?"back":(e.key||"").toLowerCase();
+        if(k==="enter"||k==="back"||/^[a-z]$/.test(k)){if(k==="enter"&&t&&t.tagName==="BUTTON"&&!t.closest(".wg-kb")) return;e.preventDefault();press(k);}}
+      document.addEventListener("keydown",onKey);
+    });}
+  /* ---- end football word game ---- */
   root.ANGames={page:page,start:start,rec:rec,stop:function(){run++;},
     tease:function(){return '<a class="gm-tease" href="#games"><span><b>Bored of losing?</b> Win some of these easy games.</span><em>Play</em></a>';}};
 })(typeof window==="undefined"?globalThis:window);
