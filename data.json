@@ -1,124 +1,134 @@
 {
- "updated": "Monday, Dec 28, 2026 · 7:30 AM ET",
- "week": 16,
+ "updated": "Tuesday, Dec 29, 2026 · 7:30 AM ET",
+ "week": 17,
  "ticker": [
   [
    "NjigbaR Please!",
-   "143.60",
-   "Stroud of Turin",
-   "107.88"
+   "149.34",
+   "Lawrence of a Labia",
+   "104.24"
   ],
   [
    "Wild Goose Chase",
-   "114.70",
+   "117.76",
+   "Ivefallenandicantgetup",
+   "99.64"
+  ],
+  [
    "Llamageddon",
-   "108.68"
+   "117.24",
+   "Stroud of Turin",
+   "105.16"
   ],
   [
    "Lead Nagger",
-   "151.78",
-   "Achane in the Membrane",
-   "118.16"
+   "157.28",
+   "Breece'sBurdenDeflowered",
+   "90.00"
   ],
   [
-   "Breece'sBurdenDeflowered",
-   "110.66",
+   "Achane in the Membrane",
+   "119.94",
+   "Nothing to see here",
+   "109.10"
+  ],
+  [
+   "MY DAD IS DEAD",
+   "98.28",
    "Bijan is your daddy",
-   "107.38"
+   "85.62"
   ]
  ],
  "wire": [
   {
-   "t": "Dec 27: CeeDee Lamb suffered a concussion late in the 30-24 loss to Jacksonville and is in the protocol, per Bleacher Report. He scored 11.2 for Wild Goose Chase, which plays for the Aniston next week. His Week 17 status is unknown.",
-   "src": "Bleacher Report",
-   "url": "https://bleacherreport.com/articles/25549706-ceedee-lamb-injured-latest-updates-cowboys-wr-enters-concussion-protocol-after-jaguars-loss"
-  },
-  {
-   "t": "Dec 27: Amon-Ra St. Brown (broken rib) is a game-time decision tonight against the Giants, per CBS Sports. He's the last starter Stroud of Turin has left, down 27.48.",
-   "src": "CBS Sports",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/"
-  },
-  {
-   "t": "Dec 28: Kyle Monangai has a sprained left MCL and probably won't play in Week 17, per Yahoo Sports. He's on the Lawrence of a Labia bench. D'Andre Swift, who starts for Wild Goose Chase, should get the work.",
+   "t": "Dec 28: CeeDee Lamb is still in the concussion protocol and his Week 17 status won't be known for a few days, per Yahoo Sports. Dallas is 5-10 and hosts the Giants on Sunday. He starts for Wild Goose Chase, which plays for the Aniston this week.",
    "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-17-ppr-115405061.html"
+   "url": "https://sports.yahoo.com/nfl/articles/ceedee-lamb-injury-latest-news-132641542.html"
   },
   {
-   "t": "Dec 27: Kansas City beat San Francisco 20-9, and Brock Purdy threw two interceptions and lost a fumble, per NBC Sports Bay Area. Purdy scored 2.64 for Llamageddon. Christian McCaffrey, George Kittle and the San Francisco defense scored 18.4 combined for Lawrence of a Labia.",
-   "src": "NBC Sports Bay Area",
-   "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-kansas-city-chiefs-2/1990297/"
-  },
-  {
-   "t": "Dec 28: Josh Allen could get a rest day in Week 17 if Buffalo locks up the AFC's No. 1 seed first, per Yahoo Sports. He's the Ivefallenandicantgetup quarterback, with a third-place game coming.",
+   "t": "Dec 29: Jahmyr Gibbs left late in Monday's 17-10 win over the Giants with a bone bruise on his hip, per Yahoo Sports. He'd already scored twice and had 24.4 for Achane in the Membrane. Dan Campbell said \"we'll see where he's at,\" and Detroit plays Chicago for the NFC North on Sunday.",
    "src": "Yahoo Sports",
-   "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-17-ppr-115405061.html"
+   "url": "https://sports.yahoo.com/nfl/breaking-news/article/jahmyr-gibbs-dealing-with-bone-contusion-following-the-lions-17-10-win-over-the-giants-on-mnf-054737988.html"
   },
   {
-   "t": "Dec 27: Denzel Ward returned a Derrick Henry fumble for the tying touchdown in Baltimore's 23-20 overtime win over Cleveland, per NFL.com. The Cleveland defense scored 19.0 for NjigbaR Please!. Henry scored 0.4 on the Ivefallenandicantgetup bench.",
-   "src": "NFL.com",
-   "url": "https://www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games"
+   "t": "Dec 29: Buffalo clinches the AFC's No. 1 seed if Jacksonville loses or ties against Washington on Saturday, a day before the Bills play, per Sports Illustrated. A win or tie in Miami does it too. Josh Allen, James Cook III and Dalton Kincaid are on Ivefallenandicantgetup; DJ Moore is on Lawrence of a Labia.",
+   "src": "Sports Illustrated",
+   "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
   },
   {
-   "t": "Dec 27: Geno Smith left the Jets' 34-0 win over New England with an MCL injury, per NFL.com. He's on the Lead Nagger bench. Garrett Wilson still caught seven for 126 and a touchdown, 25.6 for Breece'sBurdenDeflowered.",
-   "src": "NFL.com",
-   "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-16-games-2026"
+   "t": "Dec 26: Anthony Richardson Sr. stays the starter for Sunday in Cleveland after a five-turnover game, per Colts.com. He was cleared to return from a left elbow hit on Saturday. NjigbaR Please! has him, and also has the Cleveland defense.",
+   "src": "Colts.com",
+   "url": "https://www.colts.com/news/colts-sticking-with-anthony-richardson-sr-as-starting-quarterback-who-aims-to-bounce-back-after-terrible-performance-in-week-16-loss-to-bengals"
   },
   {
-   "t": "Dec 27: Bucky Irving was out again, and reports suggest he won't return this season, per PFF. ChuckJ10 has him on IR for Nothing to see here.",
-   "src": "PFF",
-   "url": "https://www.pff.com/news/fantasy-football-nfl-week-16-recap-2026"
+   "t": "Dec 25: Kyren Williams has had six carries or fewer in four straight games, per RotoWire. He had four for 14 yards against Seattle and got to 10.6 on six catches for NjigbaR Please!.",
+   "src": "RotoWire",
+   "url": "https://www.rotowire.com/football/headlines/kyren-williams-news-modest-role-again-in-week-16-655270"
+  },
+  {
+   "t": "Dec 28: Chase Brown (ankle) is questionable for Thursday but would've been a full participant Monday, and Samaje Perine is limited with a new knee injury, per Yahoo Sports. Brown is on Breece'sBurdenDeflowered. Perine just scored 31.6 for Nothing to see here, which has a Shit Bowl to play.",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-estimated-first-injury-report-010332391.html"
+  },
+  {
+   "t": "Dec 28: Atlanta's coach doesn't know yet whether Bijan Robinson (knee) or Drake London (concussion) will play Sunday, per Yahoo Sports. The Falcons are 4-11. Robinson is on Bijan is your daddy, which also has a Shit Bowl to play.",
+   "src": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-injury-impact-bijan-145721571.html"
+  },
+  {
+   "t": "Dec 27: Audric Estime out-carried Travis Etienne Jr. 15-14 and scored twice for the second straight game, per NBC Sports. He scored 23.7 on the NjigbaR Please! bench and gets Atlanta on Sunday.",
+   "src": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/estime-scores-twice-in-w16-spike-no-one-asked-for"
   }
  ],
  "stories": [
   {
+   "id": "recap16",
+   "kicker": "Week 16 Recap",
+   "title": "NjigbaR Please! and Wild Goose Chase play for the Aniston, both top seeds are out, and the Shit Bowl is ChuckJ10 against FatMikeR",
+   "dek": "NjigbaR Please! 149.34, Lawrence of a Labia 104.24. Lead Nagger had the best score of the week and it was worth seventh place.",
+   "body": [
+    "It's official. NjigbaR Please! beat Lawrence of a Labia 149.34 to 104.24. Jameson Williams needed 61.11 on Monday night and scored 16.0, so the commissioner got to lose by 45.10 instead of 61.10. That's a moral victory if you have no morals. Wild Goose Chase beat Ivefallenandicantgetup 117.76 to 99.64. Two teams went 10-4 this year, both got a bye, and both are playing for third.",
+    "Fifth place was the good one. Llamageddon beat Stroud of Turin 117.24 to 105.16. RedDevil904 needed 27.49 from Amon-Ra St. Brown and got 15.4. He also had Omar Cooper Jr.'s 16.2 on the bench while Parker Washington scored 1.4 in the lineup. Swap those two and it's 119.96, and Stroud of Turin wins by 2.72. The highest-scoring team of the regular season went 0-2 in the playoffs and did the last part to itself.",
+    "Then the toilet. Achane in the Membrane came from 6.96 down to beat Nothing to see here 119.94 to 109.10, because Jahmyr Gibbs scored 24.4 and Malik Nabers scored 6.6. MY DAD IS DEAD beat Bijan is your daddy 98.28 to 85.62. FatMikeR needed 22.47 from Cam Skattebo and Sam LaPorta and got 9.8. Lower scores move on down there, so it's Nothing to see here against Bijan is your daddy in the Shit Bowl, loser finishes last.",
+    "Best score of the week? Lead Nagger, 157.28 to 90.00 over Breece'sBurdenDeflowered, with Isaiah Likely adding 23.6 on Monday for a team that was already up 43.68. That's 309.06 in two playoff weeks, the most of anybody, for seventh place. Pudge247 built a Ferrari and drove it into a pond in November."
+   ]
+  },
+  {
    "id": "aniston17",
    "kicker": "The Aniston",
-   "title": "The Aniston is set: NjigbaR Please! against Wild Goose Chase, a three-time champ against a guy who went 5-9 last year",
-   "dek": "NjigbaR Please! 149.34, Lawrence of a Labia 88.24. Wild Goose Chase 117.76, Ivefallenandicantgetup 99.64. The 1 seed and the 2 seed can go play each other for third.",
+   "title": "The Aniston is a pick'em, and Br0phy gets three guys on Monday night",
+   "dek": "125.28 a game against 125.11. dstafford4254 will be done by Sunday night. Br0phy won't.",
    "body": [
-    "Technically one semifinal isn't over. Jameson Williams plays tonight for Lawrence of a Labia and needs 61.11 points. His season high is 31.5. So if he has the best game of his life, and then has it again, the commissioner loses by a hair. We're calling it.",
-    "dstafford4254 got 95.12 on Sunday from six starters who average 77.18. Ashton Jeanty scored 25.7, Tetairoa McMillan 21.7 and the Cleveland defense 19.0, with seven sacks and a fumble it ran back for a touchdown. NjigbaR Please! put up 149.34, the high score of the week so far, with 23.7 from Audric Estime and 18.9 from Denzel Boston on the bench. Br0phy did it uglier. CeeDee Lamb scored 11.2, about half his average, and it didn't matter, because krunkdd needed a miracle in Dallas and got 33.0 points out of three guys.",
-    "Now the final. Season scoring is Wild Goose Chase 125.28 and NjigbaR Please! 125.11. That's 0.17 a game. The line opens at a pick'em because there's no honest way to call it anything else. NjigbaR Please! won the only meeting, 127.44 to 107.06 in Week 8, and has averaged 153.74 over its last three games. Wild Goose Chase has averaged 120.48 over the same three and won all of them anyway. It's won six in a row and hasn't lost since Week 10.",
-    "dstafford4254 already has three rings, all in a row, 2021 through 2023. Br0phy is in year two and had never made the playoffs before this month. One thing to watch all week: Lamb is in the concussion protocol, per Bleacher Report, and Dallas is 5-10 with nothing to play for. Antonio Williams scored 21.3 on the Wild Goose Chase bench this week. He may want to stretch."
+    "Wild Goose Chase averaged 125.28 this season and NjigbaR Please! averaged 125.11. That's 0.17 a game, so the line is a pick'em and it isn't moving until somebody tells us about CeeDee Lamb. He's in the concussion protocol, and Yahoo Sports says his status won't be known for a few days. He's averaged 19.41 in eight starts for Br0phy. If he sits, Antonio Williams scored 21.3 on that bench last week and plays Saturday in Jacksonville.",
+    "The schedule is where it gets mean. dstafford4254 doesn't have a single player on Monday. Br0phy has Jordan Love, Christian Watson and Nico Collins in the Houston-Green Bay game, and they've averaged 51.66 between them as Wild Goose Chase starters. So dstafford4254 can be up 40 on Sunday night and spend all day Monday sweating through a shirt.",
+    "NjigbaR Please! has four of last week's nine starters in one game, Indianapolis at Cleveland: Anthony Richardson Sr. on one side, and KC Concepcion Jr., Harold Fannin Jr. and the Cleveland defense on the other. If Richardson throws four picks again, dstafford4254 gets paid and robbed on the same play. Jaxon Smith-Njigba and Tetairoa McMillan play each other too, and Br0phy has the Seattle defense in that one.",
+    "dstafford4254 has three rings, won the Week 8 meeting 127.44 to 107.06, and has averaged 153.74 over the last three weeks. Br0phy went 5-9 last year, has averaged 120.48 over the same three, and has won six in a row anyway. The first one is supposed to matter more. Go tell that to krunkdd."
    ]
   },
   {
-   "id": "labia16",
-   "kicker": "Semifinal One",
-   "title": "Bill_Buttlicker has 71 wins, no rings, and a very long offseason to think about 4:25 PM",
-   "dek": "Three 49ers, one kickoff, 18.4 points. They average 46.15. The 1 seed went out like a fart in a car.",
+   "id": "shitbowl17",
+   "kicker": "The Shit Bowl",
+   "title": "The Shit Bowl: a guy with $4 against a guy who never spent a dollar",
+   "dek": "Nothing to see here against Bijan is your daddy. ChuckJ10 has already beaten FatMikeR twice, and he's done this before.",
    "body": [
-    "This desk told the commissioner to stay off his phone until 4:30. He should've thrown it in a lake. Once the 1:00 games were in, NjigbaR Please! had 111.64 against the 35.70 Lawrence of a Labia carried over from Saturday. Down 75.94 before you count a single one of his Sunday guys.",
-    "Pollard did his job: 20.5. Then came the building with all the money in it. Christian McCaffrey scored 9.7, George Kittle 4.7 and the San Francisco defense 4.0 in a 20-9 loss to Kansas City. That's 18.4 from three starters who average 46.15 together. McCaffrey played 89.3% of the snaps, per PFF, so he had every chance. Trevor Lawrence added 13.64 Sunday night, by which point it was decoration.",
-    "Could he have fixed it? No. The best Lawrence of a Labia lineup so far is 106.54, which loses by 42.80. There's no bench call to cry about, no waiver claim, no kicker to blame. He just got his ass kicked by a better team, which is somehow worse.",
-    "So that's 10-4, the 1 seed, a bye week in which Lawrence of a Labia scored a league-high 152.22 for nothing, and then 88.24 when it counted. Bill_Buttlicker leads this league all time with 71 regular-season wins and has won it exactly zero times since the records start in 2019. Next up is third place against Ivefallenandicantgetup, the 2 seed, which beat him 101.76 to 93.28 in Week 9. Both top seeds, playing for a participation ribbon."
+    "Nothing to see here went 4-10, scored 109.53 a game, and got here by losing to Achane in the Membrane by 10.84. Put Ollie Gordon II (15.8) in the FLEX over Brian Robinson Jr. (5.2) and it's 119.70 against 119.94, a loss by 0.24, which would've been funnier. Eli Raridon scored 0.0 at tight end. ChuckJ10 won something called the Shit Bowl in 2022 and named his team after it, so the man has pedigree.",
+    "Bijan is your daddy went 6-8 and just scored 85.62, the lowest score of Week 16. FatMikeR led MY DAD IS DEAD by 38.72 on Sunday morning and lost by 12.66. Mack Hollins scored 0.0 and Stefon Diggs 1.7. The best possible lineup was 90.64, which also loses. That isn't a coaching problem. That's a groceries problem.",
+    "Here's the part we can't get over. FatMikeR still has all $200 of his FAAB. Every dollar. The whole season. ChuckJ10 has $4. Waivers run early Wednesday, it's the last run that matters, and one of these two could outbid God. If FatMikeR finishes last with $200 in his pocket, we're framing the receipt.",
+    "The line is Bijan is your daddy by 1.5 on season scoring, 111.47 to 109.53, but Nothing to see here won both meetings, 143.06 to 132.26 in Week 1 and 160.96 to 130.50 in Week 12. Bijan Robinson (knee) missed last week and Atlanta doesn't know yet if he'll play, per Yahoo Sports. ChuckJ10's Samaje Perine scored 31.6 and is now limited with a knee injury, with Chase Brown on his way back Thursday."
    ]
   },
   {
-   "id": "mnf16",
-   "kicker": "Monday Night",
-   "title": "Giants-Lions decides who plays in the Shit Bowl, and three games are still live",
-   "dek": "Cam Skattebo and Sam LaPorta need 22.47 between them. They average 21.10. FatMikeR, how's your stomach?",
-   "body": [
-    "MY DAD IS DEAD 98.28, Bijan is your daddy 75.82. OneSillyBannana is done, and FatMikeR has Cam Skattebo (11.34 a game) and Sam LaPorta (9.76) tonight. They need 22.47 to pull ahead and they average 21.10, so it's as close to a coin flip as this week has. Mack Hollins and his 0.0 are why. If it holds, MY DAD IS DEAD is 3-0 against Bijan is your daddy this year and 0-12 against everybody else.",
-    "Nothing to see here 102.50, Achane in the Membrane 95.54. MakeItRains has Jahmyr Gibbs, who averages 29.62. ChuckJ10 has Malik Nabers, who averages 14.79. Averages finish it Achane in the Membrane 125.16 to 117.29. Caleb Douglas caught eight for 180 yards and scored 26.0 for ChuckJ10, who also started Eli Raridon at tight end and got 0.0 back. Whoever finishes lower in each of these two games goes to the Shit Bowl next week.",
-    "Llamageddon 117.24, Stroud of Turin 89.76, for fifth place. RedDevil904 needs 27.49 from Amon-Ra St. Brown, who has a broken rib and is a game-time decision, per CBS Sports. He's topped that twice in 14 games. RedDevil904 left Omar Cooper Jr.'s 16.2 on the bench and started Parker Washington's 1.4; swap those and it's a 12.69-point ask instead. Every other healthy body on that bench has already played, so if St. Brown sits, the only fix is a Lion or a Giant off the free agent pile.",
-    "And one that's done. Lead Nagger 133.68, Breece'sBurdenDeflowered 90.00, with Isaiah Likely still to play for the side that's winning. George Pickens caught 10 for 93 and two touchdowns and scored 31.3. rtmcruise got 25.6 from Garrett Wilson and 20.0 from Braelon Allen and lost by a mile anyway."
-   ]
-  },
-  {
-   "id": "wire16m",
+   "id": "wire17",
    "kicker": "Waiver Wire",
-   "title": "Waivers: nobody made a move on Sunday, so we graded everything you idiots did last week",
-   "dek": "Two of the three best pickups of Week 16 never left Br0phy's bench. Plus every claim, every add and the FAAB scoreboard.",
+   "title": "Waivers: the last run of the year is tonight, and the two hottest pickups are already on the finalists' benches",
+   "dek": "No moves Sunday or Monday. Here's every claim and add from Week 16, what it scored, and who still has money.",
    "body": [
-    "Sunday (Dec 27): no claims, no free agents, no drops. The last move of the week is still dcrabb adding Jahan Dotson at 7:59 PM on Saturday.",
-    "The graded list, claims first (all from Wednesday's 3 AM run). ChuckJ10, Brian Robinson Jr., $15, no drop: 5.2, started. Bill_Buttlicker, Tommy DeVito, $13, no drop: cut on Saturday for Chig Okonkwo. Br0phy, the Baltimore defense, $10, dropped Tucker Kraft: 10.0, benched. Bill_Buttlicker, Tre Tucker, $6, no drop: 1.8, benched. ChuckJ10, Eli Raridon, $2, no drop: 0.0, started. MakeItRains, the Chargers defense, $1, dropped Jacksonville: 11.0, started, best dollar anybody spent. OneSillyBannana, Gunnar Helm, $0, dropped Treylon Burks: 1.7, started, and worth every penny. Failed: ChuckJ10's $5 on Tre Tucker and $2 on Gunnar Helm.",
-    "Free agents, Saturday (Dec 26). ChuckJ10 added Seth McGowan, no drop, then dropped him for Isaac TeSlaa, who plays tonight from the bench. RedDevil904 added Mason Taylor, dropped the Pittsburgh defense: 3.5, started. Bill_Buttlicker added Chig Okonkwo, dropped DeVito: 4.6, benched. dcrabb added Jahan Dotson, no drop: 12.7, started.",
-    "Free agents, Thursday and Friday. krunkdd added Xavier Restrepo, dropped Jalen McMillan: 7.0, started. OneSillyBannana added Joe Mixon, dropped Will Howard: 2.7, benched. Drops with no add: Shedeur Sanders (Bill_Buttlicker) and the New England defense (OneSillyBannana), two days before the Jets hung 34 on it. Credit where it's due.",
-    "Free agents, Wednesday (Dec 23). Br0phy added Antonio Williams, dropped Xavier Worthy: 21.3, benched. Br0phy added the Jets defense, dropped Green Bay: 20.0, benched. rtmcruise added Jordyn Tyson, dropped Tank Dell: 14.6, benched. rtmcruise added Lamar Jackson (on IR), dropped Jonathon Brooks. OneSillyBannana added the New England defense and Will Howard, no drops. Drops with no add: Matthew Stafford (rtmcruise), AJ Barner (ChuckJ10), the Philadelphia defense and Chig Okonkwo (OneSillyBannana).",
-    "Week 15, before that run. Claims: Bill_Buttlicker got Drake Maye for $0, dropped Keon Coleman; RedDevil904 got Justice Hill for $0, dropped Isiah Pacheco. Hill just scored 17.3, so that's the steal of the month. Free agents: dcrabb added Quentin Johnston, dropped Salvon Ahmed. FatMikeR added Washington's defense, dropped Detroit's. krunkdd added Baltimore's defense for Las Vegas's, the Cincinnati defense for Justice Hill, and Jacoby Brissett for Baltimore. Pudge247 added Tommy Tremble, Geno Smith and Sam Darnold; dropped Eli Raridon, Sione Vaki and the Chicago defense. OneSillyBannana added Justin Herbert, dropped Joe Milton. RedDevil904 added Baker Mayfield, dropped Dalton Schultz. ChuckJ10 dropped Chris Rodriguez Jr. and Ted Hurst III.",
-    "FAAB spent this season, per Sleeper: Breece'sBurdenDeflowered $200, NjigbaR Please! $200, Stroud of Turin $200, MY DAD IS DEAD $200, Nothing to see here $196, Lead Nagger $185, Achane in the Membrane $120, Ivefallenandicantgetup $100, Wild Goose Chase $73, Llamageddon $36, Lawrence of a Labia $28, Bijan is your daddy $0. That's $1,538 league-wide. For the Aniston, Br0phy has $127 left and dstafford4254 has nothing."
+    "Week 17 so far: no claims, no free agents, no drops. The run goes early Wednesday. The Big Lead has Antonio Williams and Audric Estime as the top two adds in the country this week. Br0phy already has Williams, dstafford4254 already has Estime, and they scored 21.3 and 23.7 on the bench. Somewhere there's a league where that matters.",
+    "Week 16 claims, all from the Dec 23 run. ChuckJ10: Brian Robinson Jr., $15, no drop. Scored 5.2, started. Bill_Buttlicker: Tommy DeVito, $13, no drop. Cut three days later. Br0phy: the Baltimore defense, $10, dropped Tucker Kraft. 10.0, benched. Bill_Buttlicker: Tre Tucker, $6, no drop. 1.8, benched. ChuckJ10: Eli Raridon, $2, no drop. 0.0, started. MakeItRains: the Chargers defense, $1, dropped Jacksonville's. 11.0, started. OneSillyBannana: Gunnar Helm, $0, dropped Treylon Burks. 1.7, started. Failed: ChuckJ10's $5 on Tre Tucker and $2 on Gunnar Helm.",
+    "Week 16 free agents, Wednesday. Br0phy: Antonio Williams, dropped Xavier Worthy. 21.3, benched. Br0phy: the Jets defense, dropped Green Bay's. 20.0, benched. rtmcruise: Jordyn Tyson, dropped Tank Dell. 14.6, benched. rtmcruise: Lamar Jackson (IR), dropped Jonathon Brooks. OneSillyBannana: the New England defense, no drop, cut Friday. OneSillyBannana: Will Howard, no drop, cut Friday.",
+    "Week 16 free agents, Thursday through Saturday. krunkdd: Xavier Restrepo, dropped Jalen McMillan. 7.0, started. OneSillyBannana: Joe Mixon, dropped Will Howard. 2.7, benched. ChuckJ10: Seth McGowan, no drop, cut the same day. ChuckJ10: Isaac TeSlaa, dropped McGowan. 0.0, benched. RedDevil904: Mason Taylor, dropped the Pittsburgh defense. 3.5, started. Bill_Buttlicker: Chig Okonkwo, dropped DeVito. 4.6, benched. dcrabb: Jahan Dotson, no drop. 12.7, started, and fifth place by 12.08. Take a bow.",
+    "FAAB spent this season, per Sleeper: Breece'sBurdenDeflowered $200, NjigbaR Please! $200, Stroud of Turin $200, MY DAD IS DEAD $200, Nothing to see here $196, Lead Nagger $185, Achane in the Membrane $120, Ivefallenandicantgetup $100, Wild Goose Chase $73, Llamageddon $36, Lawrence of a Labia $28, Bijan is your daddy $0. That's $1,538 league-wide. Of the teams still playing, FatMikeR has $200 left, Bill_Buttlicker $172, Br0phy $127, krunkdd $100, MakeItRains $80, ChuckJ10 $4, and dstafford4254 and OneSillyBannana have nothing."
    ]
   }
  ],
@@ -323,127 +333,133 @@
     "blowout": "NjigbaR Please! 143.60 over Stroud of Turin 107.88 (+35.72)",
     "beat": "Llamageddon loses the Wild Card game to Wild Goose Chase by 6.02 with Elic Ayomanor (19.0) on the bench behind Keenan Allen (3.3); the best possible lineup was 139.38. Achane in the Membrane scores 118.16, the most by any loser, and falls to Lead Nagger when Patrick Mahomes scores 6.46 on Monday night.",
     "bed": "Bijan is your daddy, 107.38, the lowest score of any team that played a game, with Bo Nix (21.04) and Cam Skattebo (19.2) on the bench. The best possible lineup was 132.94, which would have beaten Breece'sBurdenDeflowered."
+   },
+   {
+    "w": 16,
+    "blowout": "Lead Nagger 157.28 over Breece'sBurdenDeflowered 90.00 (+67.28)",
+    "beat": "Ivefallenandicantgetup loses the semifinal 117.76 to 99.64 with Dalton Kincaid (18.1) and Chris Godwin Jr. (8.8) on the bench behind Hunter Henry (3.7) and Cooper Kupp (2.2); the best possible lineup was 120.64, which wins. Stroud of Turin loses fifth place by 12.08 with Omar Cooper Jr. (16.2) on the bench behind Parker Washington (1.4), a 14.80-point swap. Nothing to see here scores 109.10, the most by any loser.",
+    "bed": "Bijan is your daddy, 85.62, with Mack Hollins (0.0), Stefon Diggs (1.7), Trey McBride (4.2) and Cam Skattebo (4.3) in the lineup. The best possible lineup was 90.64, which still loses."
    }
   ],
   "feature": {
-   "title": "Week 15: NjigbaR Please! ends the best offense in the league, Llamageddon loses by one lineup call, and Kenneth Walker III closes it out on Monday night",
+   "title": "Week 16: both top seeds go down, Stroud of Turin benches fifth place, and Monday night fills out the Shit Bowl",
    "body": [
-    "Wild Card weekend sent home the 5 and 6 seeds. NjigbaR Please! beat Stroud of Turin 143.60 to 107.88 behind Tetairoa McMillan's 35.1 and Ashton Jeanty's 22.5. RedDevil904 got 27.1 from Ja'Marr Chase and 26.0 from Chuba Hubbard and 54.78 from the other seven starters. Baker Mayfield scored 3.88. Amon-Ra St. Brown was ruled out with a rib injury, per NFL.com, after 6.4. The best possible Stroud of Turin lineup was 114.70, so this one was lost no matter who touched it.",
-    "Wild Goose Chase beat Llamageddon 114.70 to 108.68. Jordan Love scored 27.3, Christian Watson 17.6 and D'Andre Swift 16.5, with Bryce Young's 31.5 on the bench. Llamageddon had Brock Purdy's 23.58, Sean Tucker's 21.3 and Brock Bowers's 20.0, and a best possible lineup of 139.38. dcrabb left 30.70 points on the bench and lost by 6.02, the most expensive bench of the week.",
-    "In the losers bracket, Lead Nagger beat Achane in the Membrane 151.78 to 118.16. Kenneth Walker III's 24.8 on Monday night was more than twice what Patrick Mahomes, Rashee Rice and the bus they rode in on produced (9.16 between the two of them). Breece'sBurdenDeflowered beat Bijan is your daddy 110.66 to 107.38, decided by Bo Nix's 21.04 and Cam Skattebo's 19.2 sitting down.",
-    "The byes: Lawrence of a Labia scored 152.22, the week's high, and Ivefallenandicantgetup 62.04. In the losers bracket, MY DAD IS DEAD scored 108.30 and Nothing to see here scored 0.0 with 154.58 on the bench. None of it counted. Favorites went 3-1 straight up and 2-2 against the spread; Wild Goose Chase was laying 10.5 and won by 6.02.",
-    "Next: NjigbaR Please! at the 1 seed, Lawrence of a Labia, and Wild Goose Chase at the 2 seed, Ivefallenandicantgetup. The first kickoff is Thursday night."
+    "NjigbaR Please! beat Lawrence of a Labia 149.34 to 104.24. Jaxon Smith-Njigba scored 27.2, Ashton Jeanty 25.7, Tetairoa McMillan 21.7 and the Cleveland defense 19.0, and Anthony Richardson Sr.'s five turnovers didn't matter. Tony Pollard scored 20.5 and Jameson Williams 16.0 for the 1 seed. Christian McCaffrey, George Kittle and the San Francisco defense scored 18.4 combined. The best possible Lawrence of a Labia lineup was 115.14, so Bill_Buttlicker can sleep fine.",
+    "krunkdd can't. Wild Goose Chase beat Ivefallenandicantgetup 117.76 to 99.64, and the best possible Ivefallenandicantgetup lineup was 120.64. D'Andre Swift scored 22.0 and Tyler Warren 21.3 for Wild Goose Chase, which left 29.00 on its own bench, the most in the league, and moved on anyway.",
+    "Llamageddon took fifth from Stroud of Turin, 117.24 to 105.16, with 21.9 from Sean Tucker, 19.0 from Brock Bowers and 2.64 from Brock Purdy. Lead Nagger took seventh from Breece'sBurdenDeflowered, 157.28 to 90.00, the high score and the biggest margin of the week. George Pickens scored 31.3, Pat Bryant 27.1 and Isaiah Likely 23.6.",
+    "Monday night settled the bottom. Jahmyr Gibbs scored 24.4 and Achane in the Membrane passed Nothing to see here, 119.94 to 109.10. Cam Skattebo (4.3) and Sam LaPorta (5.5) came up 12.67 short of what they needed, and MY DAD IS DEAD beat Bijan is your daddy 98.28 to 85.62. That's 3-0 for MY DAD IS DEAD against Bijan is your daddy this season and 0-12 against everybody else.",
+    "Favorites went 4-2 straight up and 3-3 against the spread. Achane in the Membrane won by 10.84 laying 14.5. Next: NjigbaR Please! against Wild Goose Chase for the Aniston, Lawrence of a Labia against Ivefallenandicantgetup for third, Achane in the Membrane against MY DAD IS DEAD for ninth, and Nothing to see here against Bijan is your daddy in the Shit Bowl."
    ]
   }
  },
  "rankings": [
   {
    "rk": 1,
-   "prev": 2,
+   "prev": 1,
    "team": "NjigbaR Please!",
    "own": "dstafford4254",
    "rec": "9-5",
    "ap": "93-61",
-   "take": "149.34, the high score of the week so far, and 153.74 a game over the last three. A quarterback with five turnovers didn't slow it down. Going for ring number four."
+   "take": "149.34 and a 45.10-point win over the 1 seed. 153.74 a game over the last three. Audric Estime has scored four touchdowns in two games and can't get off this bench."
   },
   {
    "rk": 2,
-   "prev": 1,
+   "prev": 2,
    "team": "Wild Goose Chase",
    "own": "Br0phy",
    "rec": "9-5",
    "ap": "86-68",
-   "take": "Six straight wins and a spot in the Aniston, on 117.76 with 41.3 of Antonio Williams and Jets defense sitting out. CeeDee Lamb is in the concussion protocol."
+   "take": "Six straight wins, a pick'em for the Aniston, and three guys on Monday night. All of it depends on CeeDee Lamb, or on Br0phy noticing Antonio Williams."
   },
   {
    "rk": 3,
-   "prev": 5,
+   "prev": 3,
    "team": "Lead Nagger",
    "own": "Pudge247",
    "rec": "7-7",
    "ap": "86-68",
-   "take": "133.68 with Isaiah Likely left. George Pickens 31.3, Pat Bryant 27.1. The best team that isn't playing for anything."
+   "take": "157.28, the best score of the week, and 309.06 over two. Finished seventh. The best team in this league right now has nowhere to be."
   },
   {
    "rk": 4,
-   "prev": 3,
+   "prev": 4,
    "team": "Lawrence of a Labia",
    "own": "Bill_Buttlicker",
    "rec": "10-4",
    "ap": "87-67",
-   "take": "88.24. The three 49ers scored 18.4. The 1 seed is playing for third and pretending that was the plan."
+   "take": "104.24. Jameson Williams needed 61.11 and got 16.0, so it was close to being close. Playing for third, which is what Bill_Buttlicker finished last year."
   },
   {
    "rk": 5,
-   "prev": 4,
-   "team": "Ivefallenandicantgetup",
-   "own": "krunkdd",
-   "rec": "10-4",
-   "ap": "87-67",
-   "take": "99.64, and 120.64 if krunkdd starts Dalton Kincaid and Chris Godwin Jr. That wins. It fell, and it could've gotten up, and it didn't."
-  },
-  {
-   "rk": 6,
-   "prev": 8,
+   "prev": 6,
    "team": "Llamageddon",
    "own": "dcrabb",
    "rec": "8-6",
    "ap": "75-79",
-   "take": "117.24 with a quarterback who scored 2.64. Sean Tucker ran 30 times for 125 yards. dcrabb is one quiet Lions receiver away from fifth place."
+   "take": "Fifth place, 117.24 to 105.16, with 2.64 from the quarterback. dcrabb added Jahan Dotson on Saturday night and he scored 12.7 in a 12.08-point win. That's managing."
+  },
+  {
+   "rk": 6,
+   "prev": 5,
+   "team": "Ivefallenandicantgetup",
+   "own": "krunkdd",
+   "rec": "10-4",
+   "ap": "87-67",
+   "take": "62.04 on the bye, 99.64 in the semifinal. Now the quarterback might get a rest day. Two weeks ago this was the 2 seed."
   },
   {
    "rk": 7,
-   "prev": 6,
+   "prev": 7,
    "team": "Stroud of Turin",
    "own": "RedDevil904",
    "rec": "8-6",
    "ap": "93-61",
-   "take": "89.76. Parker Washington scored 1.4 and Omar Cooper Jr. scored 16.2 on the bench. The best offense of the regular season may finish sixth."
+   "take": "Lost fifth place by 12.08 with a 14.80-point swap sitting on the bench. The best offense of the regular season went 0-2 in the playoffs."
   },
   {
    "rk": 8,
-   "prev": 7,
+   "prev": 8,
    "team": "Achane in the Membrane",
    "own": "MakeItRains",
    "rec": "5-9",
    "ap": "82-72",
-   "take": "95.54 and down 6.96, with Jahmyr Gibbs tonight. Rashee Rice picked this week to score 19.6 on the bench."
+   "take": "119.94, and out of the Shit Bowl thanks to Jahmyr Gibbs, who scored 24.4 and left with a bone bruise on his hip. Rashee Rice's 19.6 sat again."
   },
   {
    "rk": 9,
-   "prev": 11,
+   "prev": 9,
    "team": "Nothing to see here",
    "own": "ChuckJ10",
    "rec": "4-10",
    "ap": "62-92",
-   "take": "102.50 and leading. Caleb Douglas had 180 receiving yards. Eli Raridon had 0.0 everything. Malik Nabers has to hang on against Jahmyr Gibbs."
+   "take": "109.10 and headed to the Shit Bowl. Two wins over Bijan is your daddy already, $4 in the bank, and a tight end who scored 0.0."
   },
   {
    "rk": 10,
-   "prev": 10,
-   "team": "Bijan is your daddy",
-   "own": "FatMikeR",
-   "rec": "6-8",
-   "ap": "64-90",
-   "take": "Got 4.2 from two starters on Sunday and blew a 38.72-point lead. Needs 22.47 from Cam Skattebo and Sam LaPorta. Still $0 of FAAB spent."
-  },
-  {
-   "rk": 11,
-   "prev": 9,
+   "prev": 11,
    "team": "Breece'sBurdenDeflowered",
    "own": "rtmcruise",
    "rec": "6-8",
    "ap": "66-88",
-   "take": "90.00, done, beaten. Garrett Wilson (25.6) and Braelon Allen (20.0) showed up. Zero at FLEX, 8.5 at quarterback."
+   "take": "Lost by 67.28 and finished eighth. Garrett Wilson scored 25.6. A.J. Brown, Lamar Jackson and Mike Evans were all on the shelf. Go home and hydrate."
   },
   {
-   "rk": 12,
+   "rk": 11,
    "prev": 12,
    "team": "MY DAD IS DEAD",
    "own": "OneSillyBannana",
    "rec": "2-12",
    "ap": "43-111",
-   "take": "98.28 and somehow ahead by 22.46. Jeremiyah Love scored 13.8 on the bench, or this would be over."
+   "take": "3-0 against Bijan is your daddy, 0-12 against everybody else, and not in the Shit Bowl. A 2-12 team is playing for ninth. OneSillyBannana should put that on a mug."
+  },
+  {
+   "rk": 12,
+   "prev": 10,
+   "team": "Bijan is your daddy",
+   "own": "FatMikeR",
+   "rec": "6-8",
+   "ap": "64-90",
+   "take": "85.62, the lowest score of the week, after leading by 38.72. In the Shit Bowl with $200 of FAAB and no plan."
   }
  ],
  "teams": [
@@ -459,13 +475,13 @@
    "past": [
     "Skatt Men (2025, 5-9)"
    ],
-   "w7": "Week 16 semifinal against Ivefallenandicantgetup: favored by 3.5, 54%",
+   "w7": "Week 17, the Aniston, against NjigbaR Please!: pick'em, 50%",
    "inj": [
-    "CeeDee Lamb (concussion): in the protocol, Week 17 status unknown, per Bleacher Report"
+    "CeeDee Lamb (concussion): in the protocol, Week 17 status not known for a few days, per Yahoo Sports"
    ],
    "body": [
-    "Beat Ivefallenandicantgetup 117.76 to 99.64 for a sixth straight win and a spot in the Aniston. D'Andre Swift scored 22.0, Tyler Warren 21.3 and Jordan Love 15.2. CeeDee Lamb had 11.2 before leaving with a concussion. The best possible lineup was 146.76, with Antonio Williams (21.3) and the Jets defense (20.0) on the bench.",
-    "Plays NjigbaR Please! in Week 17 at a pick'em: 125.28 points a game against 125.11. Lost the only meeting 127.44 to 107.06 in Week 8. This is year two and the first playoff trip for Br0phy, who went 5-9 last season and has $127 of FAAB left if Lamb can't go."
+    "Beat Ivefallenandicantgetup 117.76 to 99.64 for a sixth straight win and a spot in the Aniston. D'Andre Swift scored 22.0, Tyler Warren 21.3 and Jordan Love 15.2. The best possible lineup was 146.76, with Antonio Williams (21.3) and the Jets defense (20.0) on the bench.",
+    "Plays NjigbaR Please! for the title at a pick'em, 125.28 points a game against 125.11. Lost the only meeting 127.44 to 107.06 in Week 8. Jordan Love, Christian Watson and Nico Collins play Monday night, after NjigbaR Please! is finished. It's year two and the first playoff trip for Br0phy, who has $127 of FAAB left."
    ]
   },
   {
@@ -478,15 +494,15 @@
    "since": "2026",
    "titles": 0,
    "past": [],
-   "w7": "Week 16 semifinal against Wild Goose Chase: 3.5-point underdog, 46%",
+   "w7": "Week 17, third-place game, against Lawrence of a Labia: 1.5-point underdog, 48%",
    "inj": [
-    "Carnell Tate (ankle): missed Sunday's game, per CBS Sports",
-    "Dalton Kincaid (leg): listed questionable on Sleeper",
-    "Josh Allen: healthy, but could rest in Week 17 if Buffalo clinches the No. 1 seed, per Yahoo Sports"
+    "Carnell Tate (ankle): missed Week 16, listed on Yahoo Sports' Week 17 injury report",
+    "Dalton Kincaid (hip): on Yahoo Sports' Week 17 injury report",
+    "Josh Allen: healthy, but Buffalo could have the No. 1 seed locked up before Sunday"
    ],
    "body": [
-    "Lost the semifinal 117.76 to 99.64. Josh Allen scored 27.14, Jakobi Meyers 15.6 and James Cook III 13.6. Javonte Williams had 5.9, Hunter Henry 3.7 and Cooper Kupp 2.2.",
-    "The best possible lineup was 120.64, which would have won by 2.88: Dalton Kincaid (18.1) for Henry and Chris Godwin Jr. (8.8) for Kupp. Plays Lawrence of a Labia for third place, and won their Week 9 meeting 101.76 to 93.28."
+    "Lost the semifinal 117.76 to 99.64 with a best possible lineup of 120.64. Dalton Kincaid (18.1) and Chris Godwin Jr. (8.8) sat behind Hunter Henry (3.7) and Cooper Kupp (2.2), and those two swaps win it.",
+    "Plays Lawrence of a Labia for third, and won the Week 9 meeting 101.76 to 93.28. If Jacksonville loses or ties Saturday, Buffalo has the top seed and Josh Allen (27.14 last week) might not play much. Jacoby Brissett is the backup and he goes Thursday, so krunkdd has to guess."
    ]
   },
   {
@@ -503,15 +519,16 @@
     "Big Nick Energy (2023 champ)",
     "The Glass Menagerie (2025)"
    ],
-   "w7": "Week 16 semifinal against Lawrence of a Labia: favored by 2.5, 53%",
+   "w7": "Week 17, the Aniston, against Wild Goose Chase: pick'em, 50%",
    "inj": [
-    "Anthony Richardson Sr. (elbow): finished Saturday's game, listed questionable on Sleeper",
-    "Mike Washington Jr. (concussion): ruled out during Sunday's game, per NFL.com",
+    "Anthony Richardson Sr. (elbow): cleared to return Saturday and starting Week 17, per Colts.com",
+    "Mike Washington Jr. (concussion): listed out on Sleeper",
+    "J.J. McCarthy (hand): listed questionable on Sleeper",
     "Denzel Boston: listed questionable on Sleeper"
    ],
    "body": [
-    "Leads Lawrence of a Labia 149.34 to 88.24 with one opposing starter left, so it's headed to the Aniston. Jaxon Smith-Njigba scored 27.2, Ashton Jeanty 25.7, Tetairoa McMillan 21.7 and the Cleveland defense 19.0. The best possible lineup was 175.52.",
-    "Has scored 168.28, 143.60 and 149.34 in the last three weeks. Plays Wild Goose Chase for the title at a pick'em, and won the Week 8 meeting 127.44 to 107.06. dstafford4254 has three rings, 2021 through 2023, and $0 of FAAB. PFF says the Rams could shut Kyren Williams down for the last two games, so watch that."
+    "Beat Lawrence of a Labia 149.34 to 104.24. Jaxon Smith-Njigba scored 27.2, Ashton Jeanty 25.7, Tetairoa McMillan 21.7 and the Cleveland defense 19.0. The best possible lineup was 175.52, with Audric Estime (23.7) and Denzel Boston (18.9) on the bench.",
+    "Has scored 168.28, 143.60 and 149.34 in the last three weeks. Plays Wild Goose Chase for a fourth title, which would be more than the rest of the current league combined has since 2019. Anthony Richardson Sr. plays against dstafford4254's own Cleveland defense on Sunday. Kyren Williams is down to six carries or fewer a game, and there's $0 of FAAB to fix anything."
    ]
   },
   {
@@ -529,13 +546,13 @@
     "2024 champion",
     "Wounded warriors (2025)"
    ],
-   "w7": "Week 16, fifth place in the losers bracket against Breece'sBurdenDeflowered: favored by 15.5, 69%",
+   "w7": "Season over: seventh place",
    "inj": [
-    "Geno Smith (knee): MCL injury, left Sunday's game, per NFL.com. He was on the bench"
+    "Geno Smith (knee): likely MCL injury, may be done for the season, per Yahoo Sports. He was on the bench"
    ],
    "body": [
-    "Leads Breece'sBurdenDeflowered 133.68 to 90.00 with Isaiah Likely left tonight and nobody left on the other side. George Pickens scored 31.3, Pat Bryant 27.1, Joe Burrow 21.48 and Kenneth Walker III 17.1.",
-    "Emeka Egbuka's 22.9 was on the bench. That's 151.78 and at least 133.68 in two losers bracket games, after going 7-7 with the second-highest scoring average in the league. Beat Breece'sBurdenDeflowered 153.28 to 127.28 in Week 8 too."
+    "Beat Breece'sBurdenDeflowered 157.28 to 90.00 for seventh place, the high score and the biggest margin of the week. George Pickens scored 31.3, Pat Bryant 27.1, Isaiah Likely 23.6 and Joe Burrow 21.48. Emeka Egbuka's 22.9 was on the bench.",
+    "Scored 309.06 in two playoff weeks, the most in the league, after losing its last three regular-season games to miss the playoffs at 7-7. The 2024 champion finishes with the second-best scoring average in the league and nothing to show for it."
    ]
   },
   {
@@ -551,14 +568,14 @@
     "Derrick Henry (2022)",
     "Fighting Llamas (2023)"
    ],
-   "w7": "Week 16, fifth-place game against Stroud of Turin: 13.5-point underdog, 33%",
+   "w7": "Season over: fifth place",
    "inj": [
-    "Drake London (concussion): missed Sunday's game, per CBS Sports",
-    "Puka Nacua (knee): IR"
+    "Drake London (concussion): Atlanta doesn't know yet if he'll play Week 17, per Yahoo Sports",
+    "Puka Nacua (knee): out for the season"
    ],
    "body": [
-    "Leads Stroud of Turin 117.24 to 89.76 and is done. Sean Tucker scored 21.9, Brock Bowers 19.0, Quentin Johnston 15.4, Keenan Allen 14.9 and Jahan Dotson 12.7, the last one a day after dcrabb picked him up. Brock Purdy scored 2.64 on two interceptions and a lost fumble.",
-    "The best possible lineup was 122.24, so dcrabb left 5.00 on the bench a week after leaving 30.70. Only Amon-Ra St. Brown can catch it, and he needs 27.49. They split the regular season."
+    "Beat Stroud of Turin 117.24 to 105.16 for fifth. Sean Tucker scored 21.9, Brock Bowers 19.0, Quentin Johnston 15.4, Keenan Allen 14.9 and Jahan Dotson 12.7. Brock Purdy scored 2.64, and dcrabb had Jared Goff's 13.0 on the bench and didn't need it.",
+    "Finishes 8-6 with a playoff trip, a one-lineup-call loss to Wild Goose Chase in the Wild Card round, and the second-lowest FAAB bill of any playoff team at $36. Also owns the season's lowest score, 58.52 in Week 11. Full range of motion."
    ]
   },
   {
@@ -575,14 +592,14 @@
     "Make Fantasy Great Again (2023 runner-up)",
     "Lamar LaMerrier (2025)"
    ],
-   "w7": "Week 16, fifth-place game against Llamageddon: favored by 13.5, 67%",
+   "w7": "Season over: sixth place",
    "inj": [
-    "Amon-Ra St. Brown (broken rib): game-time decision tonight, per CBS Sports",
-    "Pat Freiermuth (knee, hamstring): missed Sunday's game"
+    "Amon-Ra St. Brown (rib): played Monday, five catches for 104 yards",
+    "Pat Freiermuth (knee, hamstring): missed Week 16"
    ],
    "body": [
-    "Trails Llamageddon 117.24 to 89.76 with only Amon-Ra St. Brown left. He averages 18.99 and needs 27.49. Chuba Hubbard scored 17.7 with two lost fumbles, Justice Hill 17.3 and Jalen Coker 14.8.",
-    "Parker Washington scored 1.4 while Omar Cooper Jr. scored 16.2 on the bench. Led the league in regular-season scoring at 128.56 a game, and is on its way to an 0-2 playoffs."
+    "Lost fifth place to Llamageddon 117.24 to 105.16. Amon-Ra St. Brown scored 15.4 and needed 27.49. Omar Cooper Jr.'s 16.2 sat behind Parker Washington's 1.4, and that swap alone gets RedDevil904 to 119.96 and a win.",
+    "Led the league in regular-season scoring at 128.56 a game, scored 194.14 in Week 10, tied for the best all-play record at 93-61, and went 0-2 in the playoffs. Sixth of six."
    ]
   },
   {
@@ -597,15 +614,15 @@
    "past": [
     "Gibbs Your Balls A Tug (2025 runner-up)"
    ],
-   "w7": "Week 16 losers bracket against Nothing to see here: favored by 14.5, 68%",
+   "w7": "Week 17, ninth-place game, against MY DAD IS DEAD: favored by 18.5, 72%",
    "inj": [
-    "Jahmyr Gibbs (ankle): no injury designation for tonight, per Yahoo Sports",
+    "Jahmyr Gibbs (hip): bone bruise, left late Monday, per Yahoo Sports",
     "De'Zhaun Stribling (ankle): IR",
     "Alec Pierce (heel): IR"
    ],
    "body": [
-    "Trails Nothing to see here 102.50 to 95.54 with Jahmyr Gibbs tonight against Malik Nabers. The Chargers defense scored 11.0 for a $1 bid, Kyle Pitts Sr. 6.6 and Jaylen Warren 4.1.",
-    "Rashee Rice scored 19.6 on the bench; put him in for Jaylen Waddle (9.9) and it's a lead. Gibbs averages 29.62 and has scored at least 13.4 in every game, so averages still have MakeItRains winning 125.16 to 117.29 and skipping the Shit Bowl."
+    "Beat Nothing to see here 119.94 to 109.10 and stayed out of the Shit Bowl. Jahmyr Gibbs scored 24.4 on Monday night, Marvin Harrison Jr. had 18.6 and Matthew Golden 16.5. The best possible lineup was 137.44, with Rashee Rice's 19.6 on the bench.",
+    "Plays MY DAD IS DEAD for ninth and won the Week 9 meeting 108.48 to 83.40. Averaged 124.23, fifth in the league, and finished 5-9. Watch the Detroit injury report: Gibbs has a bone bruise and the first practice report comes later this week."
    ]
   },
   {
@@ -622,15 +639,15 @@
     "Sack-Joe (2023)",
     "Duuuuuvaaaaaala-lalallala (2025, 3rd place)"
    ],
-   "w7": "Week 16 semifinal against NjigbaR Please!: 2.5-point underdog, 47%",
+   "w7": "Week 17, third-place game, against Ivefallenandicantgetup: favored by 1.5, 52%",
    "inj": [
     "Kyle Monangai (knee): sprained left MCL, unlikely for Week 17, per Yahoo Sports",
-    "DJ Moore (knee): played 73.1% of the snaps, per PFF; listed questionable on Sleeper",
-    "Drake Maye (fibula): out, possible Week 18 return, per PFF"
+    "DJ Moore (knee): on Yahoo Sports' Week 17 injury report",
+    "Drake Maye (fibula): won't practice this week, per Yahoo Sports"
    ],
    "body": [
-    "Trails NjigbaR Please! 149.34 to 88.24, and Jameson Williams would need 61.11 tonight. Tony Pollard scored 20.5, DJ Moore 15.0 and Trevor Lawrence 13.64. Christian McCaffrey (9.7), George Kittle (4.7) and the San Francisco defense (4.0) combined for 18.4.",
-    "The best possible lineup so far is 106.54, so there was no saving it. Plays Ivefallenandicantgetup for third place in Week 17. Bill_Buttlicker finished third last year too, so he knows where they keep the trophy, which is nowhere."
+    "Lost to NjigbaR Please! 149.34 to 104.24. Tony Pollard scored 20.5, Jameson Williams 16.0 and DJ Moore 15.0. The best possible lineup was 115.14, so there was no saving it.",
+    "Plays Ivefallenandicantgetup for third, and lost the Week 9 meeting 101.76 to 93.28. The team with the outright best regular-season record has never won this league, and this year the 1 seed didn't make the final either. Bill_Buttlicker finished third last year too. Trevor Lawrence plays Saturday in the game that could put Josh Allen on the couch."
    ]
   },
   {
@@ -647,17 +664,17 @@
     "The power bottoms (2025)",
     "Runner-up 2020, 2022, 2024"
    ],
-   "w7": "Week 16, fifth place in the losers bracket against Lead Nagger: 15.5-point underdog, 31%",
+   "w7": "Season over: eighth place",
    "inj": [
-    "Chase Brown (ankle): expected back Thursday, per Yahoo Sports",
-    "Garrett Wilson (hand): left and returned Sunday, per CBS Sports; listed questionable on Sleeper",
-    "Mike Evans (Achilles): missed Sunday's game, per PFF",
+    "Chase Brown (ankle): questionable for Thursday, expected back, per Yahoo Sports",
+    "Garrett Wilson (hand): listed questionable on Sleeper",
+    "Mike Evans (Achilles): missed Week 16",
     "Lamar Jackson (thumb): IR",
     "A.J. Brown (hamstring): IR"
    ],
    "body": [
-    "Lost to Lead Nagger, 133.68 to 90.00 with Pudge247 still having a starter tonight. Garrett Wilson scored 25.6 and Braelon Allen 20.0. Zay Flowers had 10.9 and Cam Ward 8.5.",
-    "The best possible lineup was 107.40, so the zero at FLEX didn't cost rtmcruise the game. Jordyn Tyson scored 14.6 on the bench four days after being picked up, and Breece Hall had 8.0. It's out of the Shit Bowl either way."
+    "Lost to Lead Nagger 157.28 to 90.00. Garrett Wilson scored 25.6 and Braelon Allen 20.0. The best possible lineup was 107.40, which loses by 49.88, so the bench is off the hook.",
+    "Finishes eighth, spent all $200 of its FAAB, and stayed out of the Shit Bowl by beating Bijan is your daddy 110.66 to 107.38 in Week 15. Went to the final in 2020, 2022 and 2024. Didn't need to rent a suit this year."
    ]
   },
   {
@@ -670,16 +687,16 @@
    "since": "2026",
    "titles": 0,
    "past": [],
-   "w7": "Week 16 losers bracket against MY DAD IS DEAD: favored by 5.5, 57%",
+   "w7": "Week 17, the Shit Bowl, against Nothing to see here: favored by 1.5, 52%",
    "inj": [
-    "Bijan Robinson (knee): missed Sunday's game, per PFF",
-    "Deebo Samuel Sr. (shoulder): missed Sunday's game, per PFF",
-    "Zach Charbonnet (concussion): missed Friday's game",
-    "Jadarian Price (knee): IR"
+    "Bijan Robinson (knee): missed Week 16, Atlanta doesn't know yet about Week 17, per Yahoo Sports",
+    "Deebo Samuel Sr. (shoulder): missed Week 16",
+    "Zach Charbonnet (concussion): missed Week 16",
+    "Jadarian Price (knee): out for the season"
    ],
    "body": [
-    "Trails MY DAD IS DEAD 98.28 to 75.82. It was 71.62 to 32.90 on Sunday morning, and then Trey McBride scored 4.2 and Mack Hollins 0.0.",
-    "Cam Skattebo (11.34 a game) and Sam LaPorta (9.76) play tonight and need 22.47. Bo Nix's 18.44 is on the bench behind Jayden Daniels's 13.42, and starting him makes it 17.45. Lose and it's the Shit Bowl, against the lower score from the other game."
+    "Lost to MY DAD IS DEAD 98.28 to 85.62 after leading by 38.72 on Sunday morning. Khalil Shakir scored 23.3 and Jacory Croskey-Merritt 21.2. Cam Skattebo (4.3) and Sam LaPorta (5.5) needed 22.47 on Monday and got 9.8.",
+    "Plays Nothing to see here in the Shit Bowl, and has lost both meetings, 143.06 to 132.26 and 160.96 to 130.50. FatMikeR has spent $0 of FAAB all season and has one waiver run left to change that."
    ]
   },
   {
@@ -697,15 +714,16 @@
     "Sack-Joe (2023, 3rd place)",
     "We're not worthy!! (2025, 11-3 top seed)"
    ],
-   "w7": "Week 16 losers bracket against Achane in the Membrane: 14.5-point underdog, 32%",
+   "w7": "Week 17, the Shit Bowl, against Bijan is your daddy: 1.5-point underdog, 48%",
    "inj": [
-    "Bucky Irving (ankle, personal): out Sunday, and reports suggest he won't return this season, per PFF",
+    "Samaje Perine (knee): limited Monday, per Yahoo Sports",
+    "Bucky Irving (ankle, personal): reportedly won't return this season, per Yahoo Sports",
     "Woody Marks (ankle): listed questionable on Sleeper",
-    "Michael Wilson (neck): IR"
+    "Michael Wilson (neck): out for the season"
    ],
    "body": [
-    "Leads Achane in the Membrane 102.50 to 95.54 with Malik Nabers tonight against Jahmyr Gibbs. Samaje Perine scored 31.6, Caleb Douglas 26.0 and the New Orleans defense 12.0.",
-    "Eli Raridon scored 0.0 at tight end and Brian Robinson Jr. 5.2 at FLEX, with Ollie Gordon II's 15.8 and Tank Bigsby's 13.7 on the bench. Averages have ChuckJ10 losing 125.16 to 117.29 and heading to the Shit Bowl. He has $4 of FAAB left."
+    "Lost to Achane in the Membrane 119.94 to 109.10. Samaje Perine scored 31.6 and Caleb Douglas 26.0, and Malik Nabers had 6.6 on Monday night. Eli Raridon scored 0.0 at tight end. The best possible lineup was 125.80, which wins.",
+    "Plays Bijan is your daddy in the Shit Bowl and is 2-0 against it this season. ChuckJ10 has $4 of FAAB and a running back who may be giving the job back to Chase Brown on Thursday. Last year this team was the 11-3 top seed."
    ]
   },
   {
@@ -723,14 +741,14 @@
     "12-2 top seed (2024)",
     "2025 champion"
    ],
-   "w7": "Week 16 losers bracket against Bijan is your daddy: 5.5-point underdog, 43%",
+   "w7": "Week 17, ninth-place game, against Achane in the Membrane: 18.5-point underdog, 28%",
    "inj": [
-    "Davante Adams (hamstring): IR",
-    "Saquon Barkley (neck): IR"
+    "Davante Adams (hamstring): IR, practice window open, per Yahoo Sports",
+    "Saquon Barkley (neck): out for the season"
    ],
    "body": [
-    "Leads Bijan is your daddy 98.28 to 75.82 with all nine starters finished. Dak Prescott scored 19.88, Chris Olave 16.9 and Emanuel Wilson 13.9. Cam Skattebo and Sam LaPorta need 22.47 tonight to flip it.",
-    "Jeremiyah Love scored 13.8 on the bench and Gunnar Helm 1.7 at FLEX. Went 2-12 in the regular season with both wins over this week's opponent, 127.86 to 106.00 and 129.02 to 92.40. A third one keeps OneSillyBannana out of the Shit Bowl."
+    "Beat Bijan is your daddy 98.28 to 85.62. Dak Prescott scored 19.88, Chris Olave 16.9 and Emanuel Wilson 13.9. Jeremiyah Love's 13.8 was on the bench and it didn't matter for once.",
+    "Three wins this season, all over Bijan is your daddy: 127.86 to 106.00, 129.02 to 92.40 and 98.28 to 85.62. Plays Achane in the Membrane for ninth after losing 108.48 to 83.40 in Week 9. The defending champion can't finish last, which is the highlight of the year."
    ]
   }
  ],
@@ -878,115 +896,119 @@
  "hotseat": {
   "trying": [
    [
-    "MY DAD IS DEAD",
-    "We told you yesterday: Jeremiyah Love over Gunnar Helm. Love scored 13.8 on the bench, Helm scored 1.7 at FLEX, and now it comes down to Cam Skattebo and Sam LaPorta. OneSillyBannana, start trying."
+    "Bijan is your daddy",
+    "All $200 of FAAB is still sitting there and the Shit Bowl is Sunday. You can't take it with you. FatMikeR, start trying."
    ],
    [
     "Stroud of Turin",
-    "Omar Cooper Jr. scored 16.2 on the bench and Parker Washington scored 1.4 in the lineup. Down 27.48 with one guy left, and he's a game-time decision. RedDevil904, start trying."
+    "Omar Cooper Jr. for Parker Washington. One swap, 119.96, fifth place. RedDevil904, start trying."
    ],
    [
-    "Ivefallenandicantgetup",
-    "Dalton Kincaid (18.1) for Hunter Henry (3.7) and Chris Godwin Jr. (8.8) for Cooper Kupp (2.2). Two swaps, 120.64, and you're in the Aniston. krunkdd, start trying."
+    "Nothing to see here",
+    "Brian Robinson Jr. and Eli Raridon scored 5.2 between them for $17. Ollie Gordon II and Tank Bigsby scored 29.5 on the bench for nothing. ChuckJ10, start trying."
    ]
   ],
   "gfy": [
    [
     "NjigbaR Please!",
-    "149.34 in a semifinal, three rings already, and another 42.6 on the bench from Audric Estime and Denzel Boston. dstafford4254, go fuck yourself."
-   ],
-   [
-    "Wild Goose Chase",
-    "Went 5-9 last year, left 41.3 on the bench between Antonio Williams and the Jets defense this week, and made the Aniston. Br0phy, go fuck yourself."
+    "Beat the 1 seed by 45.10, left 26.18 on the bench doing it, and has three rings already. dstafford4254, go fuck yourself."
    ],
    [
     "Lead Nagger",
-    "George Pickens scored 31.3 and Pat Bryant 27.1 in a losers bracket game, for a team that missed the playoffs at 7-7. Where was this shit in November? Pudge247, go fuck yourself."
+    "157.28 in a seventh-place game. You couldn't do that once in the last four weeks of the regular season, when you went 1-3? Pudge247, go fuck yourself."
+   ],
+   [
+    "MY DAD IS DEAD",
+    "Three wins all year, every one over Bijan is your daddy, and the last one ducked the Shit Bowl. OneSillyBannana, go fuck yourself."
    ]
   ]
  },
  "lines": [
   {
-   "fav": "NjigbaR Please!",
-   "dog": "Lawrence of a Labia",
-   "spread": "-2.5",
-   "total": "247.9",
-   "note": "Semifinal, the 4 seed against the 1 seed. Live: NjigbaR Please! 149.34, Lawrence of a Labia 88.24, and it's over in everything but name. Jameson Williams needs 61.11 tonight and his season high is 31.5. Ashton Jeanty scored 25.7, Tetairoa McMillan 21.7 and the Cleveland defense 19.0. Christian McCaffrey (9.7), George Kittle (4.7) and the San Francisco defense (4.0) scored 18.4 against a combined average of 46.15. The line closed at 2.5: season scoring is NjigbaR Please! 125.11 and Lawrence of a Labia 122.78, a 2.32-point gap, no nudge. Lawrence of a Labia won the Week 6 meeting 140.54 to 111.16. NjigbaR Please! plays for the Aniston.",
-   "prob": 53
-  },
-  {
    "fav": "Wild Goose Chase",
+   "dog": "NjigbaR Please!",
+   "spread": "PK",
+   "total": "250.4",
+   "note": "The Aniston, the 3 seed against the 4 seed, and there's nothing between them. Season scoring is Wild Goose Chase 125.28 and NjigbaR Please! 125.11, a 0.17-point gap, so it's a pick'em with no nudge. CeeDee Lamb is in the concussion protocol; if he's ruled out and Antonio Williams takes his spot, this moves to NjigbaR Please! by about 9.5. Jordan Love, Christian Watson and Nico Collins play Monday night for Br0phy, and dstafford4254 has nobody left by then. NjigbaR Please! won the Week 8 meeting 127.44 to 107.06 and has averaged 153.74 over the last three weeks to Wild Goose Chase's 120.48.",
+   "prob": 50
+  },
+  {
+   "fav": "Lawrence of a Labia",
    "dog": "Ivefallenandicantgetup",
-   "spread": "-3.5",
-   "total": "247.0",
-   "note": "Semifinal, the 3 seed against the 2 seed. Final: Wild Goose Chase 117.76, Ivefallenandicantgetup 99.64. krunkdd's five Sunday starters scored 43.70 against an average of 58.14. CeeDee Lamb scored 11.2 and left late with a concussion, per Bleacher Report. Jakobi Meyers led the comeback that wasn't with 15.6. The best possible Ivefallenandicantgetup lineup was 120.64, which would have won. The line closed at 3.5: season scoring is Wild Goose Chase 125.28 and Ivefallenandicantgetup 121.67, a 3.60-point gap, no nudge. Wild Goose Chase covered by 14.62 and plays for the Aniston.",
-   "prob": 54
-  },
-  {
-   "fav": "Stroud of Turin",
-   "dog": "Llamageddon",
-   "spread": "-13.5",
-   "total": "243.5",
-   "note": "Fifth-place game between the two Wild Card losers. Live: Llamageddon 117.24, Stroud of Turin 89.76, and dcrabb is done. RedDevil904 has only Amon-Ra St. Brown (broken rib), a game-time decision per CBS Sports, and needs 27.49 from him; he averages 18.99. Sean Tucker scored 21.9 and Brock Bowers 19.0 for Llamageddon, which survived 2.64 from Brock Purdy. Chuba Hubbard scored 17.7 and Justice Hill 17.3 for Stroud of Turin. The line closed at 13.5: season scoring is Stroud of Turin 128.56 and Llamageddon 114.90, a 13.66-point gap, no nudge. They split the regular season.",
-   "prob": 67
-  },
-  {
-   "fav": "Lead Nagger",
-   "dog": "Breece'sBurdenDeflowered",
-   "spread": "-15.5",
-   "total": "239.8",
-   "note": "Losers bracket, fifth-place game, and the biggest spread of the week. Live: Lead Nagger 133.68, Breece'sBurdenDeflowered 90.00, and only the leader has anybody left. George Pickens scored 31.3 Sunday night, Kenneth Walker III 17.1 and the Kansas City defense 14.0. Isaiah Likely plays tonight. Garrett Wilson scored 25.6 and Braelon Allen 20.0 for Breece'sBurdenDeflowered. The line closed at 15.5: season scoring is Lead Nagger 127.42 and Breece'sBurdenDeflowered 112.40, a 15.02-point gap, no nudge. Lead Nagger won 153.28 to 127.28 in Week 8.",
-   "prob": 69
-  },
-  {
-   "fav": "Achane in the Membrane",
-   "dog": "Nothing to see here",
-   "spread": "-14.5",
-   "total": "233.8",
-   "note": "Losers bracket, and the lower score goes to the Shit Bowl. Live: Nothing to see here 102.50, Achane in the Membrane 95.54, with one starter left on each side. Jahmyr Gibbs (29.62 a game) plays for MakeItRains and Malik Nabers (14.79) for ChuckJ10 in the same game tonight, and averages finish it Achane in the Membrane 125.16 to 117.29. Caleb Douglas scored 26.0 and the New Orleans defense 12.0; Eli Raridon scored 0.0. Rashee Rice scored 19.6 on the Achane in the Membrane bench. The line closed at 14.5: season scoring is Achane in the Membrane 124.23 and Nothing to see here 109.53, a 14.70-point gap, no nudge. Achane in the Membrane won 155.28 to 132.98 in Week 8.",
-   "prob": 68
+   "spread": "-1.5",
+   "total": "244.5",
+   "note": "Third place, the 1 seed against the 2 seed, both 10-4 and both mad about it. Josh Allen could be resting: Buffalo locks up the AFC's No. 1 seed if Jacksonville loses or ties on Saturday, per Sports Illustrated. Season scoring is Lawrence of a Labia 122.78 and Ivefallenandicantgetup 121.67, a 1.11-point gap, and there's no nudge until Buffalo says something. Bill_Buttlicker starts Trevor Lawrence in that Jacksonville game, so his own quarterback losing would help him. krunkdd's backup, Jacoby Brissett, plays Thursday, two days before anybody knows. Ivefallenandicantgetup won the Week 9 meeting 101.76 to 93.28.",
+   "prob": 52
   },
   {
    "fav": "Bijan is your daddy",
+   "dog": "Nothing to see here",
+   "spread": "-1.5",
+   "total": "221.0",
+   "note": "The Shit Bowl, and the loser finishes last. FatMikeR has $200 of FAAB, ChuckJ10 has $4, and waivers run early Wednesday. Season scoring is Bijan is your daddy 111.47 and Nothing to see here 109.53, a 1.94-point gap, no nudge. Bijan Robinson (knee) missed Week 16 and Atlanta doesn't know yet if he'll play. Samaje Perine (31.6 last week) is limited with a knee injury and Chase Brown is expected back Thursday. Nothing to see here won both meetings, 143.06 to 132.26 in Week 1 and 160.96 to 130.50 in Week 12. Lowest total on the board.",
+   "prob": 52
+  },
+  {
+   "fav": "Achane in the Membrane",
    "dog": "MY DAD IS DEAD",
-   "spread": "-5.5",
-   "total": "216.7",
-   "note": "Losers bracket, and the lower score goes to the Shit Bowl. Live: MY DAD IS DEAD 98.28, Bijan is your daddy 75.82, and OneSillyBannana is done. FatMikeR has Cam Skattebo (11.34 a game) and Sam LaPorta (9.76) tonight and needs 22.47 from them. Dak Prescott scored 19.88 and Chris Olave 16.9. Trey McBride scored 4.2 and Mack Hollins 0.0. The line closed at 5.5: season scoring is Bijan is your daddy 111.47 and MY DAD IS DEAD 105.24, a 6.23-point gap, minus 0.95 for Cam Skattebo in place of Zach Charbonnet. MY DAD IS DEAD is 2-0 in this matchup and 0-12 in every other one. Lowest total on the board.",
-   "prob": 57
+   "spread": "-18.5",
+   "total": "229.5",
+   "note": "Ninth place, and the biggest spread of the week. Achane in the Membrane averaged 124.23 and MY DAD IS DEAD averaged 105.24, an 18.99-point gap, no nudge. Jahmyr Gibbs left late Monday with a bone bruise on his hip and Detroit plays for the NFC North on Sunday; if he sits and Rashee Rice takes the spot, this is close to a pick'em. Achane in the Membrane won the Week 9 meeting 108.48 to 83.40. MY DAD IS DEAD is 0-12 against teams that aren't Bijan is your daddy.",
+   "prob": 72
   }
  ],
  "sources": [
   [
-   "CeeDee Lamb enters concussion protocol (Bleacher Report)",
-   "https://bleacherreport.com/articles/25549706-ceedee-lamb-injured-latest-updates-cowboys-wr-enters-concussion-protocol-after-jaguars-loss"
+   "Cowboys, CeeDee Lamb injury latest (Yahoo Sports)",
+   "https://sports.yahoo.com/nfl/articles/ceedee-lamb-injury-latest-news-132641542.html"
   ],
   [
-   "Week 16 inactives and injury tracker (CBS Sports)",
-   "https://www.cbssports.com/nfl/news/nfl-week-16-inactives-injury-tracker-latest-news-updates-key-players/live/"
+   "Jahmyr Gibbs dealing with bone contusion (Yahoo Sports)",
+   "https://sports.yahoo.com/nfl/breaking-news/article/jahmyr-gibbs-dealing-with-bone-contusion-following-the-lions-17-10-win-over-the-giants-on-mnf-054737988.html"
   ],
   [
-   "Fantasy football Week 17 PPR rankings (Yahoo Sports)",
+   "Lions vs. Giants recap (DetroitLions.com)",
+   "https://www.detroitlions.com/news/recap-lions-vs-giants-gibbs-williams-stbrown-goff"
+  ],
+  [
+   "Week 17 clinching scenarios (Sports Illustrated)",
+   "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
+  ],
+  [
+   "Week 17 injury report for fantasy (Yahoo Sports)",
+   "https://sports.yahoo.com/fantasy/article/nfl-injury-report-week-17-latest-news-updates-for-ceedee-lamb-bijan-robinson-geno-smith-and-more-players-for-fantasy-football-championship-week-190543389.html"
+  ],
+  [
+   "Will Bijan Robinson return in Week 17? (Yahoo Sports)",
+   "https://sports.yahoo.com/fantasy/articles/fantasy-football-injury-impact-bijan-145721571.html"
+  ],
+  [
+   "Bengals estimated injury report (Yahoo Sports)",
+   "https://sports.yahoo.com/nfl/articles/bengals-estimated-first-injury-report-010332391.html"
+  ],
+  [
+   "Colts sticking with Anthony Richardson Sr. (Colts.com)",
+   "https://www.colts.com/news/colts-sticking-with-anthony-richardson-sr-as-starting-quarterback-who-aims-to-bounce-back-after-terrible-performance-in-week-16-loss-to-bengals"
+  ],
+  [
+   "Kyren Williams: modest role again (RotoWire)",
+   "https://www.rotowire.com/football/headlines/kyren-williams-news-modest-role-again-in-week-16-655270"
+  ],
+  [
+   "Isaiah Likely: highly productive in loss (RotoWire)",
+   "https://www.rotowire.com/football/headlines/isaiah-likely-news-highly-productive-in-week-16-loss-655824"
+  ],
+  [
+   "Audric Estime scores twice (NBC Sports)",
+   "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/estime-scores-twice-in-w16-spike-no-one-asked-for"
+  ],
+  [
+   "Week 17 waiver wire FAAB guide (The Big Lead)",
+   "https://www.newsbreak.com/the-big-lead-289607885/5094956175738-fantasy-football-week-17-waiver-wire-faab-includes-antonio-williams-audric-estime"
+  ],
+  [
+   "Week 17 PPR rankings (Yahoo Sports)",
    "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-17-ppr-115405061.html"
-  ],
-  [
-   "Notable injuries, news from Sunday's Week 16 games (NFL.com)",
-   "https://www.nfl.com/news/notable-injuries-news-sunday-week-16-games-2026"
-  ],
-  [
-   "Week 16: What we learned from Sunday's games (NFL.com)",
-   "https://www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games"
-  ],
-  [
-   "NFL Week 16 fantasy recap (PFF)",
-   "https://www.pff.com/news/fantasy-football-nfl-week-16-recap-2026"
-  ],
-  [
-   "49ers vs. Chiefs recap (NBC Sports Bay Area)",
-   "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-kansas-city-chiefs-2/1990297/"
-  ],
-  [
-   "Lions rule 3 out, 5 questionable vs. Giants (Yahoo Sports)",
-   "https://sports.yahoo.com/nfl/articles/detroit-lions-rule-3-5-205254780.html"
   ],
   [
    "Fantasy Addicks league, matchups, brackets and transactions (Sleeper)",
@@ -1025,65 +1047,64 @@
  ],
  "columns": [
   {
-   "id": "mouth-16m",
+   "id": "mouth-17t",
    "by": "mouth",
    "kicker": "The Mouth",
    "rumor": true,
-   "title": "Barry \"The Mouth\" McCockiner: The ONE seed! The TWO seed! BOTH GONE! Burn the standings!",
-   "dek": "Fourteen weeks of regular season, and it was worth exactly as much as my parking pass.",
+   "title": "Barry \"The Mouth\" McCockiner: ZERO POINT ONE SEVEN! That's the whole ARGUMENT!",
+   "dek": "I've waited sixteen weeks for this game and I'm wearing the same shirt.",
    "body": [
-    "TEN AND FOUR! TWICE! Lawrence of a Labia was ten and four! Ivefallenandicantgetup was ten and four! They got BYES! They got a week to rest and get READY! And they came out and scored EIGHTY-EIGHT and NINETY-NINE! I've had louder nights at the LIBRARY!",
-    "Commissioner! I BELIEVED in you! I stood on a FOLDING CHAIR and I told these people, wait for the four twenty-five game! Wait for McCAFFREY! And McCaffrey gave me NINE POINT SEVEN! Kittle gave me FOUR POINT SEVEN! That defense gave me a FOUR! I didn't finish my nachos! I've got them in my COAT!",
-    "I'm HEARING things. I'm hearing Bill_Buttlicker has drafted a new league rule where the trophy goes to whoever has the most regular-season wins since 2019, and it's called the Fairness Amendment, and he wrote it in the bathtub. None of this is confirmed! But the paper was DAMP!",
-    "And what about krunkdd! ONE HUNDRED TWENTY POINT SIX FOUR on the table! Kincaid on the bench with EIGHTEEN! Godwin on the bench with EIGHT POINT EIGHT! Put 'em in and you WIN! By TWO POINT EIGHT EIGHT! You were THAT close, and you were looking at HUNTER HENRY!",
-    "So here's your Aniston! dstafford4254, who's been here before! THREE times! And Br0phy, who went FIVE AND NINE last year and couldn't find this game with a MAP! 125.28 a game against 125.11! That's NOTHING! That's a CRUMB! One of them has 149 points in his pocket and the other one has SIX STRAIGHT WINS and I am going to be in that press box on Sunday at SIX IN THE MORNING and they are going to have to CARRY ME OUT!"
+    "One hundred twenty-five point TWO EIGHT! One hundred twenty-five point ONE ONE! That's your ANISTON! That's not a gap! I've got a bigger gap in my TEETH! Two nine-and-five teams, and the ten-and-fours are home with a BLANKET on their LAPS!",
+    "dstafford4254! One forty-nine! One forty-three! ONE SIXTY-EIGHT! He's beaten everybody by a mile and he's got Audric Estime on the BENCH with TWENTY-THREE POINT SEVEN like a man who keeps a spare ROLLS-ROYCE under a TARP! Take the TARP off!",
+    "I'm HEARING things. I'm hearing dstafford4254 already has a shelf up for the fourth trophy, and the shelf has its own smaller shelf, and Br0phy has been calling the hardware store every hour asking them to recall the screws. None of this is confirmed! The man at the store hung UP on me!",
+    "And Br0phy! FIVE AND NINE last year! SIX IN A ROW now! He's scored a hundred and FOURTEEN and a hundred and SEVENTEEN in the playoffs and he's STILL HERE! You don't beat people like that! You OUTLAST them! He's a STAIN! I mean that as a COMPLIMENT!",
+    "So picture it! Sunday night! dstafford4254's done! Every last one of 'em! He's sitting on his number! And then it's MONDAY! It's GREEN BAY! It's LOVE! It's WATSON! It's COLLINS on the OTHER SIDELINE! Three men! Fifty-one point SIX SIX on average! ONE lamp on in ONE house and dstafford4254 is UNDER it, REFRESHING his PHONE, and I will be OUTSIDE THE WINDOW! YELLING THE SCORE!"
    ]
   },
   {
-   "id": "tre-16m",
+   "id": "tre-17t",
    "by": "tre",
    "kicker": "Film Room",
    "rumor": true,
-   "title": "Dick Fitzwell: Cleveland had seven sacks and a score, and your running back had 20 yards",
-   "dek": "One of these semifinals got decided up front. Guess which.",
+   "title": "Dick Fitzwell: Bench the name, start the guy who's hitting somebody",
+   "dek": "Kyren Williams got four carries. Audric Estime got fifteen. This isn't calculus.",
    "body": [
-    "You want to know how the 1 seed goes home? Watch Cleveland's front in Baltimore. Seven sacks, a pick, and Denzel Ward scoops a loose ball and takes it to the house. 19.0 points for a unit that averages 7.21. Then flip the tape to Kansas City. Christian McCaffrey gets 10 carries for 20 yards. That's 2 a pop. That's a guy getting introduced to people.",
-    "And look who coughed up that ball in Baltimore. Derrick Henry. He's on krunkdd's bench. So one semifinalist's back fed a touchdown to another semifinalist's defense, and the only guy it hurt was the commissioner. Football's a mean game.",
-    "Ashton Jeanty, 19 for 101, a touchdown, six catches. 25.7. Tetairoa McMillan, 15 targets, 10 catches. Those are grown men doing grown men's work. NjigbaR Please! didn't win pretty on Saturday, and it lined up Sunday and hit people in the mouth. That's a team.",
-    "Word around the weight room is dstafford4254 has offered Anthony Richardson Sr.'s five turnovers their own lockers. Says they set a tone. Says two of them are team captains. None of this is confirmed, and I'm not shaking hands with any of them.",
-    "Now, Br0phy. You won with 117.76 and left 146.76 in the building. You can do that to krunkdd. You do that to a team that's put up 168, 143 and 149 and you'll get your lunch handed to you with a bite out of it. You've got $127 and a Jets defense that just pitched a shutout. Use your damn bench. Being comfy is how you get soft."
+    "Put on the Rams tape. Kyren Williams, four carries, 14 yards. He's had six or fewer in four straight. He got you 10.6 because he caught six little passes for 32 yards. That's not a running back, that's a guy at a bus stop holding a football.",
+    "Now put on New Orleans. Audric Estime, 15 carries, 79 yards, two touchdowns, second week in a row he's scored twice. Out-carried Travis Etienne Jr. He gets Atlanta, and Atlanta just let Sean Tucker go 30 for 125. And dstafford4254 had him on the bench with 23.7. Start him. That's the whole meeting. Get out.",
+    "Same goes for you, Br0phy. You left 29.00 on the bench, most in the league. If Lamb can't go, you've got a kid in Antonio Williams who just gave you 21.3. Don't get cute. Don't get scared. Scared is how krunkdd ended up starting Cooper Kupp for 2.2.",
+    "Word around the weight room is Br0phy has been doing bench press with his actual bench. Says it's the heaviest thing he owns. Says he got 29 reps. None of this is confirmed, and his spotter was a defense.",
+    "And the Shit Bowl boys. Cam Skattebo gave FatMikeR five carries for 16 yards Monday. The Giants ran for 54 total and went 1 for 12 on third down. You had one job left on your roster and it got stuffed at the line. ChuckJ10, your tight end had zero. Not a bad day. Zero. I've gotten more out of a blocking sled, and it doesn't cost two dollars."
    ]
   },
   {
-   "id": "dale-16m",
+   "id": "dale-17t",
    "by": "dale",
    "kicker": "Lawn Chair",
    "rumor": true,
-   "title": "Oliver Klozoff: How to win the Aniston from a seated position",
-   "dek": "Yesterday's lock was about pants. I fell asleep at halftime and I'm marking it a win.",
+   "title": "Oliver Klozoff: Seven sure ways to win your last game, one of them legal",
+   "dek": "At least one Lion stood near another Lion on Monday. I'm keeping the shed.",
    "body": [
-    "Morning, folks. Two teams left. I've been asked by nobody to coach both of them, so here's the plan.",
-    "1. Br0phy, you had 41.3 points on the bench between Antonio Williams and the Jets defense. Good. That's savings. Bring 'em next week and start with 41.3. If the app won't let you, show it a receipt. 2. The Jets gave up zero points on Sunday, so next week they'll be well rested, on account of nothing happened to them.",
-    "3. dstafford4254, you've got no FAAB left. Zero dollars. That's the best amount, because you can't lose it. I've been at that amount for years. 4. Your quarterback threw it to the other team four times and you still won. So have him do it eight times and you'll win twice.",
-    "5. For FatMikeR: you need 22.47 tonight and you've got two guys. That's 11.235 each. Nobody's ever scored 11.235, so don't let 'em try. Have one of them get 22 and the other one get .47. A .47's easy. That's a man falling over forward. 6. For krunkdd: you had 120.64 on your roster and turned in 99.64. That's just a typo. Call the office and tell 'em you meant the other one.",
-    "I'm told Bill_Buttlicker has planted Christian McCaffrey's 9.7 in the garden to see if it grows into a 22.56 by spring. Sources say he's watering it. None of this is confirmed, and my source is a sprinkler.",
-    "Lock of the day: tonight in Detroit, at least one Lion will be standing near another Lion. Bet the shed. Bet the new shed too."
+    "Morning, folks. Last week of the season, so I'm giving away the good stuff. Write this on your arm.",
+    "1. dstafford4254, your quarterback plays against your own defense on Sunday. That's perfect. Whatever happens, one of 'em did it on purpose. Ask for a group rate. 2. Br0phy, you've got three men going Monday night. Tell 'em it's Sunday. They'll show up early and get a head start.",
+    "3. FatMikeR, you've got $200 left and it's the last week. Bid all $200 on yourself. If you win, you're your own problem, and you can drop you. 4. ChuckJ10, you've got $4. Don't spend it on a tight end, you tried that with $2 and got zero. At that rate $4 gets you twice as much zero, and that's just greedy.",
+    "5. Bill_Buttlicker, you need Jacksonville to lose Saturday so Josh Allen takes a nap Sunday. But Trevor Lawrence is your quarterback. So have him throw for 400 yards and lose. I looked it up and there's no rule against it. 6. krunkdd, start Jacoby Brissett on Thursday and Josh Allen on Sunday. That's two quarterbacks, but they're on different days, so who's counting. 7. MakeItRains, you're laying 18.5. Lay down. You've earned it.",
+    "I'm told ChuckJ10 has already ordered the Shit Bowl trophy, had it engraved with both names to be safe, and asked if it comes with a lid. None of this is confirmed. The engraver only talks in lowercase.",
+    "Lock of the week: somebody in this league will win the Aniston and be insufferable about it. Bet the shed, the other shed, and the chair. Not the chair. I'm in it."
    ]
   },
   {
-   "id": "gary-16m",
+   "id": "gary-17t",
    "by": "gary",
    "kicker": "By the Numbers",
    "rumor": true,
-   "title": "Connie Lingus: The Aniston will be decided by 1.7 rushing yards, and I know which ones",
-   "dek": "0.17 points a game separate the finalists. I've had it blown up and framed.",
+   "title": "Connie Lingus: I've priced every win in the league, and FatMikeR broke my calculator",
+   "dek": "What your FAAB bought you, to the penny. Some of you should ask for a manager.",
    "body": [
-    "Wild Goose Chase averages 125.28. NjigbaR Please! averages 125.11. The difference is 0.17 points, and at a tenth of a point per yard that's 1.7 rushing yards. I've measured 1.7 yards in my hallway. It goes from the bathroom to the good lamp. That's the season.",
-    "Now, some will tell you NjigbaR Please! has averaged 153.74 over its last three games and Wild Goose Chase 120.48. That's a gap of 33.26, or roughly 333 rushing yards, and it would put us out my front door and into the road. I don't model the road.",
-    "Let's look at San Francisco. Christian McCaffrey was 43% of a McCaffrey. George Kittle was 33% of a Kittle. The defense was 43% of a defense. Add those up and you get 119%, so technically Bill_Buttlicker had more than one whole 49er. He just had it in three bags.",
-    "Brock Purdy threw for 206 yards and scored 2.64, or one point every 78 yards. At that rate he'd need 9,148 yards to match Llamageddon's 117.24. Llamageddon is winning anyway, which tells me quarterbacks are about 2% of a football team. I've notified the quarterbacks.",
-    "Sources say Br0phy has asked for the Aniston to be played on a spreadsheet, landscape orientation, with the gridlines on. I'm told dstafford4254 countered with portrait. None of this is confirmed, but I've cleared my toner.",
-    "For tonight: Cam Skattebo and Sam LaPorta average 21.10 and need 22.47, a shortfall of 1.37 points. That's 13.7 rushing yards, or eight hallways. FatMikeR should lie down in one and think."
+    "I divided each team's FAAB by its regular-season wins. MY DAD IS DEAD spent $200 on two wins, or $100 a win. Nothing to see here paid $49.00. Breece'sBurdenDeflowered paid $33.33. Lawrence of a Labia paid $2.80, which is a sandwich, and like a sandwich it was gone by Saturday.",
+    "Bijan is your daddy spent $0 on six wins. Zero dollars a win. That's infinite efficiency, so by my model FatMikeR is the greatest manager who has ever lived. He's in the Shit Bowl. I've checked the model twice and I'm prepared to say the Shit Bowl is wrong.",
+    "For the Aniston: Wild Goose Chase paid $8.11 a win and NjigbaR Please! paid $22.22. That's a difference of $14.11, while the scoring difference is 0.17 points. So a point costs $83.00. NjigbaR Please! has no money left and can't afford one. I'd call that decisive if I knew what it meant.",
+    "Sources say Br0phy has asked me to run the final 125.28 times so the average feels included. I'm told dstafford4254 demanded 125.11 and wouldn't come down. None of this is confirmed, but my printer is warm and I didn't touch it.",
+    "Finally, ChuckJ10. With Ollie Gordon II at FLEX he'd have lost by 0.24 instead of 10.84. That's 97.8% less losing. I sent him a certificate. It says Runner-Up, Almost, and it's laminated on one side."
    ]
   }
  ],
@@ -1793,7 +1814,7 @@
     "Ja'Marr Chase",
     "Chuba Hubbard"
    ],
-   "analysis": "Since the trade, Ja'Marr Chase has scored 193.6 and Chuba Hubbard 239.1 for Stroud of Turin, 432.7 combined. CeeDee Lamb has 155.3 and RJ Harvey 57.6 for Wild Goose Chase, 212.9. RedDevil904 more than doubled up Br0phy on points, and Br0phy is the one in the Aniston. Lamb is in the concussion protocol with that game a week out."
+   "analysis": "Since the trade, Ja'Marr Chase has scored 193.6 and Chuba Hubbard 239.1 for Stroud of Turin, 432.7 combined. CeeDee Lamb has 155.3 and RJ Harvey 57.6 for Wild Goose Chase, 212.9. RedDevil904 more than doubled up Br0phy on points, and Br0phy is the one in the Aniston. Lamb is in the concussion protocol with that game five days out."
   },
   {
    "date": "Oct 26",
@@ -1808,7 +1829,7 @@
     "A.J. Brown",
     "Chase Brown"
    ],
-   "analysis": "Bucky Irving scored 129.8 and Michael Wilson 38.8 before going on IR, 168.6 for Nothing to see here; Irving was out in Week 15. Chase Brown has scored 109.9 and A.J. Brown 4.7 before going on IR, 114.6 for Breece'sBurdenDeflowered. Both teams missed the playoffs; ChuckJ10 won the trade anyway."
+   "analysis": "Bucky Irving scored 129.8 and Michael Wilson 38.8 before going on IR, 168.6 for Nothing to see here; Irving was out in Week 15. Chase Brown has scored 109.9 and A.J. Brown 4.7 before going on IR, 114.6 for Breece'sBurdenDeflowered. ChuckJ10 won the trade and is in the Shit Bowl anyway."
   },
   {
    "date": "Oct 20",
@@ -1822,7 +1843,7 @@
    "bget": [
     "C.J. Stroud"
    ],
-   "analysis": "C.J. Stroud has scored 168.36 for Stroud of Turin since the trade, 159.46 of it as a starter. Kirk Cousins has 152.58 for Achane in the Membrane (73.44 of it in the lineup) and Jaylen Waddle 86.9. Stroud of Turin made the playoffs, then lost in the first round with Stroud on the bench. Achane in the Membrane is in the losers bracket. RedDevil904 won it."
+   "analysis": "C.J. Stroud has scored 168.36 for Stroud of Turin since the trade, 159.46 of it as a starter. Kirk Cousins has 152.58 for Achane in the Membrane (73.44 of it in the lineup) and Jaylen Waddle 86.9. Stroud of Turin made the playoffs, then lost in the first round with Stroud on the bench. Achane in the Membrane is playing for ninth. RedDevil904 won it."
   }
  ],
  "hour": [
@@ -1844,45 +1865,45 @@
  ],
  "butt": [],
  "picks": {
-  "week": 16,
+  "week": 17,
   "review": {
-   "w": 15,
+   "w": 16,
    "items": [
     {
-     "label": "Matchup of the Week: Stroud of Turin by 1.5",
+     "label": "Matchup of the Week: NjigbaR Please! by 2.5",
+     "hit": true,
+     "result": "Hit. NjigbaR Please! 149.34, Lawrence of a Labia 104.24. Covered by 42.60."
+    },
+    {
+     "label": "Shit Show of the Week: Bijan is your daddy by 5.5",
      "hit": false,
-     "result": "Miss. NjigbaR Please! 143.60, Stroud of Turin 107.88. Wrong by 37.22."
+     "result": "Miss. MY DAD IS DEAD 98.28, Bijan is your daddy 85.62. Wrong by 18.16."
     },
     {
-     "label": "Shit Show of the Week: Breece'sBurdenDeflowered by 0.5",
+     "label": "Blowie of the Week: Lead Nagger by 15.5",
      "hit": true,
-     "result": "Hit. Breece'sBurdenDeflowered 110.66, Bijan is your daddy 107.38. Covered by 2.78."
-    },
-    {
-     "label": "Blowie of the Week: Lead Nagger by 3.5",
-     "hit": true,
-     "result": "Hit. Lead Nagger 151.78, Achane in the Membrane 118.16. Covered by 30.12."
+     "result": "Hit. Lead Nagger 157.28, Breece'sBurdenDeflowered 90.00. Covered by 51.78."
     }
    ],
-   "note": "2-1 for the second straight week, and 6-12 on picks overall. Across all four Week 15 lines the favorites went 3-1 straight up and 2-2 against the spread; Wild Goose Chase won by 6.02 laying 10.5."
+   "note": "2-1 for the third straight week, and 8-13 on picks overall. Across all six Week 16 lines the favorites went 4-2 straight up and 3-3 against the spread; Achane in the Membrane won by 10.84 laying 14.5."
   },
   "items": [
    {
     "id": "pick-motw",
     "type": "motw",
     "label": "Matchup of the Week",
-    "fav": "NjigbaR Please!",
-    "dog": "Lawrence of a Labia",
-    "spread": "-2.5",
-    "total": "247.9",
-    "prob": 53,
-    "pick": "NjigbaR Please! by 2.5",
-    "title": "NjigbaR Please! at Lawrence of a Labia: 149.34 to 88.24, and we had it at 2.5",
-    "dek": "The pick was NjigbaR Please! by 2.5. It's up 61.10 with one Lion left on the other side.",
+    "fav": "Wild Goose Chase",
+    "dog": "NjigbaR Please!",
+    "spread": "PK",
+    "total": "250.4",
+    "prob": 50,
+    "pick": "Wild Goose Chase by a hair (pick'em)",
+    "title": "Wild Goose Chase against NjigbaR Please!: the Aniston, and 0.17 points between them",
+    "dek": "A 3 seed and a 4 seed, a first-timer and a three-time champ, and Monday night decides it.",
     "body": [
-     "The 1 seed is an underdog. Lawrence of a Labia went 10-4 and averaged 122.78; NjigbaR Please! went 9-5 and averaged 125.11, with a 93-61 all-play record to Lawrence of a Labia's 87-67. dstafford4254 has three titles. Bill_Buttlicker has 71 regular-season wins and none.",
-     "The gap was 2.32, no nudge, so it closed at NjigbaR Please! by 2.5, a 53% favorite. The total is 247.9, the highest of Week 16. Lawrence of a Labia won the Week 6 meeting 140.54 to 111.16.",
-     "It's NjigbaR Please! 149.34, Lawrence of a Labia 88.24. Jaxon Smith-Njigba scored 27.2, Ashton Jeanty 25.7, Tetairoa McMillan 21.7 and the Cleveland defense 19.0. Tony Pollard led Lawrence of a Labia with 20.5, and Christian McCaffrey scored 9.7. All nine NjigbaR Please! starters are done. Jameson Williams plays tonight and needs 61.11, on a season high of 31.5. We'll grade it tomorrow, but you can put the red pen away."
+     "Wild Goose Chase went 9-5 and averaged 125.28. NjigbaR Please! went 9-5 and averaged 125.11. Total points for the regular season: 1,753.88 to 1,751.52. You could close that gap with a decent punt return. NjigbaR Please! has the better all-play record, 93-61 to 86-68, the Week 8 win, 127.44 to 107.06, and the three rings.",
+     "The gap is 0.17, no nudge, so it's a pick'em at 50% and a 250.4 total, the highest of the week. The desk always takes the higher season average, and that's Wild Goose Chase by less than two yards. The nudge everybody's waiting on is CeeDee Lamb, who's averaged 19.41 as a Wild Goose Chase starter and is in the concussion protocol. Antonio Williams has averaged 9.83, so losing Lamb is worth about 9.5 points the other way.",
+     "Nobody has played yet. Travis Kelce goes Saturday for NjigbaR Please!, most of both lineups go Sunday, and then Br0phy has Jordan Love, Christian Watson and Nico Collins on Monday night with dstafford4254 finished. Green Bay is 8-7 and could already be eliminated by then if Seattle wins or ties on Sunday. dstafford4254 has Seattle's best receiver. Of course he does."
     ]
    },
    {
@@ -1890,41 +1911,41 @@
     "type": "shit",
     "label": "Shit Show of the Week",
     "fav": "Bijan is your daddy",
-    "dog": "MY DAD IS DEAD",
-    "spread": "-5.5",
-    "total": "216.7",
-    "prob": 57,
-    "pick": "Bijan is your daddy by 5.5",
-    "title": "Bijan is your daddy against MY DAD IS DEAD: a 38.72-point lead became a 22.46-point deficit",
-    "dek": "Four starters left yesterday, two have played, and they scored 4.2 between them.",
+    "dog": "Nothing to see here",
+    "spread": "-1.5",
+    "total": "221.0",
+    "prob": 52,
+    "pick": "Bijan is your daddy by 1.5",
+    "title": "The Shit Bowl: Bijan is your daddy against Nothing to see here, loser finishes last",
+    "dek": "The two teams that lost a game nobody wanted to be in, in a game nobody wants to be in.",
     "body": [
-     "MY DAD IS DEAD is 2-12 and averaged 105.24, the worst in the league. Bijan is your daddy is 6-8 and averaged 111.47. Their combined all-play record is 107-201. MY DAD IS DEAD's two wins this year were 127.86 to 106.00 and 129.02 to 92.40, both over Bijan is your daddy.",
-     "The gap is 6.23. Zach Charbonnet (12.29 a game) was ruled out before kickoff and Cam Skattebo (11.34) replaced him, so the desk took 0.95 off and it closed at Bijan is your daddy by 5.5, a 57% favorite. Bijan Robinson (knee) and Deebo Samuel Sr. (shoulder) didn't play Sunday either. All three are on the bench, so credit to FatMikeR for reading the injury report. The total is 216.7.",
-     "MY DAD IS DEAD leads 98.28 to 75.82. OneSillyBannana got 65.38 on Sunday: Dak Prescott 19.88, Chris Olave 16.9, Ladd McConkey 10.2, the Tampa Bay defense 10.0, Travis Etienne Jr. 6.7 and Gunnar Helm 1.7. FatMikeR got 4.2 from Trey McBride and 0.0 from Mack Hollins. Cam Skattebo and Sam LaPorta play tonight and average 21.10 together, which puts it at 98.28 to 96.92. To win they need 22.47. To cover they need 27.97."
+     "Bijan is your daddy went 6-8, averaged 111.47 and just scored 85.62. Nothing to see here went 4-10, averaged 109.53 and just scored 109.10. Their combined all-play record is 126-182. ChuckJ10 has won both meetings this year, by 10.80 in Week 1 and 30.46 in Week 12.",
+     "The gap is 1.94, so it opens at Bijan is your daddy by 1.5, a 52% favorite, with a 221.0 total, the lowest of the week. No nudge yet. Bijan Robinson has been on the bench hurt and Atlanta doesn't know if he'll play. Samaje Perine is limited and about to lose carries to Chase Brown.",
+     "Nobody has played yet. Perine goes Thursday if ChuckJ10 has the stomach for it. Jayden Daniels, Jacory Croskey-Merritt, Stefon Diggs and the Washington defense go Saturday in Jacksonville for FatMikeR, so we'll know by Saturday night how bad it smells."
     ]
    },
    {
     "id": "pick-blowie",
     "type": "blowie",
     "label": "Blowie of the Week",
-    "fav": "Lead Nagger",
-    "dog": "Breece'sBurdenDeflowered",
-    "spread": "-15.5",
-    "total": "239.8",
-    "prob": 69,
-    "pick": "Lead Nagger by 15.5",
-    "title": "Lead Nagger against Breece'sBurdenDeflowered: up 43.68 with a tight end to spare",
-    "dek": "The pick was Lead Nagger by 15.5. George Pickens had two touchdowns before anybody could complain.",
+    "fav": "Achane in the Membrane",
+    "dog": "MY DAD IS DEAD",
+    "spread": "-18.5",
+    "total": "229.5",
+    "prob": 72,
+    "pick": "Achane in the Membrane by 18.5",
+    "title": "Achane in the Membrane against MY DAD IS DEAD: 18.5 points, for ninth place",
+    "dek": "The biggest number of the week belongs to a 5-9 team. That's what 2-12 gets you.",
     "body": [
-     "Lead Nagger averaged 127.42, second in the league, and just scored 151.78. Breece'sBurdenDeflowered averaged 112.40 and just won with 110.66. Lead Nagger won the Week 8 meeting 153.28 to 127.28.",
-     "The gap is 15.02, so it closed at Lead Nagger by 15.5, a 69% favorite and the biggest spread of the week. No nudge. Mike Evans (Achilles) was out, and Chase Brown took the Breece'sBurdenDeflowered FLEX, then got ruled inactive in warmups Saturday, per Yahoo Sports. The total is 239.8.",
-     "Lead Nagger leads 133.68 to 90.00. George Pickens scored 31.3 Sunday night, Pat Bryant 27.1 on Christmas, Joe Burrow 21.48 on Saturday, and Kenneth Walker III 17.1 with 14.0 from the Kansas City defense. Garrett Wilson (25.6) and Braelon Allen (20.0) scored more than half of the Breece'sBurdenDeflowered total. The other seven got 44.4. Emeka Egbuka's 22.9 was on the Lead Nagger bench. rtmcruise has nobody left and Pudge247 still has Isaiah Likely, so this one's a hit."
+     "Achane in the Membrane averaged 124.23, fifth in the league, and went 5-9 because the schedule hated it. MY DAD IS DEAD averaged 105.24, last in the league, and went 2-12 because it earned it. Achane in the Membrane is 82-72 in all-play. MY DAD IS DEAD is 43-111.",
+     "The gap is 18.99, so it opens at Achane in the Membrane by 18.5, a 72% favorite, with a 229.5 total. No nudge. The Week 9 meeting was 108.48 to 83.40, which covers. The worry is Jahmyr Gibbs, who has a bone bruise on his hip and averaged 29.62 through the regular season.",
+     "Nobody has played yet. Both quarterbacks go Sunday if the lineups hold, Kirk Cousins and Dak Prescott. MakeItRains also has Patrick Mahomes on Saturday, who outscored Cousins 13.84 to 13.34 last week from the bench. Pick one. They're both going to hurt you."
     ]
    }
   ]
  },
  "climax": {
-  "note": "The regular season, the Wild Card round and the semifinals are in the books (Lawrence of a Labia needs 61.11 from Jameson Williams tonight, so we're calling it); the final goes to the higher-scoring team by regular-season average (sd 24), and title odds come from simulating it 20,000 times.",
+  "note": "The regular season, the Wild Card round and the semifinals are final; the Aniston goes to the higher-scoring team by regular-season average (sd 24), and simulating it 20,000 times came out 50-50.",
   "seeds": [
    {
     "seed": 1,
